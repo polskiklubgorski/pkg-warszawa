@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polski Klub Górski (PKG) — Rok założenia 1957 • Warszawa</title>
+  <meta name="description" content="Oficjalna strona Polskiego Klubu Górskiego (PKG) założonego w 1957 roku w Warszawie. Historia wypraw w Himalaje, Pamir, Karakorum i Andy, aktualności, kalendarium oraz archiwum klubowe." />
+  <meta name="keywords" content="Polski Klub Górski, PKG, alpinizm, turystyka wysokogórska, Himalaje, Kangbaczen, Kangczendzonga, Warszawa, klub górski" />
+  <meta name="author" content="Polski Klub Górski" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Polski Klub Górski (PKG) — Rok założenia 1957" />
+  <meta property="og:description" content="Tradycja polskich wypraw wysokogórskich od 1957 roku. Aktualności, kalendarium dziejów, archiwum tekstów i galeria Ludzie i góry." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+
+  <!-- JSON-LD: SportsOrganization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsOrganization",
+    "name": "Polski Klub Górski",
+    "alternateName": "PKG",
+    "foundingDate": "1957-12-14",
+    "sport": "Alpinizm, Turystyka wysokogórska, Narciarstwo wysokogórskie",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Warszawa",
+      "addressCountry": "PL"
+    },
+    "description": "Stowarzyszenie kultury fizycznej założone w 1957 roku w Warszawie, zrzeszające miłośników gór, taterników, alpinistów i narciarzy wysokogórskich."
+  }
+  </script>
+
+  <!-- Google Fonts: Playfair Display + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            granite: '#0F172A',
+            alpine: '#1E3A5F',
+            ice: '#0284C7',
+            thistle: '#C8963E',
+            snow: '#F8FAFC',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    h1, h2, h3, .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    /* Subtelna animacja pojawiania się sekcji */
+    .tab-panel {
+      animation: fadeIn 0.3s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Ukrycie paska przewijania na poziomych filtrach mobile */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="antialiased selection:bg-ice/20 selection:text-alpine flex flex-col min-h-screen">
+
+  <!-- ===================================================================== -->
+  <!-- 1. HERO / ZDJĘCIE TYTUŁOWE (Masyw Kangczendzongi / Kangbaczen)         -->
+  <!-- ===================================================================== -->
+  <header class="relative w-full h-[56vh] min-h-[380px] max-h-[620px] bg-alpine overflow-hidden">
+    <!-- Rezerwowa wektorowa panorama masywu Kangczendzongi i Kangbaczena (widoczna zawsze pod zdjęciem lub w trybie offline) -->
+    <svg class="absolute inset-0 w-full h-full object-cover" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#0F2544" />
+          <stop offset="55%" stop-color="#1E3A5F" />
+          <stop offset="100%" stop-color="#3B6B9B" />
+        </linearGradient>
+        <linearGradient id="snowPeak" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#F8FAFC" />
+          <stop offset="60%" stop-color="#CBD5E1" />
+          <stop offset="100%" stop-color="#64748B" />
+        </linearGradient>
+      </defs>
+      <rect width="1600" height="700" fill="url(#skyGrad)" />
+      <!-- Dalekie granie -->
+      <path d="M0,520 L210,330 L390,410 L620,210 L820,310 L1050,150 L1270,290 L1460,230 L1600,360 L1600,700 L0,700 Z" fill="#172E4D" opacity="0.7" />
+      <!-- Masyw Kangbaczen & Kangczendzonga -->
+      <path d="M0,600 L180,440 L360,310 L480,380 L690,190 L860,290 L1080,120 L1230,240 L1410,200 L1600,370 L1600,700 L0,700 Z" fill="url(#snowPeak)" opacity="0.92" />
+      <!-- Cienie ścian lodowych -->
+      <path d="M360,310 L480,380 L430,520 L270,560 Z" fill="#1E3A5F" opacity="0.45" />
+      <path d="M690,190 L860,290 L790,540 L600,520 Z" fill="#1E3A5F" opacity="0.5" />
+      <path d="M1080,120 L1230,240 L1180,560 L980,520 Z" fill="#0F172A" opacity="0.45" />
+    </svg>
+
+    <!--
+      ZDJĘCIE TYTUŁOWE:
+      Aby użyć własnego zdjęcia z prelekcji o Kangbaczenie (widok od lodowca Yalung),
+      wgraj plik do folderu `img/hero-kangbaczen.jpg` i podmień poniższy atrybut `src` na `img/hero-kangbaczen.jpg`.
+    -->
+    <img
+      src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1920&q=85"
+      alt="Panorama wysokogórska Himalajów — masyw Kangczendzongi i Kangbaczena"
+      class="absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-700"
+      onerror="this.style.opacity='0'"
+    />
+
+    <!-- Delikatny gradient wyłącznie u dołu i w lewym narożniku, aby nie przesłaniać szczytów -->
+    <div class="absolute inset-0 bg-gradient-to-t from-granite/85 via-granite/20 to-transparent pointer-events-none"></div>
+
+    <!-- Dyskretny tytuł i emblemat Dziewięćsiłu w lewym dolnym narożniku -->
+    <div class="relative z-10 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-end pb-7 sm:pb-10">
+      <div class="flex items-center gap-4 sm:gap-5 max-w-2xl">
+        <!-- Wektorowy emblemat Dziewięćsiłu (Carlina acaulis) -->
+        <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-granite/60 backdrop-blur-md border border-thistle/60 p-2 shadow-lg flex items-center justify-center" title="Dziewięćsił — symbol Polskiego Klubu Górskiego">
+          <svg viewBox="0 0 100 100" class="w-full h-full" aria-label="Emblemat kwiatu dziewięćsiłu">
+            <!-- Zewnętrzne promieniste płatki dziewięćsiłu -->
+            <g stroke="#F8FAFC" stroke-width="1.6" fill="#F8FAFC" fill-opacity="0.9">
+              <path d="M50,6 L53,30 L47,30 Z" />
+              <path d="M50,94 L53,70 L47,70 Z" />
+              <path d="M6,50 L30,47 L30,53 Z" />
+              <path d="M94,50 L70,47 L70,53 Z" />
+              <path d="M19,19 L37,33 L33,37 Z" />
+              <path d="M81,81 L63,67 L67,63 Z" />
+              <path d="M81,19 L67,37 L63,33 Z" />
+              <path d="M19,81 L33,63 L37,67 Z" />
+            </g>
+            <!-- Płatki pośrednie (złoto/ochra) -->
+            <g fill="#C8963E" opacity="0.92">
+              <path d="M33,10 L44,32 L38,34 Z" />
+              <path d="M67,10 L62,34 L56,32 Z" />
+              <path d="M90,33 L68,44 L66,38 Z" />
+              <path d="M90,67 L66,62 L68,56 Z" />
+              <path d="M67,90 L56,68 L62,66 Z" />
+              <path d="M33,90 L38,66 L44,68 Z" />
+              <path d="M10,67 L32,56 L34,62 Z" />
+              <path d="M10,33 L34,38 L32,44 Z" />
+            </g>
+            <!-- Środek kwiatu (koszyczek) -->
+            <circle cx="50" cy="50" r="18" fill="#1E3A5F" stroke="#C8963E" stroke-width="2.5" />
+            <circle cx="50" cy="50" r="11" fill="#C8963E" />
+            <circle cx="50" cy="50" r="5" fill="#F8FAFC" opacity="0.85" />
+          </svg>
+        </div>
+
+        <div class="text-white drop-shadow-sm">
+          <h1 class="text-2xl sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight leading-tight">
+            Polski Klub Górski
+          </h1>
+          <p class="mt-1 text-xs sm:text-sm uppercase tracking-[0.18em] text-slate-200 font-medium">
+            Rok założenia 1957 <span class="text-thistle mx-1.5">•</span> Warszawa
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. POZIOMY PASEK NAWIGACJI (Sticky + Wyszukiwanie)                     -->
+  <!-- ===================================================================== -->
+  <nav aria-label="Nawigacja główna" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Przycisk menu mobilnego (Hamburger) -->
+        <div class="flex items-center lg:hidden">
+          <button id="mobileMenuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" class="inline-flex items-center justify-center p-2.5 rounded-lg text-alpine hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-ice">
+            <span class="sr-only">Otwórz menu</span>
+            <svg id="hamburgerIcon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="closeMenuIcon" class="hidden w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+          <span class="ml-2.5 font-serif font-semibold text-alpine text-base">Menu PKG</span>
+        </div>
+
+        <!-- Pozycje nawigacji Desktop -->
+        <div class="hidden lg:flex items-center space-x-1" role="tablist">
+          <button data-tab="aktualnosci" class="nav-tab px-3.5 py-2 rounded-lg text-sm font-medium transition-colors" role="tab">Aktualności</button>
+          <button data-tab="o-nas" class="nav-tab px-3.5 py-2 rounded-lg text-sm font-medium transition-colors" role="tab">O nas</button>
+          <button data-tab="kalendarium" class="nav-tab px-3.5 py-2 rounded-lg text-sm font-medium transition-colors" role="tab">Kalendarium</button>
+          <button data-tab="czlonkowie" class="nav-tab px-3.5 py-2 rounded-lg text-sm font-medium transition-colors" role="tab">Członkowie</button>
+          <button data-tab="archiwum" class="nav-tab px-3.5 py-2 rounded-lg text-sm font-medium transition-colors" role="tab">Archiwum i Wspomnienia</button>
+          <button data-tab="galeria" class="nav-tab px-3.5 py-2 rounded-lg text-sm font-medium transition-colors" role="tab">Galeria</button>
+        </div>
+
+        <!-- Przycisk Wyszukiwanie z ikoną lupy -->
+        <div class="flex items-center">
+          <button id="openSearchBtn" type="button" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-alpine hover:text-white text-alpine text-sm font-medium transition-all border border-slate-200 focus:outline-none focus:ring-2 focus:ring-ice">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+            </svg>
+            <span>Wyszukiwanie</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rozwijane menu mobilne -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <button data-tab="aktualnosci" class="mobile-nav-tab block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium">Aktualności</button>
+      <button data-tab="o-nas" class="mobile-nav-tab block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium">O nas</button>
+      <button data-tab="kalendarium" class="mobile-nav-tab block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium">Kalendarium</button>
+      <button data-tab="czlonkowie" class="mobile-nav-tab block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium">Członkowie</button>
+      <button data-tab="archiwum" class="mobile-nav-tab block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium">Archiwum i Wspomnienia</button>
+      <button data-tab="galeria" class="mobile-nav-tab block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium">Galeria</button>
+    </div>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- 3. GŁÓWNY OBSZAR TREŚCI (Przełączane podstrony)                        -->
+  <!-- ===================================================================== -->
+  <main id="mainContent" class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+
+    <!-- PODSTRONA 1: AKTUALNOŚCI (Domyślna) -->
+    <section id="tab-aktualnosci" class="tab-panel">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 pb-4 border-b border-slate-200 gap-3">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-thistle">Życie klubu</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-alpine mt-1">Aktualności</h2>
+        </div>
+        <p class="text-sm text-slate-600 max-w-md">Zapowiedzi prelekcji, relacje z działalności bieżącej oraz ogłoszenia organizacyjne Polskiego Klubu Górskiego.</p>
+      </div>
+
+      <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <!-- Generowane dynamicznie przez JS -->
+      </div>
+    </section>
+
+    <!-- PODSTRONA 2: O NAS -->
+    <section id="tab-o-nas" class="tab-panel hidden">
+      <div class="mb-8 pb-4 border-b border-slate-200">
+        <span class="text-xs font-semibold uppercase tracking-widest text-thistle">Dziedzictwo i misja</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-alpine mt-1">O Polskim Klubie Górskim</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2 space-y-6 text-slate-700 leading-relaxed">
+          <p class="text-lg text-granite font-medium">
+            Polski Klub Górski (PKG) należy do najstarszych i najbardziej zasłużonych środowisk wysokogórskich w Polsce. Jego historia rozpoczęła się <strong>14 grudnia 1957 roku</strong> w Warszawie od zebrania założycielskiego Klubu Turystów Górskich (KTG).
+          </p>
+          <p>
+            W 1966 roku stowarzyszenie przyjęło obecną nazwę — <strong>Polski Klub Górski</strong> — formalizując wielosekcyjną strukturę obejmującą sekcję kwalifikowanej turystyki górskiej, sekcję alpinistyczną oraz sekcję narciarską. Symbolem klubu od początku jest kwiat <strong>dziewięćsiłu</strong>, uwieczniony na klubowym znaczku i w historycznej jednodniówce.
+          </p>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+            <h3 class="text-xl font-bold text-alpine mb-3">Rada Założycielska (14.12.1957)</h3>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-slate-700">
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-thistle"></span> Tadeusz Banaszczyk</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-thistle"></span> Halina Barańska</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-thistle"></span> Krzysztof Eychler</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-thistle"></span> Tadeusz Jacobi (pierwszy prezes)</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-thistle"></span> Maria Niedziałkowska</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-2xl font-bold text-alpine mb-4">Najważniejsze dokonania wyprawowe</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-white p-5 rounded-xl border border-slate-200">
+                <span class="text-xs font-bold text-ice uppercase">1967 • Ałtaj Mongolski</span>
+                <h4 class="font-semibold text-granite mt-1">Tabun Bogdo</h4>
+                <p class="text-sm text-slate-600 mt-1">I Polska Wyprawa w Ałtaj Mongolski — zdobycie 14 dziewiczych szczytów, w tym ośmiu czterotysięczników.</p>
+              </div>
+              <div class="bg-white p-5 rounded-xl border border-slate-200">
+                <span class="text-xs font-bold text-ice uppercase">1970 &amp; 1972 • Pamir</span>
+                <h4 class="font-semibold text-granite mt-1">Rekordy wysokości</h4>
+                <p class="text-sm text-slate-600 mt-1">Pik Lenina (7134 m), Pik Korżeniewskiej (7105 m) i Pik Kommunizma (7495 m). Kobiece rekordy Z. Szajuk i A. Okopińskiej.</p>
+              </div>
+              <div class="bg-white p-5 rounded-xl border border-slate-200">
+                <span class="text-xs font-bold text-thistle uppercase">1974 • Himalaje Nepalu</span>
+                <h4 class="font-semibold text-granite mt-1">Dziewiczy Kangbaczen (7902 m)</h4>
+                <p class="text-sm text-slate-600 mt-1">26 maja 1974 r. pięciu członków PKG dokonało pierwszego wejścia na niezdobyty dotąd szczyt w masywie Kangczendzongi.</p>
+              </div>
+              <div class="bg-white p-5 rounded-xl border border-slate-200">
+                <span class="text-xs font-bold text-thistle uppercase">1978 • Himalaje Nepalu</span>
+                <h4 class="font-semibold text-granite mt-1">Kangczendzonga Płd. i Śr.</h4>
+                <p class="text-sm text-slate-600 mt-1">Historyczne pierwsze wejścia na oba ośmiotysięczne wierzchołki (8490 m i 8496 m) i dwukrotny polski rekord wysokości.</p>
+              </div>
+              <div class="bg-white p-5 rounded-xl border border-slate-200">
+                <span class="text-xs font-bold text-ice uppercase">1981 &amp; 1988 • Karakorum</span>
+                <h4 class="font-semibold text-granite mt-1">Maszebrum i Batura I</h4>
+                <p class="text-sm text-slate-600 mt-1">Zdobycie dziewiczego pd.-wsch. wierzchołka Maszebrum (7860 m) oraz 3. wejście na świecie na Baturę I (7785 m).</p>
+              </div>
+              <div class="bg-white p-5 rounded-xl border border-slate-200">
+                <span class="text-xs font-bold text-ice uppercase">1984–2005 • Alaska i Andy</span>
+                <h4 class="font-semibold text-granite mt-1">Góry Wrangla, Denali, Aconcagua</h4>
+                <p class="text-sm text-slate-600 mt-1">20 dziewiczych szczytów na Alasce, przejście filara Cassina na Denali oraz wielokrotne wyprawy w Andy (Aconcagua, Chimborazo).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blok boczny: Dołącz do nas -->
+        <aside class="space-y-6">
+          <div class="bg-alpine text-white rounded-2xl p-6 sm:p-7 shadow-md">
+            <span class="inline-block px-3 py-1 rounded-full bg-thistle/20 text-thistle text-xs font-semibold uppercase tracking-wider mb-3">Członkostwo</span>
+            <h3 class="text-2xl font-bold mb-3">Dołącz do nas!</h3>
+            <p class="text-slate-200 text-sm leading-relaxed mb-5">
+              Łączymy pokolenia ludzi gór — od miłośników pieszych wędrówek i skiturów, po wspinaczy skałkowych i alpinistów. Zapraszamy na spotkania klubowe, prelekcje oraz wspólne wyjazdy.
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-100 mb-6">
+              <li class="flex items-start gap-2.5">
+                <span class="text-thistle font-bold">✓</span> Spotkania tematyczne i pokazy filmów górskich
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-thistle font-bold">✓</span> Wspólne wyjazdy w Tatry, Jurę i Alpy
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-thistle font-bold">✓</span> Dostęp do bogatego archiwum i doświadczeń klubowiczów
+              </li>
+            </ul>
+            <button type="button" onclick="openContactModal()" class="w-full py-3 px-4 rounded-xl bg-thistle hover:bg-amber-600 text-white font-semibold text-sm transition-colors shadow">
+              Skontaktuj się w sprawie wstąpienia
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200">
+            <h4 class="font-serif font-bold text-alpine text-lg mb-2">Liczby z naszej historii</h4>
+            <div class="grid grid-cols-2 gap-4 mt-4">
+              <div>
+                <div class="text-2xl font-bold text-alpine">1957</div>
+                <div class="text-xs text-slate-500">Rok założenia</div>
+              </div>
+              <div>
+                <div class="text-2xl font-bold text-alpine">1140+</div>
+                <div class="text-xs text-slate-500">Członków od zarania</div>
+              </div>
+              <div>
+                <div class="text-2xl font-bold text-thistle">8496 m</div>
+                <div class="text-xs text-slate-500">Najwyższy dziewiczy szczyt PKG</div>
+              </div>
+              <div>
+                <div class="text-2xl font-bold text-ice">17+</div>
+                <div class="text-xs text-slate-500">Wypraw na Kaukaz</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PODSTRONA 3: KALENDARIUM KLUBOWYCH DZIEJÓW -->
+    <section id="tab-kalendarium" class="tab-panel hidden">
+      <div class="mb-6 pb-4 border-b border-slate-200">
+        <span class="text-xs font-semibold uppercase tracking-widest text-thistle">1957 – 2008</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-alpine mt-1">Kalendarium klubowych dziejów</h2>
+        <p class="text-sm text-slate-600 mt-2">Opracowane na podstawie klubowych Komunikatów i kronik Polskiego Klubu Górskiego.</p>
+      </div>
+
+      <!-- Filtry dekad i szukajka lokalna -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+        <div id="decadeFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button data-decade="all" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">Wszystkie</button>
+          <button data-decade="1957-1969" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1957–1969</button>
+          <button data-decade="1970-1979" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1970–1979</button>
+          <button data-decade="1980-1989" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1980–1989</button>
+          <button data-decade="1990-2008" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1990–2008</button>
+        </div>
+        <div class="relative w-full md:w-72">
+          <input id="kalendariumSearch" type="search" placeholder="Filtruj np. Kangbaczen, Kaukaz..." class="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-ice focus:border-ice" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Oś czasu -->
+      <div id="timelineContainer" class="relative border-l-2 border-slate-200 ml-3 sm:ml-6 space-y-6 pb-4">
+        <!-- Generowane dynamicznie przez JS -->
+      </div>
+    </section>
+
+    <!-- PODSTRONA 4: LISTA CZŁONKÓW (OD ZARANIA) -->
+    <section id="tab-czlonkowie" class="tab-panel hidden">
+      <div class="mb-6 pb-4 border-b border-slate-200">
+        <span class="text-xs font-semibold uppercase tracking-widest text-thistle">Ludzie klubu</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-alpine mt-1">Lista członków klubu (od zarania)</h2>
+      </div>
+
+      <!-- Informacja o historycznym spisie 1140 osób -->
+      <div class="bg-blue-50/70 border border-ice/20 rounded-2xl p-5 mb-6 flex items-start gap-4">
+        <div class="shrink-0 w-10 h-10 rounded-xl bg-alpine text-white flex items-center justify-center font-serif font-bold text-lg">i</div>
+        <div class="text-sm text-slate-700 leading-relaxed">
+          <strong class="text-alpine">Historyczny spis członków:</strong> W 2000 roku Andrzej Sobolewski opracował pełną listę <strong>1140 osób</strong>, które uzyskały członkostwo Polskiego Klubu Górskiego od początku jego istnienia (1957 r.). Poniżej prezentujemy sylwetki wybranych założycieli, prezesów, członków honorowych oraz zdobywców najwyższych szczytów. Pełna baza jest sukcesywnie cyfryzowana.
+        </div>
+      </div>
+
+      <!-- Filtry i wyszukiwarka nazwisk -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+        <div id="memberFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button data-role="all" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Wszyscy</button>
+          <button data-role="Założyciel 1957" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Założyciele 1957</button>
+          <button data-role="Prezes Klubu" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Prezesi Klubu</button>
+          <button data-role="Zdobywca Himalajów/Pamiru" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Zdobywcy Himalajów i Pamiru</button>
+          <button data-role="Członek Honorowy" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Członkowie Honorowi</button>
+        </div>
+        <div class="relative w-full lg:w-72">
+          <input id="memberSearch" type="search" placeholder="Szukaj nazwiska..." class="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-ice" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Tabela członków -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
+                <th class="py-3.5 px-5 font-semibold">Imię i nazwisko</th>
+                <th class="py-3.5 px-5 font-semibold">Kategoria / Funkcja</th>
+                <th class="py-3.5 px-5 font-semibold">Najważniejsze osiągnięcia i wkład w PKG</th>
+              </tr>
+            </thead>
+            <tbody id="membersTableBody" class="divide-y divide-slate-100 text-sm">
+              <!-- Generowane dynamicznie przez JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PODSTRONA 5: ARCHIWUM I WSPOMNIENIA (3 podzakładki) -->
+    <section id="tab-archiwum" class="tab-panel hidden">
+      <div class="mb-6 pb-4 border-b border-slate-200">
+        <span class="text-xs font-semibold uppercase tracking-widest text-thistle">Biblioteka i dokumentacja</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-alpine mt-1">Archiwum i Wspomnienia</h2>
+      </div>
+
+      <!-- Przełącznik podzakładek Archiwum -->
+      <div class="flex flex-wrap gap-2 mb-8 border-b border-slate-200 pb-4">
+        <button data-subtab="teksty" class="archive-subtab px-4 py-2.5 rounded-xl text-sm font-medium transition-colors">Archiwum tekstów i wydawnictw</button>
+        <button data-subtab="wspomnienia" class="archive-subtab px-4 py-2.5 rounded-xl text-sm font-medium transition-colors">Wspomnienia i nowe opracowania</button>
+        <button data-subtab="rekordy" class="archive-subtab px-4 py-2.5 rounded-xl text-sm font-medium transition-colors">Polski Rekord Wysokości (Tabela)</button>
+      </div>
+
+      <!-- Podzakładka 5.1: Archiwum tekstów -->
+      <div id="subtab-teksty" class="archive-panel">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <p class="text-sm text-slate-600">Historyczne wydawnictwa klubowe, jednodniówki „Dziewięćsił”, komunikaty oraz książki uczestników wypraw PKG.</p>
+          <input id="archiveSearch" type="search" placeholder="Szukaj tytułu lub autora..." class="w-full sm:w-64 px-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-ice" />
+        </div>
+        <div id="archiveGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Generowane przez JS -->
+        </div>
+      </div>
+
+      <!-- Podzakładka 5.2: Wspomnienia i nowe opracowania -->
+      <div id="subtab-wspomnienia" class="archive-panel hidden">
+        <div id="memoirsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Generowane przez JS -->
+        </div>
+      </div>
+
+      <!-- Podzakładka 5.3: Polski Rekord Wysokości -->
+      <div id="subtab-rekordy" class="archive-panel hidden space-y-10">
+        <div class="flex flex-wrap items-center gap-4 text-xs text-slate-600 bg-white p-4 rounded-xl border border-slate-200">
+          <span class="inline-flex items-center gap-1.5 font-semibold text-alpine">
+            <span class="px-2 py-0.5 rounded bg-thistle/20 text-thistle font-bold">PKG</span> Wyprawa / udział członków Polskiego Klubu Górskiego
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="px-2 py-0.5 rounded bg-alpine text-white font-semibold">Dziewiczy</span> Pierwsze wejście na szczyt (wejście dziewicze)
+          </span>
+        </div>
+
+        <!-- Tabela 1: Polski Rekord Wysokości -->
+        <div>
+          <h3 class="text-2xl font-bold text-alpine mb-3">Polski Rekord Wysokości (1818–1978)</h3>
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
+                    <th class="py-3 px-4">Rok</th>
+                    <th class="py-3 px-4">Nazwa szczytu</th>
+                    <th class="py-3 px-4">Wysokość (m)</th>
+                    <th class="py-3 px-4">Pasmo górskie</th>
+                    <th class="py-3 px-4">Uczestnicy wejścia</th>
+                  </tr>
+                </thead>
+                <tbody id="recordsMenBody" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500 mt-2">¹ Noszak (1960): O 10 dni polską ekipę KW kierowaną przez Bolesława Chwaścińskiego wyprzedzili Japończycy. ² Broad Peak Middle (1975): Zwycięstwo okupione śmiercią M. Kęsickiego, B. Nowaczyka i A. Sikorskiego.</p>
+        </div>
+
+        <!-- Tabela 2: Polski Kobiecy Rekord Wysokości -->
+        <div>
+          <h3 class="text-2xl font-bold text-alpine mb-3">Polski Kobiecy Rekord Wysokości (1889–1978)</h3>
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
+                    <th class="py-3 px-4">Rok</th>
+                    <th class="py-3 px-4">Nazwa szczytu</th>
+                    <th class="py-3 px-4">Wysokość (m)</th>
+                    <th class="py-3 px-4">Pasmo górskie</th>
+                    <th class="py-3 px-4">Uczestniczki wejścia</th>
+                  </tr>
+                </thead>
+                <tbody id="recordsWomenBody" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500 mt-2">³ Grossvenediger (1914): Wejście zimowe. ⁴ Gaszerbrum III (1975): Najwyższy dziewiczy szczyt osiągnięty przez Polki. ⁵ Gaszerbrum II (1975): Pierwszy samodzielny zespół kobiecy na szczycie ośmiotysięcznym.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PODSTRONA 6: GALERIA: LUDZIE I GÓRY -->
+    <section id="tab-galeria" class="tab-panel hidden">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 pb-4 border-b border-slate-200 gap-3">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-thistle">Fotografia górska</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-alpine mt-1">Galeria: Ludzie i góry</h2>
+        </div>
+        <div id="galleryFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button data-cat="all" class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Wszystkie</button>
+          <button data-cat="Himalaje i Wysokie Góry" class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Himalaje i Wysokie Góry</button>
+          <button data-cat="Ludzie na szlaku" class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Ludzie na szlaku</button>
+          <button data-cat="Archiwum wypraw" class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Archiwum wypraw</button>
+        </div>
+      </div>
+
+      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Generowane dynamicznie przez JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 4. STAŁA SEKCJA 3-KOLUMNOWA PONIŻEJ GŁÓWNEJ TREŚCI                     -->
+  <!-- ===================================================================== -->
+  <section aria-label="Informacje o klubie" class="bg-white border-t border-slate-200 py-12 sm:py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+
+        <!-- Kolumna 1: Dane o klubie -->
+        <div class="bg-snow rounded-2xl p-6 border border-slate-200/80">
+          <div class="w-10 h-10 rounded-xl bg-alpine/10 text-alpine flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-alpine mb-3">Dane o klubie</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600">
+            <li><strong class="text-granite">Rejestr:</strong> Stowarzyszenie kultury fizycznej m.st. Warszawy, nr <strong>92</strong></li>
+            <li><strong class="text-granite">Zarząd:</strong> <span class="italic text-slate-500">[do uzupełnienia aktualnym składem]</span></li>
+            <li><strong class="text-granite">Składki członkowskie:</strong> <span class="italic text-slate-500">[kwota roczna / nr konta]</span></li>
+            <li><strong class="text-granite">Siedziba / spotkania:</strong> Warszawa (ul. Noakowskiego 10 m. 12 / <span class="italic text-slate-500">aktualne miejsce spotkań</span>)</li>
+          </ul>
+        </div>
+
+        <!-- Kolumna 2: Formy działalności -->
+        <div class="bg-snow rounded-2xl p-6 border border-slate-200/80">
+          <div class="w-10 h-10 rounded-xl bg-ice/10 text-ice flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-12 4 8 3-5 5 9H3z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-alpine mb-3">Formy działalności</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600">
+            <li class="flex items-start gap-2"><span class="text-thistle font-bold">•</span> <span><strong class="text-granite">Turystyka wysokogórska</strong> — Tatry, Alpy, Karpaty, trekkingi światowe.</span></li>
+            <li class="flex items-start gap-2"><span class="text-thistle font-bold">•</span> <span><strong class="text-granite">Alpinizm i wspinaczka skalna</strong> — skałki Jury, drogi tatrzańskie i alpejskie.</span></li>
+            <li class="flex items-start gap-2"><span class="text-thistle font-bold">•</span> <span><strong class="text-granite">Narciarstwo wysokogórskie</strong> — wyjazdy skiturowe i zimowe obozy.</span></li>
+            <li class="flex items-start gap-2"><span class="text-thistle font-bold">•</span> <span><strong class="text-granite">Spotkania, filmy i archiwum</strong> — prelekcje, wystawy i dokumentacja dziejów PKG.</span></li>
+          </ul>
+        </div>
+
+        <!-- Kolumna 3: Kontakt -->
+        <div class="bg-snow rounded-2xl p-6 border border-slate-200/80 flex flex-col justify-between">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-thistle/15 text-thistle flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-alpine mb-3">Kontakt</h3>
+            <ul class="space-y-2 text-sm text-slate-600 mb-5">
+              <li><strong class="text-granite">Adres:</strong> Polski Klub Górski, Warszawa</li>
+              <li><strong class="text-granite">E-mail:</strong> <a href="mailto:kontakt@pkg-warszawa.pl" class="text-ice hover:underline">kontakt@pkg-warszawa.pl</a> <span class="text-xs text-slate-400">(przykładowy)</span></li>
+              <li><strong class="text-granite">Spotkania:</strong> Wybrane czwartki, godz. 18:00</li>
+            </ul>
+          </div>
+          <button type="button" onclick="openContactModal()" class="w-full py-2.5 px-4 rounded-xl bg-alpine hover:bg-slate-800 text-white text-sm font-medium transition-colors">
+            Napisz do nas
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. PASEK PARTNERZY I SPONSORZY                                         -->
+  <!-- ===================================================================== -->
+  <section aria-label="Partnerzy i Sponsorzy" class="bg-slate-100/80 border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-center text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 mb-6">
+        Partnerzy • Organizacje zaprzyjaźnione • Sponsorzy
+      </p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <!-- Placeholdery typograficzne gotowe do podmiany na pliki <img src="img/logo-..."> -->
+        <div class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex items-center justify-center text-center shadow-sm hover:border-alpine/40 transition-colors">
+          <span class="font-serif font-semibold text-sm text-alpine">Polski Związek Alpinizmu</span>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex items-center justify-center text-center shadow-sm hover:border-alpine/40 transition-colors">
+          <span class="font-serif font-semibold text-sm text-alpine">Muzeum Sportu i Turystyki</span>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex items-center justify-center text-center shadow-sm hover:border-alpine/40 transition-colors">
+          <span class="font-serif font-semibold text-sm text-alpine">PTTK</span>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex items-center justify-center text-center shadow-sm hover:border-alpine/40 transition-colors">
+          <span class="font-serif font-semibold text-sm text-alpine">Warszawski Przegląd Filmów Górskich</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. LICZNIK LIKE I STOPKA ZGODNA Z PRAWEM (RODO / COOKIES)              -->
+  <!-- ===================================================================== -->
+  <footer class="bg-granite text-slate-300 pt-10 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800">
+        <div class="text-center md:text-left">
+          <p class="font-serif text-lg font-semibold text-white">Polski Klub Górski (PKG)</p>
+          <p class="text-xs text-slate-400 mt-1">Rok założenia 1957 • Warszawa • Stowarzyszenie Kultury Fizycznej</p>
+        </div>
+
+        <!-- Licznik Like -->
+        <div class="flex flex-col items-center md:items-end gap-1.5">
+          <button id="likeBtn" type="button" class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-800 hover:bg-slate-700 border border-slate-700 text-sm font-medium text-white transition-all focus:outline-none focus:ring-2 focus:ring-thistle">
+            <svg id="likeHeart" class="w-4 h-4 text-slate-400 transition-transform" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+            <span>Polub stronę klubu</span>
+            <span id="likeCount" class="px-2 py-0.5 rounded-full bg-granite text-thistle font-bold text-xs">128</span>
+          </button>
+          <span class="text-[11px] text-slate-500">Zapis lokalny w przeglądarce (możliwość podpięcia darmowego API np. CountAPI / Supabase)</span>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="currentYear">2026</span> Polski Klub Górski. Wszelkie prawa zastrzeżone.</p>
+        <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+          <button type="button" onclick="openLegalModal('rodo')" class="hover:text-white transition-colors">Polityka Prywatności (RODO)</button>
+          <button type="button" onclick="openLegalModal('cookies')" class="hover:text-white transition-colors">Polityka Cookies</button>
+          <button type="button" onclick="openCookieSettings()" class="hover:text-white transition-colors">Ustawienia Cookies</button>
+          <button type="button" onclick="openLegalModal('dostepnosc')" class="hover:text-white transition-colors">Deklaracja Dostępności</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 7. MODALE: WYSZUKIWARKA GLOBALNA, ARTYKUŁ/RODO, LIGHTBOX, COOKIES      -->
+  <!-- ===================================================================== -->
+
+  <!-- Modal Wyszukiwarki Globalnej -->
+  <div id="searchModal" class="hidden fixed inset-0 z-50 bg-granite/60 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4" role="dialog" aria-modal="true" aria-label="Wyszukiwarka strony">
+    <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="flex items-center px-4 py-3.5 border-b border-slate-200">
+        <svg class="w-5 h-5 text-alpine mr-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+        </svg>
+        <input id="globalSearchInput" type="search" placeholder="Szukaj w aktualnościach, kalendarium, rekordach, archiwum, członkach..." class="w-full text-sm sm:text-base text-granite focus:outline-none" autocomplete="off" />
+        <button id="closeSearchBtn" type="button" class="ml-2 p-1.5 rounded-lg text-slate-400 hover:text-granite hover:bg-slate-100">
+          <span class="sr-only">Zamknij</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div id="globalSearchResults" class="max-h-[60vh] overflow-y-auto p-3 space-y-1.5 text-sm">
+        <p class="text-slate-400 text-center py-8">Wpisz co najmniej 2 znaki, np. <em>Kangbaczen</em>, <em>Młotecki</em>, <em>Dziewięćsił</em> lub <em>1978</em>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Uniwersalny Modal Treści (Artykuły, Wspomnienia, Kontakt, RODO) -->
+  <div id="contentModal" class="hidden fixed inset-0 z-50 bg-granite/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-white w-full max-w-2xl max-h-[85vh] rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
+        <h3 id="contentModalTitle" class="text-xl font-bold text-alpine font-serif pr-4">Tytuł</h3>
+        <button id="closeContentModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-granite hover:bg-slate-200/70">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div id="contentModalBody" class="p-6 overflow-y-auto text-sm sm:text-base text-slate-700 leading-relaxed space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- Modal Lightbox dla Galerii -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-granite/95 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+    <button id="lightboxClose" type="button" class="absolute top-4 right-4 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="Zamknij">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+    </button>
+    <button id="lightboxPrev" type="button" class="absolute left-3 sm:left-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="Poprzednie zdjęcie">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+    </button>
+    <div class="max-w-4xl w-full flex flex-col items-center">
+      <img id="lightboxImg" src="" alt="" class="max-h-[75vh] w-auto rounded-xl shadow-2xl object-contain" />
+      <div class="mt-4 text-center text-white px-4">
+        <p id="lightboxTitle" class="font-serif text-lg font-semibold"></p>
+        <p id="lightboxDesc" class="text-xs sm:text-sm text-slate-300 mt-1"></p>
+      </div>
+    </div>
+    <button id="lightboxNext" type="button" class="absolute right-3 sm:right-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="Następne zdjęcie">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+    </button>
+  </div>
+
+  <!-- Baner Cookies (Zgodny z RODO / ePrivacy) -->
+  <div id="cookieBanner" class="hidden fixed bottom-4 left-4 right-4 z-50 max-w-4xl mx-auto bg-white rounded-2xl shadow-2xl border border-slate-200 p-5 sm:p-6">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="text-sm text-slate-600 leading-relaxed">
+        <strong class="text-alpine font-semibold block mb-1">Szanujemy Twoją prywatność (Pliki Cookies)</strong>
+        Strona Polskiego Klubu Górskiego wykorzystuje niezbędne pliki pamięci przeglądarki do prawidłowego działania (m.in. zapamiętania Twoich ustawień). Możesz zaakceptować wszystkie kategorie lub dostosować swój wybór.
+      </div>
+      <div class="flex flex-wrap sm:flex-nowrap items-center gap-2 shrink-0">
+        <button id="cookieNecessaryBtn" type="button" class="px-3.5 py-2 rounded-xl border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs sm:text-sm font-medium transition-colors">Tylko niezbędne</button>
+        <button id="cookieSettingsBtn" type="button" class="px-3.5 py-2 rounded-xl border border-alpine/30 hover:bg-alpine/5 text-alpine text-xs sm:text-sm font-medium transition-colors">Ustawienia</button>
+        <button id="cookieAcceptAllBtn" type="button" class="px-4 py-2 rounded-xl bg-alpine hover:bg-slate-800 text-white text-xs sm:text-sm font-medium transition-colors shadow-sm">Akceptuj wszystkie</button>
+      </div>
+    </div>
+    <!-- Rozwijany panel ustawień cookies -->
+    <div id="cookieSettingsPanel" class="hidden mt-4 pt-4 border-t border-slate-200 space-y-3 text-xs sm:text-sm">
+      <label class="flex items-center justify-between gap-4">
+        <span><strong class="text-granite">Niezbędne</strong> — wymagane do działania strony i zapisu zgody.</span>
+        <input type="checkbox" checked disabled class="w-4 h-4 accent-alpine" />
+      </label>
+      <label class="flex items-center justify-between gap-4 cursor-pointer">
+        <span><strong class="text-granite">Funkcjonalne</strong> — zapamiętywanie polubień i preferencji widoku.</span>
+        <input id="cookieFuncToggle" type="checkbox" checked class="w-4 h-4 accent-alpine" />
+      </label>
+      <label class="flex items-center justify-between gap-4 cursor-pointer">
+        <span><strong class="text-granite">Analityczne</strong> — anonimowe statystyki odwiedzin (obecnie wyłączone).</span>
+        <input id="cookieAnalyticsToggle" type="checkbox" class="w-4 h-4 accent-alpine" />
+      </label>
+      <div class="pt-2 flex justify-end">
+        <button id="cookieSaveCustomBtn" type="button" class="px-4 py-2 rounded-xl bg-thistle hover:bg-amber-600 text-white text-xs sm:text-sm font-medium transition-colors">Zapisz wybrane ustawienia</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 8. LOGIKA JAVASCRIPT (Dane, Nawigacja, Filtry, Wyszukiwarka, Modale)   -->
+  <!-- ===================================================================== -->
+  <script>
+    // Bezpieczny wrapper na localStorage (na wypadek trybu prywatnego lub iframe)
+    const storage = {
+      get(key) { try { return localStorage.getItem(key); } catch { return null; } },
+      set(key, val) { try { localStorage.setItem(key, val); } catch {} }
+    };
+
+    // ======================== DANE STRONY ========================
+    const newsData = [
+      {
+        id: 'news-1',
+        date: 'Zapowiedź prelekcji',
+        category: 'Wydarzenie',
+        title: 'Kangbaczen od strony lodowca Yalung — wspomnienie wyprawy Himalaje ’74',
+        excerpt: 'Zapraszamy na klubową prelekcję poświęconą historycznemu pierwszemu wejściu na dziewiczy Kangbaczen (7902 m). Pokażemy unikalne fotografie masywu Kangczendzongi z 1974 roku.',
+        content: `<p>Serdecznie zapraszamy wszystkich klubowiczów oraz sympatyków Polskiego Klubu Górskiego na spotkanie poświęcone wyprawie <strong>Himalaje ’74</strong> pod kierownictwem Piotra Młoteckiego.</p>
+        <p>26 maja 1974 roku pięcioosobowy zespół szturmowy PKG (Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Waldemar K. Olech i Zbigniew Rubinowski) stanął na niezdobytym dotąd szczycie <strong>Kangbaczen (7902 m)</strong>.</p>
+        <p>Podczas spotkania obejrzymy archiwalne przeźrocza ukazujące masyw od strony lodowca Yalung, skąd najlepiej widać zarówno sylwetkę Kangbaczena, jak i zachodni wierzchołek Kangczendzongi.</p>`
+      },
+      {
+        id: 'news-2',
+        date: 'Archiwum PKG',
+        category: 'Ogłoszenie',
+        title: 'Uruchamiamy cyfrowe archiwum historycznych tekstów klubowych',
+        excerpt: 'Dzięki ogromnej pracy Czarka, który odnalazł i uporządkował dziesiątki archiwalnych Komunikatów i relacji, rozpoczynamy publikację naszego dorobku w sieci.',
+        content: `<p>Z wielką satysfakcją informujemy o uruchomieniu nowej strony Polskiego Klubu Górskiego wraz z działem <strong>Archiwum i Wspomnienia</strong>.</p>
+        <p>Szczególne podziękowania kierujemy do Czarka za odgrzebanie i digitalizację historycznych tekstów, Komunikatów klubowych oraz materiałów z jednodniówki <em>Dziewięćsił</em>. Zachęcamy wszystkich członków do przesyłania kolejnych wspomnień, skanów i fotografii do wspólnej bazy.</p>`
+      },
+      {
+        id: 'news-3',
+        date: 'Działalność bieżąca',
+        category: 'Wyjazd',
+        title: 'Jesienny wyjazd klubowy w skałki Jury Krakowsko-Częstochowskiej',
+        excerpt: 'Tradycyjne spotkanie w Rzędkowicach: wspólne wspinanie na drogach skalnych, spacery po ostańcach oraz wieczorna biesiada przy ognisku.',
+        content: `<p>Nawiązując do wieloletniej tradycji jesiennych wyjazdów PKG w Rzędkowice, zapraszamy na weekendowe spotkanie w skałkach Jury Krakowsko-Częstochowskiej.</p>
+        <p>W programie wspinaczka o zróżnicowanym stopniu trudności (dla początkujących i zaawansowanych), wędrówki piesze oraz wieczorne śpiewanki przy ognisku. Zgłoszenia przyjmujemy drogą mailową.</p>`
+      },
+      {
+        id: 'news-4',
+        date: 'Sprawy organizacyjne',
+        category: 'Klub',
+        title: 'Zaproszenie na comiesięczne spotkanie klubowe w Warszawie',
+        excerpt: 'Omawiamy plany wyjazdowe na nadchodzący sezon, sprawy organizacyjne oraz dzielimy się wrażeniami z ostatnich wędrówek po Tatrach i Alpach.',
+        content: `<p>Zapraszamy członków oraz osoby zainteresowane wstąpieniem do Polskiego Klubu Górskiego na najbliższe spotkanie klubowe.</p>
+        <p>To doskonała okazja, by poznać starsze i młodsze pokolenie klubowiczów, opowiedzieć o własnych planach górskich oraz zapoznać się z zasadami członkostwa w PKG.</p>`
+      }
+    ];
+
+    const kalendariumData = [
+      { year: 1957, date: '14.12.1957', decade: '1957-1969', title: 'Zebranie założycielskie Klubu Turystów Górskich', desc: 'Powołanie Rady Założycielskiej w składzie: Tadeusz Banaszczyk, Halina Barańska, Krzysztof Eychler, Tadeusz Jacobi, Maria Niedziałkowska.' },
+      { year: 1958, date: '1958', decade: '1957-1969', title: 'Pierwszy Komunikat, I Walne Zgromadzenie i grań Tatr', desc: '10.01 ukazuje się pierwszy klubowy Komunikat. 20.02 I Walne Zgromadzenie (T. Jacobi prezesem, 60 członków), wpisanie do rejestru w ramach FS Sparta. P. Młotecki i A. Wachal ze wsparciem J. Stanucha przechodzą grań Tatr Polskich.' },
+      { year: 1959, date: '1959', decade: '1957-1969', title: 'Jednodniówka „Dziewięćsił” i znaczek klubowy', desc: 'Z okazji I rocznicy powstania Klubu ukazuje się jednodniówka „Dziewięćsił” i wybity zostaje znaczek klubowy. Wyprawa narciarska w Bieszczady oraz pierwsze wyjazdy w góry Bułgarii, Austrii i Jugosławii.' },
+      { year: 1960, date: '1960', decade: '1957-1969', title: 'Lokal przy ul. Wąski Dunaj 10 i I wyjazd na Kaukaz', desc: 'Klub pozyskuje lokal w kamienicy Cechu Rzemiosł Skórzanych. Pierwszy wyjazd w góry Kaukazu w rejon Polany Dombajskiej.' },
+      { year: 1962, date: '1962', decade: '1957-1969', title: 'II wyjazd na Kaukaz — Centralna Szchelda i Elbrus', desc: 'Pierwsze polskie przejście drogi „przez łopatę” (5B) na Centralnej Szcheldzie (4320 m), wejścia na Nakra Tau, Pik Wolnej Hiszpanii, Pik Szczurowskiego i Elbrus.' },
+      { year: 1963, date: '1963', decade: '1957-1969', title: 'Jubileusz 5-lecia i pierwsze odznaki „Dziewięćsiłów”', desc: 'Obchody 5-lecia KTG oraz nadanie pierwszych odznak „Dziewięćsiłów” (złota, srebrna i brązowa). III wyjazd na Kaukaz (rejon Adył-Su).' },
+      { year: 1966, date: '1966', decade: '1957-1969', title: 'Zmiana nazwy na Polski Klub Górski (PKG)', desc: 'Formalne ustalenie wielosekcyjnej struktury (turystyka kwalifikowana, alpinizm, narciarstwo). VI wyjazd na Kaukaz: wejścia na Wsch. Szcharę (5050 m), Kazbek (5047 m) i Elbrus.' },
+      { year: 1967, date: '1967', decade: '1957-1969', title: 'I Polska Wyprawa w Ałtaj Mongolski i Pik Lenina', desc: 'Wyprawa w rejon Tabun Bogdo (kier. W. Michałowski): zdobycie 14 dziewiczych szczytów. W Pamirze członkowie PKG (P. Młotecki, A. Sobolewski, Z. Staszyszyn) wchodzą na Pik Lenina (7134 m).' },
+      { year: 1970, date: '1970', decade: '1970-1979', title: 'I Polska Wyprawa Alpinistyczno-Eksploracyjna w Pamir', desc: 'Pod kier. P. Młoteckiego: wejście na Pik Lenina (7134 m) i polski kobiecy rekord wysokości Zofii Szajuk. Nazwanie trzech dziewiczych sześciotysięczników: Poronin, Warszawa i Tatry.' },
+      { year: 1972, date: '1972', decade: '1970-1979', title: 'II Wyprawa w Pamir — Korżeniewska i Kommunizma', desc: 'I polskie wejście na Pik Korżeniewskiej (7105 m) oraz II polskie wejście na Pik Kommunizma (7495 m). Anna Okopińska ustanawia polski i europejski kobiecy rekord wysokości.' },
+      { year: 1974, date: '26.05.1974', decade: '1970-1979', title: 'Zdobycie dziewiczego szczytu Kangbaczen (7902 m)', desc: 'Wyprawa „Himalaje ’74” pod kier. P. Młoteckiego. Pięcioosobowy zespół PKG (W. Brański, W. Kłaput, M. Malatyński, W. Olech, Z. Rubinowski) zdobywa niezdobyty dotąd szczyt w masywie Kangczendzongi.' },
+      { year: 1977, date: '1977', decade: '1970-1979', title: 'Sekcja Alpinizmu w PZA, książka i Denali', desc: 'Sekcja Alpinizmu PKG staje się członkiem PZA. Ukazuje się książka „Kangbaczen zdobyty”. E. Miszczak-Piekarczyk jako pierwsza Polka zdobywa Denali (McKinley) na Alasce.' },
+      { year: 1978, date: '19.05 i 23.05.1978', decade: '1970-1979', title: 'Historyczna wyprawa na masyw Kangczendzongi', desc: 'Dziewiczy wierzchołek Kangczendzongi Południowej (8490 m — E. Chrobak, W. Wróż) oraz Kangczendzongi Środkowej (8496 m — W. Brański, A. Heinrich, K. W. Olech). Dwukrotny polski rekord wysokości.' },
+      { year: 1980, date: '1980', decade: '1980-1989', title: 'Wyprawa „Kolumbia 80” i znaczek Poczty Polskiej', desc: 'Wejścia na Bolivar (5770 m), Chimborazo (6310 m) i Cotopaxi (5947 m). Poczta Polska wydaje znaczek upamiętniający wyprawę na Kangczendzongę, a Mennica plakietki „Tryptyk himalajski”.' },
+      { year: 1981, date: '17.09.1981', decade: '1980-1989', title: 'Wyprawa „Maszebrum 1981” w Karakorum', desc: 'A. Heinrich, M. Malatyński i P. Nowacki zdobywają dziewiczy pd.-wsch. wierzchołek Maszebrum (7860 m). W wyniku dramatycznego biwaku na zejściu giną Malatyński i Nowacki.' },
+      { year: 1984, date: '1984–1986', decade: '1980-1989', title: 'I i II wyprawa PKG na Alaskę oraz Satopanth', desc: 'Penetracja Gór Wrangla i św. Eljasza na Alasce — łącznie 20 dziewiczych szczytów. W 1984 r. wyprawa w Himalaje Garhwalu i wejście na Satopanth (7075 m).' },
+      { year: 1987, date: '1987', decade: '1980-1989', title: 'Wyprawa „Aconcagua 87”', desc: 'II wyprawa PKG w Andy (kier. A. Gardas): wejście na Aconcaguę (6960 m) czterema różnymi drogami, w tym 1. polskie wejście kobiece.' },
+      { year: 1988, date: '1988', decade: '1980-1989', title: 'II wyprawa w Karakorum — Batura I (7785 m)', desc: 'A. Heinrich, P. Kubalski i V. Stallbohm osiągają główny wierzchołek masywu Batury (3. wejście na świecie). Pod koniec roku klub nominalnie liczy 787 osób.' },
+      { year: 1989, date: '1989', decade: '1980-1989', title: 'Wyprawa „Alaska 89” na Denali', desc: 'Ekipa pod kier. Leszka Cichego zdobywa Denali (6187 m) dwoma drogami, w tym trudnym filarem Cassina; na szczycie staje m.in. Piotr Młotecki.' },
+      { year: 1998, date: '05.10.1998', decade: '1990-2008', title: 'Obchody 40-lecia Polskiego Klubu Górskiego', desc: 'Uroczystości w Domu Wspólnoty Polskiej na Krakowskim Przedmieściu, wystawa fotograficzna „Od gór zielonych po Wielkie Himalaje” oraz projekcje filmów.' },
+      { year: 2000, date: '2000', decade: '1990-2008', title: 'Spis 1140 członków PKG od zarania', desc: 'Andrzej Sobolewski opracowuje Księgę osiągnięć PKG oraz pełną listę 1140 osób, które uzyskały członkostwo klubu od 1957 roku.' },
+      { year: 2003, date: '2003', decade: '1990-2008', title: 'Pożegnanie P. Młoteckiego i wznowienie „Dziewięćsiłu”', desc: '17.06 umiera Piotr Młotecki. Wznowienie jednodniówki „Dziewięćsił”. Liczni członkowie PKG odznaczeni medalem 100-lecia Organizacji Taternickich w Polsce.' },
+      { year: 2005, date: '2005', decade: '1990-2008', title: 'Wpis do rejestru nr 92 i wyprawa w Andy', desc: 'Wpisanie PKG do rejestru stowarzyszeń kultury fizycznej Urzędu m.st. Warszawy pod nr 92. Wyprawa w Andy (Aconcagua) w 70-lecie I polskiej wyprawy andyjskiej.' },
+      { year: 2008, date: '2008', decade: '1990-2008', title: '50-lecie PKG, Kronika Jubileuszowa i Mustagh Ata', desc: 'Wystawa „Kangczendzonga — polska góra”, wydanie „Kroniki Jubileuszowej — 50 lat PKG” przez A. Sobolewskiego. W. Lewandowski z towarzyszami zdobywa Mustagh Ata (7546 m).' }
+    ];
+
+    const membersData = [
+      { name: 'Tadeusz Jacobi', roles: ['Założyciel 1957', 'Prezes Klubu'], info: 'Współzałożyciel i pierwszy prezes KTG/PKG (1958–1979), odznaczony Krzyżem Kawalerskim OOP.' },
+      { name: 'Halina Barańska', roles: ['Założyciel 1957'], info: 'Członkini Rady Założycielskiej (1957), pierwsza wiceprezes Klubu.' },
+      { name: 'Tadeusz Banaszczyk', roles: ['Założyciel 1957'], info: 'Członek Rady Założycielskiej Klubu Turystów Górskich (14.12.1957).' },
+      { name: 'Krzysztof Eychler', roles: ['Założyciel 1957'], info: 'Członek Rady Założycielskiej (1957), pierwszy skarbnik Klubu.' },
+      { name: 'Maria Niedziałkowska', roles: ['Założyciel 1957'], info: 'Członkini Rady Założycielskiej Klubu Turystów Górskich (1957).' },
+      { name: 'Piotr Młotecki', roles: ['Prezes Klubu', 'Członek Honorowy', 'Zdobywca Himalajów/Pamiru'], info: 'Honorowy Prezes PKG, kierownik wypraw na Kangbaczen (1974), Kangczendzongę (1978), Maszebrum (1981) i Baturę (1988); zdobywca Piku Lenina i Denali.' },
+      { name: 'Jerzy Wesołowski', roles: ['Prezes Klubu', 'Członek Honorowy'], info: 'Drugi prezes PKG (od 1979 r.), Członek Honorowy PZA.' },
+      { name: 'Wojciech Brański', roles: ['Prezes Klubu', 'Zdobywca Himalajów/Pamiru'], info: 'Prezes PKG (od 2004 r.), zdobywca dziewiczego Kangbaczena (1974) i Kangczendzongi Środkowej (1978), autor książki o Himalajach.' },
+      { name: 'Waldemar K. Olech', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Zdobywca Kangbaczena (1974) i Kangczendzongi Środkowej (1978), kierownik wypraw w Hindukusz i na Satopanth.' },
+      { name: 'Zbigniew Rubinowski', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Zdobywca Kangbaczena (1974) i Noszaka (1960), kierownik wyprawy na Dunagiri (1978).' },
+      { name: 'Wiesław Kłaput', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Uczestnik wyprawy Himalaje ’74, zdobywca dziewiczego Kangbaczena (7902 m).' },
+      { name: 'Marek Malatyński', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Zdobywca Kangbaczena (1974) i Maszebrum (1981), autor książki „W cieniu Kangczendzongi”.' },
+      { name: 'Andrzej (Zygmunt) Heinrich', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Zdobywca Kangczendzongi Środkowej (1978), Maszebrum (1981), Batury I (1988) oraz Kunjang Czhisz.' },
+      { name: 'Eugeniusz Chrobak', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Zdobywca dziewiczego wierzchołka Kangczendzongi Południowej (8490 m, 1978).' },
+      { name: 'Wojciech Wróż', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Zdobywca Kangczendzongi Południowej (1978), autor książki „Święta góra Sikkimu”.' },
+      { name: 'Zofia Szajuk (Pietraszek)', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Zdobywczyni Piku Lenina (7134 m, 1970) — ustanowiła polski kobiecy rekord wysokości.' },
+      { name: 'Anna Okopińska', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Zdobywczyni Piku Kommunizma (7495 m, 1972) z ekipą PKG — polski i europejski kobiecy rekord wysokości.' },
+      { name: 'Andrzej Sobolewski', roles: ['Członek Honorowy', 'Zdobywca Himalajów/Pamiru'], info: 'Zdobywca Piku Lenina (1967), kronikarz PKG (lista 1140 członków, Kronika 50-lecia), Członek Honorowy PZA.' },
+      { name: 'Stanisław Wdowiak', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Wybitny filmowiec i fotograf górski, autor nagradzanych filmów „Kangbaczen zdobyty” i „Tryptyk himalajski”.' },
+      { name: 'Jerzy Stanuch', roles: ['Zdobywca Himalajów/Pamiru'], info: 'Wiceprezes PKG, kierownik wyprawy na Kilimandżaro i Meru (1974), współtwórca przejścia grani Tatr (1958).' },
+      { name: 'Zbigniew Pawłowski', roles: ['Prezes Klubu'], info: 'Prezes Zarządu PKG w latach 90. (wybrany w 1990 i 1993 r.).' },
+      { name: 'Jerzy Buczyński', roles: ['Prezes Klubu'], info: 'Prezes PKG wybrany w 2001 roku, aktywny wspinacz skalny i organizator.' },
+      { name: 'Bolesław Chwaściński', roles: ['Członek Honorowy'], info: 'Wybitny alpinista, historyk gór i Członek Honorowy PKG.' }
+    ];
+
+    const archiveData = [
+      { title: 'Jednodniówka „Dziewięćsił” (1959 & 2003)', type: 'Wydawnictwo klubowe', year: '1959 / 2003', summary: 'Historyczna jednodniówka wydana z okazji I rocznicy powstania Klubu oraz jej wznowienie z 2003 roku z inicjatywy A. Młoteckiej ku pamięci Piotra Młoteckiego.' },
+      { title: 'Komunikaty klubowe PKG (od 1958 r.)', type: 'Archiwum prasowe', year: '1958–2008', summary: 'Podstawowe źródło wiedzy o działalności klubu od 10 stycznia 1958 r. — relacje z wyjazdów, uchwały i kronika życia codziennego.' },
+      { title: '„Kangbaczen zdobyty” (red. P. Młotecki)', type: 'Książka', year: '1977', summary: 'Wydawnictwo „Sport i Turystyka”. Zbiór autentycznych relacji uczestników historycznej wyprawy PKG w Himalaje Nepalu z 1974 roku.' },
+      { title: '„W cieniu Kangczendzongi” (M. Malatyński)', type: 'Książka', year: '1978', summary: 'Wydawnictwo Iskry. Barwna opowieść Marka Malatyńskiego o zmaganiach na dziewiczym Kangbaczenie (7902 m).' },
+      { title: '„Święta góra Sikkimu” (W. Wróż)', type: 'Książka', year: '1982', summary: 'Relacja Wojciecha Wróża z wyprawy Polskiego Klubu Górskiego na masyw Kangczendzongi w 1978 roku.' },
+      { title: '„Dwie Kangczendzongi” (red. P. Młotecki)', type: 'Książka', year: '1983', summary: 'Wydawnictwo „Sport i Turystyka”. Pełna dokumentacja zdobycia Kangczendzongi Południowej i Środkowej.' },
+      { title: '„Kronika Jubileuszowa — 50 lat PKG” (A. Sobolewski)', type: 'Kronika', year: '2008', summary: 'Ilustrowane opracowanie wydane własnym sumptem na półwiecze klubu, dokumentujące wyprawy, ludzi i nagrody.' }
+    ];
+
+    const memoirsData = [
+      {
+        title: 'Piwnica przy Szerokim Dunaju — serce klubu',
+        author: 'Opracowanie klubowe',
+        excerpt: 'Przez ponad trzy dekady lokal przy ul. Wąski/Szeroki Dunaj 10 był miejscem, gdzie rodziły się plany wypraw w Kaukaz, Pamir i Himalaje.',
+        full: '<p>Pozyskany w 1960 roku lokal w kamienicy Cechu Rzemiosł Skórzanych, a szczególnie wyremontowana w 1979 roku piwnica klubowa, stały się legendarnym punktem na górskiej mapie Warszawy.</p><p>To tam odbywały się wystawy fotograficzne („Trzy pełnie w Himalajach”, „Maszebrum 1981”), przeglądy slajdów oraz gorące dyskusje przed kolejnymi ekspedycjami.</p>'
+      },
+      {
+        title: 'Tryptyk himalajski — trzy dziewicze szczyty w jednym masywie',
+        author: 'Z archiwum PKG',
+        excerpt: 'Kangbaczen (1974), Kangczendzonga Południowa i Środkowa (1978) to unikalne w skali światowej osiągnięcie jednego klubu.',
+        full: '<p>Mennica Państwowa w 1980 roku uwieczniła to dokonanie na pamiątkowych plakietkach „Tryptyk himalajski”. Zdobycie trzech dziewiczych wierzchołków w potężnym masywie Kangczendzongi na stałe wpisało Polski Klub Górski do złotej księgi światowego himalaizmu.</p>'
+      }
+    ];
+
+    const recordsMen = [
+      { year: '1818', peak: 'Mont Blanc', height: '4807', range: 'Alpy', team: 'Antoni Malczewski', pkg: false, virgin: false },
+      { year: '1850', peak: 'Ararat', height: '5156', range: 'Ararat', team: 'Józef Chodźko', pkg: false, virgin: false },
+      { year: '1852', peak: 'Demawend', height: '5670', range: 'Elburs', team: 'Józef Czarnota', pkg: false, virgin: false },
+      { year: '1934', peak: 'Mercedario', height: '6800', range: 'Andy', team: 'Stanisław Daszyński, Adam Karpiński, Stefan Osiecki, Wiktor Ostrowski', pkg: false, virgin: true },
+      { year: '1934', peak: 'Aconcagua', height: '6959', range: 'Andy', team: 'Stefan Daszyński, Konstanty Narkiewicz-Jodko, Stefan Osiecki, Wiktor Ostrowski', pkg: false, virgin: false },
+      { year: '1939', peak: 'Nanda Devi Wsch.', height: '7434', range: 'Himalaje', team: 'Jakub Bujak, Janusz Klarner', pkg: false, virgin: true },
+      { year: '1960', peak: 'Noszak¹', height: '7492', range: 'Hindukusz', team: 'K. Berbeka, S. Biel, J. Krajski, S. Kuliński, J. Mostowski, Z. Rubinowski, S. Zierhoffer', pkg: true, virgin: false },
+      { year: '1971', peak: 'Kunjang Czhisz', height: '7852', range: 'Karakorum', team: 'Zygmunt Heinrich, Jan Stryczyński, Ryszard Szafirski, Andrzej Zawada', pkg: false, virgin: true },
+      { year: '1974', peak: 'Kangbaczen', height: '7902', range: 'Himalaje', team: 'Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Waldemar K. Olech, Zbigniew Rubinowski', pkg: true, virgin: true },
+      { year: '1975', peak: 'Broad Peak Middle²', height: '8016', range: 'Karakorum', team: 'Kazimierz Głazek, Marek Kęsicki, Janusz Kuliś, Bohdan Nowaczyk, Andrzej Sikorski', pkg: false, virgin: true },
+      { year: '1975', peak: 'Gaszerbrum II', height: '8035', range: 'Karakorum', team: 'Leszek Cichy, Janusz Onyszkiewicz, Krzysztof Zdzitowiecki', pkg: false, virgin: false },
+      { year: '1978 (V)', peak: 'Kangczendzonga Południowa', height: '8476 / 8490', range: 'Himalaje', team: 'Eugeniusz Chrobak, Wojciech Wróż', pkg: true, virgin: true },
+      { year: '1978 (V)', peak: 'Kangczendzonga Środkowa', height: '8482 / 8496', range: 'Himalaje', team: 'Wojciech Brański, Zygmunt Heinrich, Waldemar K. Olech', pkg: true, virgin: true },
+      { year: '1978 (X)', peak: 'Mount Everest', height: '8848', range: 'Himalaje', team: 'Wanda Rutkiewicz', pkg: false, virgin: false }
+    ];
+
+    const recordsWomen = [
+      { year: '1889', peak: 'Ararat', height: '5156 (ok. 5100)', range: 'Ararat', team: 'Julia Młokosiewiczówna', pkg: false, virgin: false },
+      { year: '1914', peak: 'Grossvenediger³', height: '3674', range: 'Alpy', team: 'Elżbieta Michalewska', pkg: false, virgin: false },
+      { year: '1958', peak: 'Elbrus', height: '5633', range: 'Kaukaz', team: 'Helena Hajdukiewicz, Bogna Skoczylasowa, Krystyna Sałyga, Zofia Siwak (Klauznicer)', pkg: false, virgin: false },
+      { year: '1966', peak: 'Kharposhte Yakhi', height: '5698', range: 'Hindukusz', team: 'Ewa Śledziewska', pkg: false, virgin: false },
+      { year: '1966', peak: 'Aspe Safed', height: '6607 (ok. 6500)', range: 'Hindukusz', team: 'Danuta Topczewska-Baranowska', pkg: false, virgin: false },
+      { year: '1970', peak: 'Pik Lenina', height: '7134', range: 'Pamir', team: 'Zofia Szajuk (Pietraszek) z ekipą PKG', pkg: true, virgin: false },
+      { year: '1972', peak: 'Pik Kommunizma', height: '7483 / 7495', range: 'Pamir', team: 'Anna Okopińska z ekipą PKG', pkg: true, virgin: false },
+      { year: '1972', peak: 'Noszak', height: '7492', range: 'Hindukusz', team: 'Alison Chadwick-Onyszkiewicz, Ewa Czarniecka, Wanda Rutkiewicz (KW Warszawa)', pkg: false, virgin: false },
+      { year: '1975', peak: 'Gaszerbrum III⁴', height: '7952', range: 'Karakorum', team: 'Alison Chadwick-Onyszkiewicz, Wanda Rutkiewicz (KW Warszawa)', pkg: false, virgin: true },
+      { year: '1975', peak: 'Gaszerbrum II⁵', height: '8035', range: 'Karakorum', team: 'Halina Krüger-Syrokomska, Anna Okopińska', pkg: false, virgin: false },
+      { year: '1978', peak: 'Mount Everest', height: '8848', range: 'Himalaje', team: 'Wanda Rutkiewicz (z ekipą K. Herrligkoffera)', pkg: false, virgin: false }
+    ];
+
+    const galleryData = [
+      { id: 0, cat: 'Himalaje i Wysokie Góry', title: 'Świt nad masywem Himalajów', desc: 'Wysokogórska panorama o wschodzie słońca — inspiracja dla wypraw PKG.', url: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80' },
+      { id: 1, cat: 'Ludzie na szlaku', title: 'Wędrówka granią w warunkach zimowych', desc: 'Zimowe przejścia graniowe w Tatrach i Alpach to fundament szkolenia klubowego.', url: 'https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1000&q=80' },
+      { id: 2, cat: 'Himalaje i Wysokie Góry', title: 'Lodowcowe ściany wysokich gór', desc: 'Tereny lodowcowe przypominające podejścia w Pamirze i Karakorum.', url: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80' },
+      { id: 3, cat: 'Archiwum wypraw', title: 'Obóz bazowy pod szczytami', desc: 'Namioty rozbite na morenie lodowca — miejsce odpoczynku i planowania ataku szczytowego.', url: 'https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80' },
+      { id: 4, cat: 'Ludzie na szlaku', title: 'Wspinaczka w skalnym terenie', desc: 'Letnia działalność wspinaczkowa w skałkach i górach typu alpejskiego.', url: 'https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=1000&q=80' },
+      { id: 5, cat: 'Archiwum wypraw', title: 'Narciarstwo wysokogórskie', desc: 'Sekcja narciarska PKG od 1959 roku organizuje zimowe wyprawy skiturowe.', url: 'https://images.unsplash.com/photo-1519904981063-b0cf448d479e?auto=format&fit=crop&w=1000&q=80' }
+    ];
+
+    // ======================== NAWIGACJA I ZAKŁADKI ========================
+    const validTabs = ['aktualnosci', 'o-nas', 'kalendarium', 'czlonkowie', 'archiwum', 'galeria'];
+
+    function switchTab(tabId, scrollToMain = false) {
+      if (!validTabs.includes(tabId)) tabId = 'aktualnosci';
+
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      const activePanel = document.getElementById('tab-' + tabId);
+      if (activePanel) activePanel.classList.remove('hidden');
+
+      // Aktualizacja stylów przycisków desktop i mobile
+      document.querySelectorAll('.nav-tab, .mobile-nav-tab').forEach(btn => {
+        const isActive = btn.dataset.tab === tabId;
+        btn.classList.toggle('bg-alpine', isActive);
+        btn.classList.toggle('text-white', isActive);
+        btn.classList.toggle('text-slate-700', !isActive);
+        btn.classList.toggle('hover:bg-slate-100', !isActive);
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+
+      // Aktualizacja hasha URL
+      if (window.location.hash !== '#' + tabId) {
+        history.replaceState(null, '', '#' + tabId);
+      }
+
+      // Zamknij menu mobilne
+      document.getElementById('mobileMenu').classList.add('hidden');
+      document.getElementById('hamburgerIcon').classList.remove('hidden');
+      document.getElementById('closeMenuIcon').classList.add('hidden');
+      document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', 'false');
+
+      if (scrollToMain) {
+        document.getElementById('mainContent').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // ======================== RENDEROWANIE SEKCJI ========================
+    function renderNews() {
+      const grid = document.getElementById('newsGrid');
+      grid.innerHTML = newsData.map(item => `
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-3">
+              <span class="px-2.5 py-1 rounded-full bg-alpine/10 text-alpine font-semibold">${item.category}</span>
+              <span class="text-slate-500">${item.date}</span>
+            </div>
+            <h3 class="text-xl font-bold text-granite leading-snug mb-2.5">${item.title}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">${item.excerpt}</p>
+          </div>
+          <div>
+            <button type="button" onclick="openNewsModal('${item.id}')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-ice hover:text-alpine transition-colors">
+              Czytaj więcej
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    let currentDecade = 'all';
+    function renderKalendarium() {
+      const query = document.getElementById('kalendariumSearch').value.trim().toLowerCase();
+      const filtered = kalendariumData.filter(ev => {
+        const matchDecade = currentDecade === 'all' || ev.decade === currentDecade;
+        const matchQuery = !query || ev.title.toLowerCase().includes(query) || ev.desc.toLowerCase().includes(query) || String(ev.year).includes(query);
+        return matchDecade && matchQuery;
+      });
+
+      const container = document.getElementById('timelineContainer');
+      if (!filtered.length) {
+        container.innerHTML = `<p class="pl-6 text-slate-500 text-sm py-6">Brak wpisów spełniających kryteria wyszukiwania.</p>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(ev => `
+        <div class="relative pl-6 sm:pl-8">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-white border-4 border-alpine shadow-sm"></span>
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:border-ice/50 transition-colors">
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-thistle mb-1">${ev.date}</span>
+            <h3 class="text-lg font-bold text-alpine">${ev.title}</h3>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">${ev.desc}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    let currentMemberRole = 'all';
+    function renderMembers() {
+      const query = document.getElementById('memberSearch').value.trim().toLowerCase();
+      const filtered = membersData.filter(m => {
+        const matchRole = currentMemberRole === 'all' || m.roles.includes(currentMemberRole);
+        const matchQuery = !query || m.name.toLowerCase().includes(query) || m.info.toLowerCase().includes(query);
+        return matchRole && matchQuery;
+      });
+
+      const tbody = document.getElementById('membersTableBody');
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="3" class="py-8 text-center text-slate-500">Nie znaleziono osób o podanych kryteriach.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(m => `
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <td class="py-3.5 px-5 font-semibold text-granite whitespace-nowrap">${m.name}</td>
+          <td class="py-3.5 px-5">
+            <div class="flex flex-wrap gap-1.5">
+              ${m.roles.map(r => `<span class="px-2 py-0.5 rounded-md text-xs font-medium bg-alpine/10 text-alpine">${r}</span>`).join('')}
+            </div>
+          </td>
+          <td class="py-3.5 px-5 text-slate-600">${m.info}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderArchive() {
+      const query = document.getElementById('archiveSearch').value.trim().toLowerCase();
+      const filtered = archiveData.filter(a => !query || a.title.toLowerCase().includes(query) || a.summary.toLowerCase().includes(query));
+      const grid = document.getElementById('archiveGrid');
+      grid.innerHTML = filtered.map(a => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+              <span class="font-semibold text-thistle">${a.type}</span>
+              <span>${a.year}</span>
+            </div>
+            <h3 class="text-lg font-bold text-alpine mb-2">${a.title}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">${a.summary}</p>
+          </div>
+        </div>
+      `).join('') || `<p class="text-slate-500 text-sm col-span-full">Brak wyników w archiwum.</p>`;
+    }
+
+    function renderMemoirs() {
+      document.getElementById('memoirsGrid').innerHTML = memoirsData.map((m, idx) => `
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-ice">${m.author}</span>
+            <h3 class="text-xl font-bold text-alpine mt-1 mb-2">${m.title}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">${m.excerpt}</p>
+          </div>
+          <button type="button" onclick="openMemoirModal(${idx})" class="text-sm font-semibold text-alpine hover:text-ice inline-flex items-center gap-1">Czytaj wspomnienie &rarr;</button>
+        </article>
+      `).join('');
+    }
+
+    function renderRecords() {
+      const buildRow = r => `
+        <tr class="${r.pkg ? 'bg-amber-50/50' : ''} hover:bg-slate-50 transition-colors">
+          <td class="py-3 px-4 font-semibold text-granite whitespace-nowrap">${r.year}</td>
+          <td class="py-3 px-4 font-medium text-alpine">
+            ${r.virgin ? `<strong class="font-bold">${r.peak}</strong>` : r.peak}
+            <div class="inline-flex gap-1 ml-1.5">
+              ${r.pkg ? '<span class="px-1.5 py-0.5 rounded bg-thistle/20 text-thistle text-[10px] font-bold">PKG</span>' : ''}
+              ${r.virgin ? '<span class="px-1.5 py-0.5 rounded bg-alpine text-white text-[10px] font-medium">Dziewiczy</span>' : ''}
+            </div>
+          </td>
+          <td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700">${r.height}</td>
+          <td class="py-3 px-4 text-slate-600">${r.range}</td>
+          <td class="py-3 px-4 text-slate-700">${r.team}</td>
+        </tr>
+      `;
+      document.getElementById('recordsMenBody').innerHTML = recordsMen.map(buildRow).join('');
+      document.getElementById('recordsWomenBody').innerHTML = recordsWomen.map(buildRow).join('');
+    }
+
+    let currentGalleryCat = 'all';
+    let filteredGallery = [...galleryData];
+    let lightboxIndex = 0;
+
+    function renderGallery() {
+      filteredGallery = galleryData.filter(g => currentGalleryCat === 'all' || g.cat === currentGalleryCat);
+      document.getElementById('galleryGrid').innerHTML = filteredGallery.map((g, idx) => `
+        <figure onclick="openLightbox(${idx})" class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] cursor-pointer shadow-sm border border-slate-200">
+          <img src="${g.url}" alt="${g.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x600/1E3A5F/F8FAFC?text=PKG+Galeria'" />
+          <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-granite/90 via-granite/40 to-transparent p-4 text-white">
+            <span class="text-[10px] uppercase tracking-wider text-thistle font-semibold">${g.cat}</span>
+            <p class="font-serif font-semibold text-base leading-snug">${g.title}</p>
+          </figcaption>
+        </figure>
+      `).join('');
+    }
+
+    // ======================== LIGHTBOX ========================
+    function openLightbox(idx) {
+      lightboxIndex = idx;
+      updateLightbox();
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+    function updateLightbox() {
+      const item = filteredGallery[lightboxIndex];
+      if (!item) return;
+      document.getElementById('lightboxImg').src = item.url;
+      document.getElementById('lightboxImg').alt = item.title;
+      document.getElementById('lightboxTitle').textContent = item.title;
+      document.getElementById('lightboxDesc').textContent = item.desc;
+    }
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    // ======================== MODALE TREŚCI ========================
+    function openContentModal(title, html) {
+      document.getElementById('contentModalTitle').textContent = title;
+      document.getElementById('contentModalBody').innerHTML = html;
+      document.getElementById('contentModal').classList.remove('hidden');
+    }
+    function closeContentModal() {
+      document.getElementById('contentModal').classList.add('hidden');
+    }
+    function openNewsModal(id) {
+      const item = newsData.find(n => n.id === id);
+      if (item) openContentModal(item.title, item.content);
+    }
+    function openMemoirModal(idx) {
+      const item = memoirsData[idx];
+      if (item) openContentModal(item.title, item.full);
+    }
+    function openContactModal() {
+      openContentModal('Kontakt z Polskim Klubem Górskim', `
+        <p>Masz pytanie dotyczące członkostwa, archiwum klubowego lub nadchodzących prelekcji? Skontaktuj się z nami bezpośrednio:</p>
+        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2 text-sm">
+          <p><strong>E-mail:</strong> <a href="mailto:kontakt@pkg-warszawa.pl" class="text-ice hover:underline">kontakt@pkg-warszawa.pl</a></p>
+          <p><strong>Siedziba:</strong> Warszawa, ul. Noakowskiego 10 m. 12 (spotkania w wybrane czwartki o 18:00)</p>
+          <p><strong>Nr w rejestrze stowarzyszeń:</strong> 92 (Urząd m.st. Warszawy)</p>
+        </div>
+        <p class="text-xs text-slate-500">Wskazówka: Po wdrożeniu strony możesz podpiąć tu darmowy formularz kontaktowy (np. Formspree lub Web3Forms) bez konieczności posiadania własnego serwera pocztowego.</p>
+      `);
+    }
+    function openLegalModal(type) {
+      const docs = {
+        rodo: {
+          title: 'Polityka Prywatności (RODO)',
+          body: `<p><strong>1. Administrator Danych Osobowych</strong><br>Administratorem danych osobowych jest stowarzyszenie <strong>Polski Klub Górski (PKG)</strong> z siedzibą w Warszawie (wpis do rejestru stowarzyszeń kultury fizycznej m.st. Warszawy pod nr 92).</p>
+          <p><strong>2. Zakres i cel przetwarzania</strong><br>Strona ma charakter informacyjno-archiwalny i nie zbiera danych osobowych bez wyraźnej zgody użytkownika. W przypadku kontaktu mailowego dane przetwarzane są wyłącznie w celu udzielenia odpowiedzi (art. 6 ust. 1 lit. f RODO).</p>
+          <p><strong>3. Prawa użytkownika</strong><br>Każdej osobie przysługuje prawo dostępu do swoich danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania oraz prawo wniesienia skargi do Prezesa UODO.</p>`
+        },
+        cookies: {
+          title: 'Polityka Plików Cookies',
+          body: `<p>Strona wykorzystuje wyłącznie mechanizmy pamięci lokalnej przeglądarki (<em>localStorage</em>) w celu zapamiętania Twoich preferencji dotyczących zgody na cookies oraz licznika polubień strony.</p>
+          <p>Nie stosujemy inwazyjnych plików śledzących ani reklamowych podmiotów trzecich. W każdej chwili możesz zmienić swoje ustawienia, klikając „Ustawienia Cookies” w stopce strony.</p>`
+        },
+        dostepnosc: {
+          title: 'Deklaracja Dostępności',
+          body: `<p>Polski Klub Górski zobowiązuje się zapewnić dostępność swojej strony internetowej zgodnie ze standardem <strong>WCAG 2.1 na poziomie AA</strong>.</p>
+          <p>Strona posiada semantyczną strukturę nagłówków, wysoki kontrast tekstów, pełną obsługę klawiatury (w tym klawisz <code>Esc</code> zamykający okna modalne) oraz responsywny układ dostosowany do urządzeń mobilnych.</p>`
+        }
+      };
+      if (docs[type]) openContentModal(docs[type].title, docs[type].body);
+    }
+
+    // ======================== WYSZUKIWARKA GLOBALNA ========================
+    function runGlobalSearch(q) {
+      const box = document.getElementById('globalSearchResults');
+      const query = q.trim().toLowerCase();
+      if (query.length < 2) {
+        box.innerHTML = `<p class="text-slate-400 text-center py-8">Wpisz co najmniej 2 znaki, np. <em>Kangbaczen</em>, <em>Młotecki</em>, <em>Dziewięćsił</em> lub <em>1978</em>.</p>`;
+        return;
+      }
+
+      const results = [];
+      newsData.forEach(n => {
+        if (n.title.toLowerCase().includes(query) || n.excerpt.toLowerCase().includes(query))
+          results.push({ cat: 'Aktualności', title: n.title, tab: 'aktualnosci', action: () => openNewsModal(n.id) });
+      });
+      kalendariumData.forEach(k => {
+        if (k.title.toLowerCase().includes(query) || k.desc.toLowerCase().includes(query) || String(k.year).includes(query))
+          results.push({ cat: `Kalendarium (${k.year})`, title: k.title, tab: 'kalendarium', action: () => { document.getElementById('kalendariumSearch').value = q; renderKalendarium(); } });
+      });
+      membersData.forEach(m => {
+        if (m.name.toLowerCase().includes(query) || m.info.toLowerCase().includes(query))
+          results.push({ cat: 'Członkowie', title: m.name, tab: 'czlonkowie', action: () => { document.getElementById('memberSearch').value = m.name; renderMembers(); } });
+      });
+      archiveData.forEach(a => {
+        if (a.title.toLowerCase().includes(query) || a.summary.toLowerCase().includes(query))
+          results.push({ cat: 'Archiwum', title: a.title, tab: 'archiwum', action: () => { switchArchiveSubtab('teksty'); document.getElementById('archiveSearch').value = q; renderArchive(); } });
+      });
+      [...recordsMen, ...recordsWomen].forEach(r => {
+        if (r.peak.toLowerCase().includes(query) || r.team.toLowerCase().includes(query) || r.year.includes(query))
+          results.push({ cat: `Rekord wysokości (${r.year})`, title: `${r.peak} (${r.height} m) — ${r.team}`, tab: 'archiwum', action: () => switchArchiveSubtab('rekordy') });
+      });
+
+      if (!results.length) {
+        box.innerHTML = `<p class="text-slate-500 text-center py-8">Brak wyników dla „${q}”.</p>`;
+        return;
+      }
+
+      window._searchActions = results.map(r => () => {
+        document.getElementById('searchModal').classList.add('hidden');
+        switchTab(r.tab, true);
+        if (r.action) r.action();
+      });
+
+      box.innerHTML = results.slice(0, 15).map((r, i) => `
+        <button type="button" onclick="window._searchActions[${i}]()" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-100 flex items-center justify-between gap-3 transition-colors">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-thistle block">${r.cat}</span>
+            <span class="text-granite font-medium">${r.title}</span>
+          </div>
+          <span class="text-slate-400 text-xs">&rarr;</span>
+        </button>
+      `).join('');
+    }
+
+    // ======================== PODZAKŁADKI ARCHIWUM ========================
+    function switchArchiveSubtab(subId) {
+      document.querySelectorAll('.archive-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('subtab-' + subId).classList.remove('hidden');
+      document.querySelectorAll('.archive-subtab').forEach(btn => {
+        const active = btn.dataset.subtab === subId;
+        btn.classList.toggle('bg-alpine', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('bg-white', !active);
+        btn.classList.toggle('text-slate-700', !active);
+        btn.classList.toggle('border', !active);
+        btn.classList.toggle('border-slate-200', !active);
+      });
+    }
+
+    // ======================== BANER COOKIES ========================
+    function openCookieSettings() {
+      document.getElementById('cookieBanner').classList.remove('hidden');
+      document.getElementById('cookieSettingsPanel').classList.remove('hidden');
+    }
+    function saveCookieChoice(choice) {
+      storage.set('pkg_cookie_consent', JSON.stringify(choice));
+      document.getElementById('cookieBanner').classList.add('hidden');
+      document.getElementById('cookieSettingsPanel').classList.add('hidden');
+    }
+
+    // ======================== INICJALIZACJA ========================
+    document.addEventListener('DOMContentLoaded', () => {
+      // Nawigacja główna
+      document.querySelectorAll('.nav-tab, .mobile-nav-tab').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab, true));
+      });
+
+      // Menu mobilne
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        const menu = document.getElementById('mobileMenu');
+        const isOpen = !menu.classList.contains('hidden');
+        menu.classList.toggle('hidden');
+        document.getElementById('hamburgerIcon').classList.toggle('hidden', !isOpen);
+        document.getElementById('closeMenuIcon').classList.toggle('hidden', isOpen);
+        document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', String(!isOpen));
+      });
+
+      // Filtry Kalendarium
+      const updateDecadeBtns = () => {
+        document.querySelectorAll('.decade-btn').forEach(b => {
+          const active = b.dataset.decade === currentDecade;
+          b.classList.toggle('bg-alpine', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('bg-white', !active);
+          b.classList.toggle('text-slate-700', !active);
+          b.classList.toggle('border', !active);
+          b.classList.toggle('border-slate-200', !active);
+        });
+      };
+      document.querySelectorAll('.decade-btn').forEach(b => {
+        b.addEventListener('click', () => { currentDecade = b.dataset.decade; updateDecadeBtns(); renderKalendarium(); });
+      });
+      document.getElementById('kalendariumSearch').addEventListener('input', renderKalendarium);
+      updateDecadeBtns();
+
+      // Filtry Członków
+      const updateMemberBtns = () => {
+        document.querySelectorAll('.member-btn').forEach(b => {
+          const active = b.dataset.role === currentMemberRole;
+          b.classList.toggle('bg-alpine', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('bg-white', !active);
+          b.classList.toggle('text-slate-700', !active);
+          b.classList.toggle('border', !active);
+          b.classList.toggle('border-slate-200', !active);
+        });
+      };
+      document.querySelectorAll('.member-btn').forEach(b => {
+        b.addEventListener('click', () => { currentMemberRole = b.dataset.role; updateMemberBtns(); renderMembers(); });
+      });
+      document.getElementById('memberSearch').addEventListener('input', renderMembers);
+      updateMemberBtns();
+
+      // Podzakładki Archiwum
+      document.querySelectorAll('.archive-subtab').forEach(b => {
+        b.addEventListener('click', () => switchArchiveSubtab(b.dataset.subtab));
+      });
+      document.getElementById('archiveSearch').addEventListener('input', renderArchive);
+      switchArchiveSubtab('teksty');
+
+      // Filtry Galerii
+      const updateGalBtns = () => {
+        document.querySelectorAll('.gal-btn').forEach(b => {
+          const active = b.dataset.cat === currentGalleryCat;
+          b.classList.toggle('bg-alpine', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('bg-white', !active);
+          b.classList.toggle('text-slate-700', !active);
+          b.classList.toggle('border', !active);
+          b.classList.toggle('border-slate-200', !active);
+        });
+      };
+      document.querySelectorAll('.gal-btn').forEach(b => {
+        b.addEventListener('click', () => { currentGalleryCat = b.dataset.cat; updateGalBtns(); renderGallery(); });
+      });
+      updateGalBtns();
+
+      // Lightbox
+      document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+      document.getElementById('lightboxPrev').addEventListener('click', () => {
+        lightboxIndex = (lightboxIndex - 1 + filteredGallery.length) % filteredGallery.length;
+        updateLightbox();
+      });
+      document.getElementById('lightboxNext').addEventListener('click', () => {
+        lightboxIndex = (lightboxIndex + 1) % filteredGallery.length;
+        updateLightbox();
+      });
+
+      // Wyszukiwarka globalna
+      const searchModal = document.getElementById('searchModal');
+      const searchInput = document.getElementById('globalSearchInput');
+      document.getElementById('openSearchBtn').addEventListener('click', () => {
+        searchModal.classList.remove('hidden');
+        setTimeout(() => searchInput.focus(), 50);
+      });
+      document.getElementById('closeSearchBtn').addEventListener('click', () => searchModal.classList.add('hidden'));
+      searchModal.addEventListener('click', e => { if (e.target === searchModal) searchModal.classList.add('hidden'); });
+      searchInput.addEventListener('input', e => runGlobalSearch(e.target.value));
+
+      // Modal treści
+      document.getElementById('closeContentModalBtn').addEventListener('click', closeContentModal);
+      document.getElementById('contentModal').addEventListener('click', e => { if (e.target.id === 'contentModal') closeContentModal(); });
+
+      // Obsługa klawiatury (Esc, strzałki w Lightbox)
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          searchModal.classList.add('hidden');
+          closeContentModal();
+          closeLightbox();
+        } else if (!document.getElementById('lightboxModal').classList.contains('hidden')) {
+          if (e.key === 'ArrowLeft') document.getElementById('lightboxPrev').click();
+          if (e.key === 'ArrowRight') document.getElementById('lightboxNext').click();
+        }
+      });
+
+      // Licznik Like
+      const likeBtn = document.getElementById('likeBtn');
+      const likeHeart = document.getElementById('likeHeart');
+      const likeCountEl = document.getElementById('likeCount');
+      let liked = storage.get('pkg_liked') === 'true';
+      let count = parseInt(storage.get('pkg_like_count') || '128', 10);
+      const renderLike = () => {
+        likeCountEl.textContent = count;
+        likeHeart.classList.toggle('text-rose-500', liked);
+        likeHeart.classList.toggle('text-slate-400', !liked);
+      };
+      likeBtn.addEventListener('click', () => {
+        liked = !liked;
+        count += liked ? 1 : -1;
+        storage.set('pkg_liked', String(liked));
+        storage.set('pkg_like_count', String(count));
+        renderLike();
+      });
+      renderLike();
+
+      // Baner Cookies
+      if (!storage.get('pkg_cookie_consent')) {
+        document.getElementById('cookieBanner').classList.remove('hidden');
+      }
+      document.getElementById('cookieNecessaryBtn').addEventListener('click', () => saveCookieChoice({ necessary: true, functional: false, analytics: false }));
+      document.getElementById('cookieAcceptAllBtn').addEventListener('click', () => saveCookieChoice({ necessary: true, functional: true, analytics: true }));
+      document.getElementById('cookieSettingsBtn').addEventListener('click', () => document.getElementById('cookieSettingsPanel').classList.toggle('hidden'));
+      document.getElementById('cookieSaveCustomBtn').addEventListener('click', () => {
+        saveCookieChoice({
+          necessary: true,
+          functional: document.getElementById('cookieFuncToggle').checked,
+          analytics: document.getElementById('cookieAnalyticsToggle').checked
+        });
+      });
+
+      // Renderowanie danych początkowych
+      renderNews();
+      renderKalendarium();
+      renderMembers();
+      renderArchive();
+      renderMemoirs();
+      renderRecords();
+      renderGallery();
+
+      // Odczyt zakładki z URL hash
+      const initialHash = window.location.hash.replace('#', '');
+      switchTab(validTabs.includes(initialHash) ? initialHash : 'aktualnosci', false);
+    });
+  </script>
+</body>
+</html>
