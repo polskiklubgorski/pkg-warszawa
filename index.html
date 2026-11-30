@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html lang="pl" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Polski Klub Górski (PKG) — Rok założenia 1957 · Warszawa</title>
-  <meta name="description" content="Oficjalna strona stowarzyszenia Polski Klub Górski (PKG) w Warszawie, założonego 14 grudnia 1957 roku. Aktualności, pełne kalendarium 1957–2008, historia wypraw na Kangbaczen i Kangczendzongę, lista członków, archiwum, Polski Rekord Wysokości i kontakt." />
-  <meta name="keywords" content="Polski Klub Górski, PKG, Warszawa, ul. Batuty 1, alpinizm, turystyka wysokogórska, narciarstwo wysokogórskie, Kangbaczen, Kangczendzonga, Polski Rekord Wysokości, PZA" />
+  <meta name="description"
+    content="Oficjalna strona stowarzyszenia Polski Klub Górski (PKG) w Warszawie, założonego 14 grudnia 1957 roku. Aktualności, pełne kalendarium 1957–2008, historia wypraw na Kangbaczen i Kangczendzongę, lista członków, archiwum, Polski Rekord Wysokości i kontakt." />
+  <meta name="keywords"
+    content="Polski Klub Górski, PKG, Warszawa, ul. Batuty 1, alpinizm, turystyka wysokogórska, narciarstwo wysokogórskie, Kangbaczen, Kangczendzonga, Polski Rekord Wysokości, PZA" />
   <meta name="author" content="Polski Klub Górski" />
   <meta name="robots" content="index, follow" />
 
   <!-- Open Graph / Media społecznościowe -->
   <meta property="og:title" content="Polski Klub Górski (PKG) — Rok założenia 1957 · Warszawa" />
-  <meta property="og:description" content="Dziedzictwo polskich wypraw wysokogórskich od 1957 roku. Aktualności, kalendarium dziejów, lista członków, archiwum tekstów, Polski Rekord Wysokości i galeria Ludzie i góry." />
+  <meta property="og:description"
+    content="Dziedzictwo polskich wypraw wysokogórskich od 1957 roku. Aktualności, kalendarium dziejów, lista członków, archiwum tekstów, Polski Rekord Wysokości i galeria Ludzie i góry." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pl_PL" />
   <meta property="og:site_name" content="Polski Klub Górski" />
@@ -44,7 +48,9 @@
   <!-- Google Fonts: Playfair Display (nagłówki) + Inter (tekst) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -70,27 +76,27 @@
     // Wektorowy zapasowy logotyp PKG (zielony dziewięćsił bezłodygowy – Carlina acaulis)
     window.PKG_LOGO_FALLBACK = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">' +
-        '<rect width="120" height="120" rx="60" fill="#ffffff"/>' +
-        '<g fill="#14532d">' +
-          '<polygon points="60,8 66,40 54,40"/>' +
-          '<polygon points="60,112 66,80 54,80"/>' +
-          '<polygon points="8,60 40,54 40,66"/>' +
-          '<polygon points="112,60 80,54 80,66"/>' +
-          '<polygon points="21,21 47,39 39,47"/>' +
-          '<polygon points="99,99 73,81 81,73"/>' +
-          '<polygon points="99,21 81,47 73,39"/>' +
-          '<polygon points="21,99 39,73 47,81"/>' +
-          '<polygon points="39,12 53,41 44,44"/>' +
-          '<polygon points="81,12 76,44 67,41"/>' +
-          '<polygon points="108,39 79,53 76,44"/>' +
-          '<polygon points="108,81 76,76 79,67"/>' +
-          '<polygon points="81,108 67,79 76,76"/>' +
-          '<polygon points="39,108 44,76 53,79"/>' +
-          '<polygon points="12,81 41,67 44,76"/>' +
-          '<polygon points="12,39 44,44 41,53"/>' +
-        '</g>' +
-        '<circle cx="60" cy="60" r="22" fill="#ffffff" stroke="#14532d" stroke-width="3.5"/>' +
-        '<text x="60" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#14532d">PKG</text>' +
+      '<rect width="120" height="120" rx="60" fill="#ffffff"/>' +
+      '<g fill="#14532d">' +
+      '<polygon points="60,8 66,40 54,40"/>' +
+      '<polygon points="60,112 66,80 54,80"/>' +
+      '<polygon points="8,60 40,54 40,66"/>' +
+      '<polygon points="112,60 80,54 80,66"/>' +
+      '<polygon points="21,21 47,39 39,47"/>' +
+      '<polygon points="99,99 73,81 81,73"/>' +
+      '<polygon points="99,21 81,47 73,39"/>' +
+      '<polygon points="21,99 39,73 47,81"/>' +
+      '<polygon points="39,12 53,41 44,44"/>' +
+      '<polygon points="81,12 76,44 67,41"/>' +
+      '<polygon points="108,39 79,53 76,44"/>' +
+      '<polygon points="108,81 76,76 79,67"/>' +
+      '<polygon points="81,108 67,79 76,76"/>' +
+      '<polygon points="39,108 44,76 53,79"/>' +
+      '<polygon points="12,81 41,67 44,76"/>' +
+      '<polygon points="12,39 44,44 41,53"/>' +
+      '</g>' +
+      '<circle cx="60" cy="60" r="22" fill="#ffffff" stroke="#14532d" stroke-width="3.5"/>' +
+      '<text x="60" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#14532d">PKG</text>' +
       '</svg>'
     );
 
@@ -106,43 +112,67 @@
       color: #0f172a;
       font-family: 'Inter', system-ui, sans-serif;
     }
-    h1, h2, h3, .font-editorial {
+
+    h1,
+    h2,
+    h3,
+    .font-editorial {
       font-family: 'Playfair Display', Georgia, serif;
     }
+
     .tab-panel {
       animation: fadeSlideIn 0.26s ease-out;
     }
+
     @keyframes fadeSlideIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
+
     /* Ukrycie paska przewijania dla przewijanych zakładek na telefonach */
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
   </style>
 </head>
+
 <body id="top" class="antialiased selection:bg-forest/15 selection:text-forest flex flex-col min-h-screen">
 
   <!-- ===================================================================== -->
   <!-- 1. HERO / ZDJĘCIE TYTUŁOWE                                             -->
   <!-- ===================================================================== -->
-  <header class="relative w-full min-h-[400px] md:min-h-[520px] lg:min-h-[580px] bg-slateDark overflow-hidden flex flex-col justify-end">
+  <header
+    class="relative w-full min-h-[400px] md:min-h-[520px] lg:min-h-[580px] bg-slateDark overflow-hidden flex flex-col justify-end">
     <!-- ZDJĘCIE GŁÓWNE: wrzuć plik hero.jpg do folderu img/ -->
-    <img src="img/hero.jpg" alt="Polski Klub Górski – panorama wysokogórska" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=2000&q=80';" class="absolute inset-0 w-full h-full object-cover object-top" />
+    <img src="img/hero.jpg" alt="Polski Klub Górski – panorama wysokogórska"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=2000&q=80';"
+      class="absolute inset-0 w-full h-full object-cover object-top" />
 
     <!-- Subtelny gradient wyłącznie przy dolnej krawędzi, aby nie zasłaniać szczytów -->
-    <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-slateDark/90 via-slateDark/45 to-transparent pointer-events-none"></div>
+    <div
+      class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-slateDark/90 via-slateDark/45 to-transparent pointer-events-none">
+    </div>
 
     <!-- Lewy dolny róg: Okrągłe logo PKG (Dziewięćsił) + nazwa klubu -->
     <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-7 md:pb-10 pt-24">
       <div class="flex items-center gap-4 md:gap-5 max-w-2xl">
-        <a href="#aktualnosci" onclick="switchTab('aktualnosci', false)" aria-label="Polski Klub Górski – strona główna" class="shrink-0 rounded-full focus:outline-none focus:ring-2 focus:ring-white">
-          <img
-            src="img/logo-pkg.jpeg"
-            alt="Logo Polskiego Klubu Górskiego – dziewięćsił"
+        <a href="#aktualnosci" onclick="switchTab('aktualnosci', false)" aria-label="Polski Klub Górski – strona główna"
+          class="shrink-0 rounded-full focus:outline-none focus:ring-2 focus:ring-white">
+          <img src="img/logo-pkg.jpeg?v=2" alt="Logo Polskiego Klubu Górskiego – dziewięćsił"
             onerror="handleLogoError(this)"
-            class="h-16 w-16 md:h-20 md:w-20 rounded-full bg-white p-1.5 shadow-lg object-contain border border-white/80"
-          />
+            class="h-16 w-16 md:h-20 md:w-20 rounded-2xl bg-white p-1.5 shadow-lg object-contain scale-110 border border-white/80" />
         </a>
         <div class="text-white drop-shadow-sm">
           <h1 class="text-2xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight leading-tight">
@@ -162,42 +192,51 @@
   <!-- ===================================================================== -->
   <!-- 2. STICKY PASEK NAWIGACJI (Zakładki + Facebook + Wyszukiwanie)         -->
   <!-- ===================================================================== -->
-  <nav aria-label="Nawigacja główna" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+  <nav aria-label="Nawigacja główna"
+    class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between gap-2 sm:gap-4 h-16">
         <!-- Poziomy pasek podstron (przewijany płynnie na telefonach) -->
-        <div class="flex items-center gap-1 sm:gap-1.5 overflow-x-auto no-scrollbar py-1" role="tablist" aria-label="Podstrony klubu">
-          <button data-tab="aktualnosci" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap" role="tab">Aktualności</button>
-          <button data-tab="o-nas" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap" role="tab">O nas</button>
-          <button data-tab="kalendarium" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap" role="tab">Kalendarium</button>
-          <button data-tab="czlonkowie" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap" role="tab">Członkowie</button>
-          <button data-tab="archiwum" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap" role="tab">Archiwum i Wspomnienia</button>
-          <button data-tab="galeria" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap" role="tab">Galeria</button>
+        <div class="flex items-center gap-1 sm:gap-1.5 overflow-x-auto no-scrollbar py-1" role="tablist"
+          aria-label="Podstrony klubu">
+          <button data-tab="aktualnosci" type="button"
+            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            role="tab">Aktualności</button>
+          <button data-tab="o-nas" type="button"
+            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            role="tab">O nas</button>
+          <button data-tab="kalendarium" type="button"
+            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            role="tab">Kalendarium</button>
+          <button data-tab="czlonkowie" type="button"
+            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            role="tab">Członkowie</button>
+          <button data-tab="archiwum" type="button"
+            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            role="tab">Archiwum i Wspomnienia</button>
+          <button data-tab="galeria" type="button"
+            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            role="tab">Galeria</button>
         </div>
 
         <!-- Prawa strona paska: Facebook + Wyszukiwanie -->
         <div class="flex items-center gap-2 shrink-0 pl-2 border-l border-slate-200 sm:border-l-0 sm:pl-0">
-          <a
-            href="https://www.facebook.com/polskiklubgorski"
-            target="_blank"
-            rel="noopener noreferrer"
+          <a href="https://www.facebook.com/polskiklubgorski" target="_blank" rel="noopener noreferrer"
             title="Polski Klub Górski na Facebooku"
             aria-label="Polski Klub Górski na Facebooku (otwiera się w nowej karcie)"
-            class="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-slate-100 hover:bg-[#1877F2] text-[#1877F2] hover:text-white border border-slate-200 hover:border-[#1877F2] transition-all focus:outline-none focus:ring-2 focus:ring-forest"
-          >
+            class="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-slate-100 hover:bg-[#1877F2] text-[#1877F2] hover:text-white border border-slate-200 hover:border-[#1877F2] transition-all focus:outline-none focus:ring-2 focus:ring-forest">
             <svg class="w-4 h-4 sm:w-[18px] sm:h-[18px]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z" />
+              <path
+                d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z" />
             </svg>
           </a>
 
-          <button
-            id="openSearchBtn"
-            type="button"
-            aria-label="Otwórz wyszukiwarkę strony"
-            class="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-slate-100 hover:bg-forest hover:text-white text-slateDark text-xs sm:text-sm font-medium transition-all border border-slate-200 focus:outline-none focus:ring-2 focus:ring-forest"
-          >
-            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+          <button id="openSearchBtn" type="button" aria-label="Otwórz wyszukiwarkę strony"
+            class="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-slate-100 hover:bg-forest hover:text-white text-slateDark text-xs sm:text-sm font-medium transition-all border border-slate-200 focus:outline-none focus:ring-2 focus:ring-forest">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"
+              aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
             </svg>
             <span class="hidden sm:inline">Wyszukiwanie</span>
           </button>
@@ -238,21 +277,32 @@
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <div class="lg:col-span-2 space-y-6 text-slate-700 leading-relaxed">
           <p class="text-lg text-slateDark font-medium">
-            Polski Klub Górski (PKG) należy do najstarszych i najbardziej zasłużonych stowarzyszeń wysokogórskich w Polsce. Jego historia rozpoczęła się <strong>14 grudnia 1957 roku</strong> w Warszawie od zebrania założycielskiego Klubu Turystów Górskich (KTG).
+            Polski Klub Górski (PKG) należy do najstarszych i najbardziej zasłużonych stowarzyszeń wysokogórskich w
+            Polsce. Jego historia rozpoczęła się <strong>14 grudnia 1957 roku</strong> w Warszawie od zebrania
+            założycielskiego Klubu Turystów Górskich (KTG).
           </p>
           <p>
-            W <strong>1966 roku</strong> zmieniono nazwę na <strong>Polski Klub Górski</strong> i sformalizowano wielosekcyjną strukturę obejmującą sekcję kwalifikowanej turystyki górskiej, sekcję alpinistyczną oraz sekcję narciarską. Od 1977 roku Sekcja Alpinizmu PKG jest członkiem <strong>Polskiego Związku Alpinizmu (PZA)</strong>. Od 1959 roku symbolem stowarzyszenia pozostaje kwiat <strong>dziewięćsiłu</strong>, obecny na znaczku klubowym i w tytule klubowej jednodniówki.
+            W <strong>1966 roku</strong> zmieniono nazwę na <strong>Polski Klub Górski</strong> i sformalizowano
+            wielosekcyjną strukturę obejmującą sekcję kwalifikowanej turystyki górskiej, sekcję alpinistyczną oraz
+            sekcję narciarską. Od 1977 roku Sekcja Alpinizmu PKG jest członkiem <strong>Polskiego Związku Alpinizmu
+              (PZA)</strong>. Od 1959 roku symbolem stowarzyszenia pozostaje kwiat <strong>dziewięćsiłu</strong>, obecny
+            na znaczku klubowym i w tytule klubowej jednodniówki.
           </p>
 
           <!-- Rada Założycielska -->
           <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
             <h3 class="text-xl font-bold text-forest mb-3">Rada Założycielska (14 grudnia 1957 r.)</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700">
-              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span> Tadeusz Banaszczyk</li>
-              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span> Halina Barańska (pierwsza wiceprezes)</li>
-              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span> Krzysztof Eychler (pierwszy skarbnik)</li>
-              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span> Tadeusz Jacobi (pierwszy prezes)</li>
-              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span> Maria Niedziałkowska</li>
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+                Tadeusz Banaszczyk</li>
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span> Halina
+                Barańska (pierwsza wiceprezes)</li>
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+                Krzysztof Eychler (pierwszy skarbnik)</li>
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+                Tadeusz Jacobi (pierwszy prezes)</li>
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-forest shrink-0"></span> Maria
+                Niedziałkowska</li>
             </ul>
           </div>
 
@@ -263,32 +313,45 @@
               <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
                 <span class="text-xs font-bold text-goldAccent uppercase tracking-wide">1967 · Ałtaj Mongolski</span>
                 <h4 class="font-semibold text-slateDark mt-1">I Polska Wyprawa w Ałtaj Mongolski</h4>
-                <p class="text-sm text-slate-600 mt-1.5">Wyprawa w rejon Tabun Bogdo (kier. W. Michałowski) zakończona zdobyciem 14 dziewiczych szczytów, w tym ośmiu czterotysięczników, oraz realizacją filmów dokumentalnych.</p>
+                <p class="text-sm text-slate-600 mt-1.5">Wyprawa w rejon Tabun Bogdo (kier. W. Michałowski) zakończona
+                  zdobyciem 14 dziewiczych szczytów, w tym ośmiu czterotysięczników, oraz realizacją filmów
+                  dokumentalnych.</p>
               </article>
               <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
                 <span class="text-xs font-bold text-goldAccent uppercase tracking-wide">1970 &amp; 1972 · Pamir</span>
                 <h4 class="font-semibold text-slateDark mt-1">Kobiece rekordy wysokości</h4>
-                <p class="text-sm text-slate-600 mt-1.5">Pik Lenina (7134 m — polski rekord kobiet Zofii Szajuk), I polskie wejście na Pik Korżeniewskiej (7105 m) oraz Pik Kommunizma (7495 m — polski i europejski rekord Anny Okopińskiej).</p>
+                <p class="text-sm text-slate-600 mt-1.5">Pik Lenina (7134 m — polski rekord kobiet Zofii Szajuk), I
+                  polskie wejście na Pik Korżeniewskiej (7105 m) oraz Pik Kommunizma (7495 m — polski i europejski
+                  rekord Anny Okopińskiej).</p>
               </article>
               <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
                 <span class="text-xs font-bold text-forest uppercase tracking-wide">1974 · Himalaje Nepalu</span>
                 <h4 class="font-semibold text-slateDark mt-1">Pierwsze wejście na Kangbaczen (7902 m)</h4>
-                <p class="text-sm text-slate-600 mt-1.5">26 maja 1974 r. pięciu członków PKG (W. Brański, W. Kłaput, M. Malatyński, W. Olech, Z. Rubinowski) pod kierownictwem P. Młoteckiego zdobyło dziewiczy szczyt w masywie Kangczendzongi.</p>
+                <p class="text-sm text-slate-600 mt-1.5">26 maja 1974 r. pięciu członków PKG (W. Brański, W. Kłaput, M.
+                  Malatyński, W. Olech, Z. Rubinowski) pod kierownictwem P. Młoteckiego zdobyło dziewiczy szczyt w
+                  masywie Kangczendzongi.</p>
               </article>
               <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
                 <span class="text-xs font-bold text-forest uppercase tracking-wide">1978 · Himalaje Nepalu</span>
                 <h4 class="font-semibold text-slateDark mt-1">Kangczendzonga Płd. (8490 m) i Śr. (8496 m)</h4>
-                <p class="text-sm text-slate-600 mt-1.5">Historyczne pierwsze wejścia na oba dziewicze ośmiotysięczne wierzchołki (E. Chrobak, W. Wróż oraz W. Brański, Z. A. Heinrich, W. K. Olech) — dwukrotny polski rekord wysokości.</p>
+                <p class="text-sm text-slate-600 mt-1.5">Historyczne pierwsze wejścia na oba dziewicze ośmiotysięczne
+                  wierzchołki (E. Chrobak, W. Wróż oraz W. Brański, Z. A. Heinrich, W. K. Olech) — dwukrotny polski
+                  rekord wysokości.</p>
               </article>
               <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
-                <span class="text-xs font-bold text-slate-600 uppercase tracking-wide">1981 &amp; 1988 · Karakorum</span>
+                <span class="text-xs font-bold text-slate-600 uppercase tracking-wide">1981 &amp; 1988 ·
+                  Karakorum</span>
                 <h4 class="font-semibold text-slateDark mt-1">Maszerbrum (7860 m) i Batura I (7785 m)</h4>
-                <p class="text-sm text-slate-600 mt-1.5">Pierwsze wejście na dziewiczy pd.-wsch. wierzchołek Maszerbrum (1981) oraz 3. wejście na świecie na główny szczyt Batury (1988).</p>
+                <p class="text-sm text-slate-600 mt-1.5">Pierwsze wejście na dziewiczy pd.-wsch. wierzchołek Maszerbrum
+                  (1981) oraz 3. wejście na świecie na główny szczyt Batury (1988).</p>
               </article>
               <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
-                <span class="text-xs font-bold text-slate-600 uppercase tracking-wide">1980–2008 · Andy, Alaska i Azja</span>
+                <span class="text-xs font-bold text-slate-600 uppercase tracking-wide">1980–2008 · Andy, Alaska i
+                  Azja</span>
                 <h4 class="font-semibold text-slateDark mt-1">Kolumbia, Aconcagua, Góry Wrangla i Denali</h4>
-                <p class="text-sm text-slate-600 mt-1.5">Wyprawy w Andy (Kolumbia 1980, Aconcagua 1987 i 2005), 20 dziewiczych szczytów na Alasce (1984, 1986), filar Cassina na Denali (1989) oraz Mustagh Ata (7546 m, 2008).</p>
+                <p class="text-sm text-slate-600 mt-1.5">Wyprawy w Andy (Kolumbia 1980, Aconcagua 1987 i 2005), 20
+                  dziewiczych szczytów na Alasce (1984, 1986), filar Cassina na Denali (1989) oraz Mustagh Ata (7546 m,
+                  2008).</p>
               </article>
             </div>
           </div>
@@ -297,17 +360,25 @@
         <!-- Panel boczny: Zaproszenie do wstąpienia -->
         <aside class="space-y-6">
           <div class="bg-forest text-white rounded-2xl p-6 sm:p-7 shadow-md">
-            <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-amber-200 text-xs font-semibold uppercase tracking-wider mb-3">Członkostwo w PKG</span>
+            <span
+              class="inline-block px-3 py-1 rounded-full bg-white/15 text-amber-200 text-xs font-semibold uppercase tracking-wider mb-3">Członkostwo
+              w PKG</span>
             <h3 class="text-2xl font-bold mb-3">Dołącz do Polskiego Klubu Górskiego</h3>
             <p class="text-emerald-50/90 text-sm leading-relaxed mb-5">
-              Zapraszamy pasjonatów gór — turystów kwalifikowanych, wspinaczy skałkowych i taterników, narciarzy skiturowych oraz dokumentalistów górskich. Łączy nas szacunek dla górskiej tradycji i otwartość na wspólne wyjazdy.
+              Zapraszamy pasjonatów gór — turystów kwalifikowanych, wspinaczy skałkowych i taterników, narciarzy
+              skiturowych oraz dokumentalistów górskich. Łączy nas szacunek dla górskiej tradycji i otwartość na wspólne
+              wyjazdy.
             </p>
             <ul class="space-y-2.5 text-sm text-emerald-50 mb-6">
-              <li class="flex items-start gap-2.5"><span class="text-amber-300 font-bold">&#10003;</span> Klubowe prelekcje, pokazy filmowe i wystawy</li>
-              <li class="flex items-start gap-2.5"><span class="text-amber-300 font-bold">&#10003;</span> Wspólne wyjazdy w Tatry, Jurę, Alpy i dalsze pasma</li>
-              <li class="flex items-start gap-2.5"><span class="text-amber-300 font-bold">&#10003;</span> Współtworzenie archiwum i spotkań pokoleń PKG</li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-300 font-bold">&#10003;</span> Klubowe
+                prelekcje, pokazy filmowe i wystawy</li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-300 font-bold">&#10003;</span> Wspólne
+                wyjazdy w Tatry, Jurę, Alpy i dalsze pasma</li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-300 font-bold">&#10003;</span> Współtworzenie
+                archiwum i spotkań pokoleń PKG</li>
             </ul>
-            <a href="#kontakt-sekcja" class="block w-full text-center py-3 px-4 rounded-xl bg-white text-forest hover:bg-amber-50 font-semibold text-sm transition-colors shadow">
+            <a href="#kontakt-sekcja"
+              class="block w-full text-center py-3 px-4 rounded-xl bg-white text-forest hover:bg-amber-50 font-semibold text-sm transition-colors shadow">
               Sprawdź dane kontaktowe
             </a>
           </div>
@@ -341,24 +412,35 @@
     <section id="tab-kalendarium" class="tab-panel hidden" aria-labelledby="heading-kalendarium">
       <div class="mb-6 pb-4 border-b border-slate-200">
         <span class="text-xs font-semibold uppercase tracking-widest text-goldAccent">1957 – 2008</span>
-        <h2 id="heading-kalendarium" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Kalendarium klubowych dziejów</h2>
-        <p class="text-sm text-slate-600 mt-2">Kronika opracowana na podstawie klubowych Komunikatów Polskiego Klubu Górskiego (kompletne roczniki 1957–2008).</p>
+        <h2 id="heading-kalendarium" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Kalendarium klubowych
+          dziejów</h2>
+        <p class="text-sm text-slate-600 mt-2">Kronika opracowana na podstawie klubowych Komunikatów Polskiego Klubu
+          Górskiego (kompletne roczniki 1957–2008).</p>
       </div>
 
       <!-- Filtry po dekadach + pole filtrowania -->
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
-        <div id="decadeFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Filtruj kalendarium według dekad">
-          <button data-decade="all" type="button" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">Wszystkie</button>
-          <button data-decade="1957-1969" type="button" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1957–1969</button>
-          <button data-decade="1970-1979" type="button" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1970–1979</button>
-          <button data-decade="1980-1989" type="button" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1980–1989</button>
-          <button data-decade="1990-2008" type="button" class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1990–2008</button>
+        <div id="decadeFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group"
+          aria-label="Filtruj kalendarium według dekad">
+          <button data-decade="all" type="button"
+            class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">Wszystkie</button>
+          <button data-decade="1957-1969" type="button"
+            class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1957–1969</button>
+          <button data-decade="1970-1979" type="button"
+            class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1970–1979</button>
+          <button data-decade="1980-1989" type="button"
+            class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1980–1989</button>
+          <button data-decade="1990-2008" type="button"
+            class="decade-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1990–2008</button>
         </div>
 
         <div class="relative w-full lg:w-72">
-          <input id="kalendariumSearch" type="search" placeholder="Filtruj np. Kangbaczen, Kaukaz, 1978..." class="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-forest focus:border-forest" />
-          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+          <input id="kalendariumSearch" type="search" placeholder="Filtruj np. Kangbaczen, Kaukaz, 1978..."
+            class="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-forest focus:border-forest" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
           </svg>
         </div>
       </div>
@@ -374,32 +456,53 @@
     <!-- ==================== ZAKŁADKA 4: CZŁONKOWIE ==================== -->
     <section id="tab-czlonkowie" class="tab-panel hidden" aria-labelledby="heading-czlonkowie">
       <div class="mb-6 pb-4 border-b border-slate-200">
-        <span class="text-xs font-semibold uppercase tracking-widest text-goldAccent">Ludzie Polskiego Klubu Górskiego</span>
-        <h2 id="heading-czlonkowie" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Lista członków klubu (od zarania)</h2>
+        <span class="text-xs font-semibold uppercase tracking-widest text-goldAccent">Ludzie Polskiego Klubu
+          Górskiego</span>
+        <h2 id="heading-czlonkowie" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Lista członków klubu (od
+          zarania)</h2>
       </div>
 
       <!-- Informacja o spisie 1140 członków A. Sobolewskiego -->
       <div class="bg-emerald-50/70 border border-forest/20 rounded-2xl p-5 mb-6 flex items-start gap-4">
-        <div class="shrink-0 w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center font-serif font-bold text-lg">i</div>
+        <div
+          class="shrink-0 w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center font-serif font-bold text-lg">
+          i</div>
         <div class="text-sm text-slate-700 leading-relaxed">
-          <strong class="text-slateDark">Historyczny spis 1140 członków (2000 r.):</strong> W 2000 roku <strong>Andrzej Sobolewski</strong> opracował Księgę osiągnięć PKG oraz kompletną listę <strong>1140 osób</strong>, które uzyskały członkostwo klubu od jego założenia w 1957 roku. Poniżej prezentujemy Radę Założycielską, Prezesów PKG, wybitnych zdobywców i działaczy oraz sekcję <em>Pamięci kolegów</em>. Pełna cyfrowa lista wszystkich członków jest sukcesywnie przygotowywana do publikacji.
+          <strong class="text-slateDark">Historyczny spis 1140 członków (2000 r.):</strong> W 2000 roku <strong>Andrzej
+            Sobolewski</strong> opracował Księgę osiągnięć PKG oraz kompletną listę <strong>1140 osób</strong>, które
+          uzyskały członkostwo klubu od jego założenia w 1957 roku. Poniżej prezentujemy Radę Założycielską, Prezesów
+          PKG, wybitnych zdobywców i działaczy oraz sekcję <em>Pamięci kolegów</em>. Pełna cyfrowa lista wszystkich
+          członków jest sukcesywnie przygotowywana do publikacji.
         </div>
       </div>
 
       <!-- Filtry i szukajka -->
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
-        <div id="memberFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Filtruj listę członków">
-          <button data-role="all" type="button" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Wszyscy</button>
-          <button data-role="Rada Założycielska 1957" type="button" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Rada Założycielska (1957)</button>
-          <button data-role="Prezes PKG" type="button" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Prezesi PKG</button>
-          <button data-role="Zdobywca i działacz PKG" type="button" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Zdobywcy i wybitni działacze</button>
-          <button data-role="In Memoriam" type="button" class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Pamięci kolegów (In Memoriam)</button>
+        <div id="memberFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group"
+          aria-label="Filtruj listę członków">
+          <button data-role="all" type="button"
+            class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Wszyscy</button>
+          <button data-role="Rada Założycielska 1957" type="button"
+            class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Rada
+            Założycielska (1957)</button>
+          <button data-role="Prezes PKG" type="button"
+            class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Prezesi
+            PKG</button>
+          <button data-role="Zdobywca i działacz PKG" type="button"
+            class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Zdobywcy
+            i wybitni działacze</button>
+          <button data-role="In Memoriam" type="button"
+            class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Pamięci
+            kolegów (In Memoriam)</button>
         </div>
 
         <div class="relative w-full lg:w-72">
-          <input id="memberSearch" type="search" placeholder="Szukaj nazwiska, szczytu lub roku..." class="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-forest focus:border-forest" />
-          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+          <input id="memberSearch" type="search" placeholder="Szukaj nazwiska, szczytu lub roku..."
+            class="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-forest focus:border-forest" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
           </svg>
         </div>
       </div>
@@ -413,7 +516,8 @@
       <div class="bg-white rounded-2xl border border-dashed border-slate-300 p-6 text-center">
         <h3 class="font-serif text-lg font-bold text-slateDark">Pełny alfabetyczny spis członków PKG (od 1957 r.)</h3>
         <p class="text-sm text-slate-600 mt-1.5 max-w-2xl mx-auto">
-          Przestrzeń zarezerwowana na pełną, zdigitalizowaną listę wszystkich 1140 członków z archiwum Andrzeja Sobolewskiego. Jeśli posiadasz materiały uzupełniające, skontaktuj się z klubem.
+          Przestrzeń zarezerwowana na pełną, zdigitalizowaną listę wszystkich 1140 członków z archiwum Andrzeja
+          Sobolewskiego. Jeśli posiadasz materiały uzupełniające, skontaktuj się z klubem.
         </p>
       </div>
     </section>
@@ -421,26 +525,37 @@
     <!-- ==================== ZAKŁADKA 5: ARCHIWUM I WSPOMNIENIA ==================== -->
     <section id="tab-archiwum" class="tab-panel hidden" aria-labelledby="heading-archiwum">
       <div class="mb-6 pb-4 border-b border-slate-200">
-        <span class="text-xs font-semibold uppercase tracking-widest text-goldAccent">Dokumentacja, rekordy i publikacje</span>
+        <span class="text-xs font-semibold uppercase tracking-widest text-goldAccent">Dokumentacja, rekordy i
+          publikacje</span>
         <h2 id="heading-archiwum" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Archiwum i Wspomnienia</h2>
       </div>
 
       <!-- Filtry działów archiwum -->
       <div class="flex flex-wrap gap-2 mb-8">
-        <button data-subtab="wszystkie" type="button" class="archive-subtab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors">Wszystko</button>
-        <button data-subtab="rekordy" type="button" class="archive-subtab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors">Polski Rekord Wysokości (Tabele)</button>
-        <button data-subtab="wydawnictwa" type="button" class="archive-subtab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors">Bibliografia i wydawnictwa PKG</button>
-        <button data-subtab="wspomnienia" type="button" class="archive-subtab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors">Wspomnienia i opracowania</button>
+        <button data-subtab="wszystkie" type="button"
+          class="archive-subtab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors">Wszystko</button>
+        <button data-subtab="rekordy" type="button"
+          class="archive-subtab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors">Polski Rekord
+          Wysokości (Tabele)</button>
+        <button data-subtab="wydawnictwa" type="button"
+          class="archive-subtab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors">Bibliografia i
+          wydawnictwa PKG</button>
+        <button data-subtab="wspomnienia" type="button"
+          class="archive-subtab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors">Wspomnienia i
+          opracowania</button>
       </div>
 
       <!-- 5.1 Tabele: Polski Rekord Wysokości i Polski Kobiecy Rekord Wysokości -->
       <div id="archive-sec-rekordy" class="space-y-10 mb-14">
-        <div class="flex flex-wrap items-center gap-4 text-xs text-slate-600 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+        <div
+          class="flex flex-wrap items-center gap-4 text-xs text-slate-600 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
           <span class="inline-flex items-center gap-2 font-medium text-slateDark">
-            <span class="px-2 py-0.5 rounded bg-forest/15 text-forest font-bold">PKG</span> Wyprawa lub zespół Polskiego Klubu Górskiego
+            <span class="px-2 py-0.5 rounded bg-forest/15 text-forest font-bold">PKG</span> Wyprawa lub zespół Polskiego
+            Klubu Górskiego
           </span>
           <span class="inline-flex items-center gap-2 font-medium text-slateDark">
-            <strong class="text-slateDark font-bold">Pogrubiona nazwa szczytu</strong> — wejście na szczyt dziewiczy (pierwsze wejście)
+            <strong class="text-slateDark font-bold">Pogrubiona nazwa szczytu</strong> — wejście na szczyt dziewiczy
+            (pierwsze wejście)
           </span>
         </div>
 
@@ -464,8 +579,10 @@
             </div>
           </div>
           <div class="mt-3 space-y-1 text-xs text-slate-500 leading-relaxed">
-            <p><strong>¹ Noszak (1960):</strong> O 10 dni polską ekipę KW kierowaną przez Bolesława Chwaścińskiego wyprzedzili Japończycy, zabierając naszym pierwszeństwo zdobycia wierzchołka.</p>
-            <p><strong>² Falczan Tengri / Broad Peak Middle (1975):</strong> Zwycięstwo okupione śmiercią trzech uczestników wejścia szczytowego: M. Kęsickiego, B. Nowaczyka i A. Sikorskiego.</p>
+            <p><strong>¹ Noszak (1960):</strong> O 10 dni polską ekipę KW kierowaną przez Bolesława Chwaścińskiego
+              wyprzedzili Japończycy, zabierając naszym pierwszeństwo zdobycia wierzchołka.</p>
+            <p><strong>² Falczan Tengri / Broad Peak Middle (1975):</strong> Zwycięstwo okupione śmiercią trzech
+              uczestników wejścia szczytowego: M. Kęsickiego, B. Nowaczyka i A. Sikorskiego.</p>
           </div>
         </div>
 
@@ -490,8 +607,10 @@
           </div>
           <div class="mt-3 space-y-1 text-xs text-slate-500 leading-relaxed">
             <p><strong>³ Grossvenediger (1914):</strong> Wejście zimowe (sic!).</p>
-            <p><strong>⁴ Gaszerbrum III (1975):</strong> Najwyższy dziewiczy szczyt osiągnięty przez Polki, absolutny rekord wysokości w kategorii: pierwsze wejście z udziałem kobiet.</p>
-            <p><strong>⁵ Gaszerbrum II (1975):</strong> Bez udziału ekipy męskiej; europejski kobiecy rekord wysokości, pierwszy samodzielny zespół kobiecy na szczycie ośmiotysięcznym.</p>
+            <p><strong>⁴ Gaszerbrum III (1975):</strong> Najwyższy dziewiczy szczyt osiągnięty przez Polki, absolutny
+              rekord wysokości w kategorii: pierwsze wejście z udziałem kobiet.</p>
+            <p><strong>⁵ Gaszerbrum II (1975):</strong> Bez udziału ekipy męskiej; europejski kobiecy rekord wysokości,
+              pierwszy samodzielny zespół kobiecy na szczycie ośmiotysięcznym.</p>
           </div>
         </div>
       </div>
@@ -501,9 +620,11 @@
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
           <div>
             <h3 class="text-2xl font-bold text-slateDark">Bibliografia i archiwalne opracowania klubowe</h3>
-            <p class="text-sm text-slate-600 mt-1">Jednodniówki, kroniki, literatura wyprawowa oraz dorobek filmowy członków PKG.</p>
+            <p class="text-sm text-slate-600 mt-1">Jednodniówki, kroniki, literatura wyprawowa oraz dorobek filmowy
+              członków PKG.</p>
           </div>
-          <input id="archiveSearch" type="search" placeholder="Filtruj tytuł lub autora..." class="w-full sm:w-64 px-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-forest" />
+          <input id="archiveSearch" type="search" placeholder="Filtruj tytuł lub autora..."
+            class="w-full sm:w-64 px-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-forest" />
         </div>
         <div id="archiveGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           <!-- Generowane dynamicznie przez JavaScript -->
@@ -513,7 +634,8 @@
       <!-- 5.3 Wspomnienia i nowe opracowania -->
       <div id="archive-sec-wspomnienia">
         <h3 class="text-2xl font-bold text-slateDark mb-2">Wspomnienia i nowe opracowania</h3>
-        <p class="text-sm text-slate-600 mb-6">Wybrane szkice historyczne i opracowania z zasobów archiwum klubowego.</p>
+        <p class="text-sm text-slate-600 mb-6">Wybrane szkice historyczne i opracowania z zasobów archiwum klubowego.
+        </p>
         <div id="memoirsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <!-- Generowane dynamicznie przez JavaScript -->
         </div>
@@ -525,13 +647,21 @@
       <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 pb-4 border-b border-slate-200 gap-3">
         <div>
           <span class="text-xs font-semibold uppercase tracking-widest text-goldAccent">Fotografia górska</span>
-          <h2 id="heading-galeria" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Galeria: Ludzie i góry</h2>
+          <h2 id="heading-galeria" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Galeria: Ludzie i góry
+          </h2>
         </div>
         <div id="galleryFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
-          <button data-cat="all" type="button" class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Wszystkie</button>
-          <button data-cat="Himalaje i Wysokie Góry" type="button" class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Himalaje i Wysokie Góry</button>
-          <button data-cat="Ludzie na szlaku" type="button" class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Ludzie na szlaku</button>
-          <button data-cat="Archiwum wypraw" type="button" class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Archiwum wypraw</button>
+          <button data-cat="all" type="button"
+            class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Wszystkie</button>
+          <button data-cat="Himalaje i Wysokie Góry" type="button"
+            class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Himalaje i
+            Wysokie Góry</button>
+          <button data-cat="Ludzie na szlaku" type="button"
+            class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Ludzie na
+            szlaku</button>
+          <button data-cat="Archiwum wypraw" type="button"
+            class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Archiwum
+            wypraw</button>
         </div>
       </div>
 
@@ -554,40 +684,56 @@
   <!-- ===================================================================== -->
   <!-- 4. SEKCJA 3-KOLUMNOWA (Dane o klubie · Formy działalności · Kontakt)   -->
   <!-- ===================================================================== -->
-  <section id="kontakt-sekcja" aria-label="Dane o klubie, formy działalności i kontakt" class="bg-white border-t border-slate-200 py-12 sm:py-14">
+  <section id="kontakt-sekcja" aria-label="Dane o klubie, formy działalności i kontakt"
+    class="bg-white border-t border-slate-200 py-12 sm:py-14">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-9">
 
         <!-- Kolumna 1: Dane o klubie -->
         <div class="bg-stoneWarm rounded-2xl p-6 border border-slate-200/80">
           <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-4">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+              aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
             </svg>
           </div>
           <h3 class="text-xl font-bold text-slateDark mb-3">Dane o klubie</h3>
           <ul class="space-y-2.5 text-sm text-slate-600 leading-relaxed">
-            <li><strong class="text-slateDark">Status:</strong> Stowarzyszenie kultury fizycznej założone 14 grudnia 1957 r. (wpis do rejestru Urzędu m.st. Warszawy nr <strong>92</strong>).</li>
+            <li><strong class="text-slateDark">Status:</strong> Stowarzyszenie kultury fizycznej założone 14 grudnia
+              1957 r. (wpis do rejestru Urzędu m.st. Warszawy nr <strong>92</strong>).</li>
             <li><strong class="text-slateDark">Siedziba:</strong> ul. Batuty 1/lok. 303, 02-743 Warszawa.</li>
-            <li><strong class="text-slateDark">Władze klubu:</strong> Bieżący skład Zarządu i Komisji Rewizyjnej <span class="text-slate-400">[do uzupełnienia]</span>.</li>
-            <li><strong class="text-slateDark">Składki i wstąpienie:</strong> Wysokość składek rocznych oraz wzór deklaracji członkowskiej udostępniane są przez Zarząd Klubu <span class="text-slate-400">[do uzupełnienia]</span>.</li>
+            <li><strong class="text-slateDark">Władze klubu:</strong> Bieżący skład Zarządu i Komisji Rewizyjnej <span
+                class="text-slate-400">[do uzupełnienia]</span>.</li>
+            <li><strong class="text-slateDark">Składki i wstąpienie:</strong> Wysokość składek rocznych oraz wzór
+              deklaracji członkowskiej udostępniane są przez Zarząd Klubu <span class="text-slate-400">[do
+                uzupełnienia]</span>.</li>
           </ul>
         </div>
 
         <!-- Kolumna 2: Formy działalności -->
         <div class="bg-stoneWarm rounded-2xl p-6 border border-slate-200/80">
           <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-4">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+              aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-12 4 8 3-5 5 9H3z" />
             </svg>
           </div>
           <h3 class="text-xl font-bold text-slateDark mb-3">Formy działalności</h3>
           <ul class="space-y-2.5 text-sm text-slate-600 leading-relaxed">
-            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong class="text-slateDark">Alpinizm i wyprawy wysokogórskie</strong> (Sekcja Alpinizmu zrzeszona w PZA).</span></li>
-            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong class="text-slateDark">Kwalifikowana turystyka górska i trekking</strong> w kraju i za granicą.</span></li>
-            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong class="text-slateDark">Sekcja narciarska i skiturowa</strong> — obozy i wyjazdy zimowe.</span></li>
-            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong class="text-slateDark">Wspinaczka skałkowa</strong> — wyjazdy w Jurę Krakowsko-Częstochowską i Tatry.</span></li>
-            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong class="text-slateDark">Prelekcje, pokazy filmowe i wystawy fotograficzne</strong>.</span></li>
+            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong
+                  class="text-slateDark">Alpinizm i wyprawy wysokogórskie</strong> (Sekcja Alpinizmu zrzeszona w
+                PZA).</span></li>
+            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong
+                  class="text-slateDark">Kwalifikowana turystyka górska i trekking</strong> w kraju i za granicą.</span>
+            </li>
+            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong
+                  class="text-slateDark">Sekcja narciarska i skiturowa</strong> — obozy i wyjazdy zimowe.</span></li>
+            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong
+                  class="text-slateDark">Wspinaczka skałkowa</strong> — wyjazdy w Jurę Krakowsko-Częstochowską i
+                Tatry.</span></li>
+            <li class="flex items-start gap-2"><span class="text-forest font-bold">&bull;</span> <span><strong
+                  class="text-slateDark">Prelekcje, pokazy filmowe i wystawy fotograficzne</strong>.</span></li>
           </ul>
         </div>
 
@@ -595,8 +741,10 @@
         <div class="bg-stoneWarm rounded-2xl p-6 border border-slate-200/80 flex flex-col justify-between">
           <div>
             <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-4">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
             </div>
@@ -616,27 +764,23 @@
           </div>
 
           <div class="space-y-2.5 pt-2">
-            <a
-              href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x471ecceeb353dc17:0x771ce9a77a17177e?entry=s&sa=X&ved=2ahUKEwiFmdqw3K2YAxUQR_EDHXrNNqIQ4kB6BAgwEAA&hl=pl"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-slate-100 text-forest border border-forest/30 text-sm font-semibold transition-colors shadow-sm"
-            >
-              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+            <a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x471ecceeb353dc17:0x771ce9a77a17177e?entry=s&sa=X&ved=2ahUKEwiFmdqw3K2YAxUQR_EDHXrNNqIQ4kB6BAgwEAA&hl=pl"
+              target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-slate-100 text-forest border border-forest/30 text-sm font-semibold transition-colors shadow-sm">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
               <span>Zobacz na mapie Google</span>
             </a>
 
-            <a
-              href="https://www.facebook.com/polskiklubgorski"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2.5 w-full py-2.5 px-4 rounded-xl bg-[#1877F2] hover:bg-[#1665D8] text-white text-sm font-semibold transition-colors shadow-sm"
-            >
+            <a href="https://www.facebook.com/polskiklubgorski" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2.5 w-full py-2.5 px-4 rounded-xl bg-[#1877F2] hover:bg-[#1665D8] text-white text-sm font-semibold transition-colors shadow-sm">
               <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z" />
+                <path
+                  d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z" />
               </svg>
               <span>Polski Klub Górski na Facebooku</span>
             </a>
@@ -656,18 +800,24 @@
         Partnerzy i Sponsorzy
       </p>
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <a href="https://pza.org.pl" target="_blank" rel="noopener noreferrer" class="bg-white rounded-xl border border-slate-200 px-4 py-4 flex items-center justify-center shadow-sm hover:border-forest/40 transition-colors" aria-label="Polski Związek Alpinizmu (PZA)">
-          <img src="img/logo-pza.png" alt="Polski Związek Alpinizmu" class="max-h-14 w-auto object-contain" />
+        <a href="https://pza.org.pl" target="_blank" rel="noopener noreferrer"
+          class="bg-white rounded-xl border border-slate-200 p-2 flex items-center justify-center shadow-sm hover:border-forest/40 transition-colors overflow-hidden"
+          aria-label="Polski Związek Alpinizmu (PZA)">
+          <img src="img/logo-pza.png" alt="Polski Związek Alpinizmu"
+            class="max-h-24 w-auto scale-110 object-contain transition-transform" />
         </a>
-        <div class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex flex-col items-center justify-center text-center shadow-sm">
+        <div
+          class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex flex-col items-center justify-center text-center shadow-sm">
           <span class="font-serif font-bold text-sm text-slateDark">PTTK</span>
           <span class="text-[11px] text-slate-500 mt-0.5">Turystyka i Krajoznawstwo</span>
         </div>
-        <div class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex flex-col items-center justify-center text-center shadow-sm">
+        <div
+          class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex flex-col items-center justify-center text-center shadow-sm">
           <span class="font-serif font-bold text-sm text-slateDark">Muzeum Sportu i Turystyki</span>
           <span class="text-[11px] text-slate-500 mt-0.5">Warszawa</span>
         </div>
-        <div class="bg-white/70 rounded-xl border border-dashed border-slate-300 px-4 py-5 flex flex-col items-center justify-center text-center">
+        <div
+          class="bg-white/70 rounded-xl border border-dashed border-slate-300 px-4 py-5 flex flex-col items-center justify-center text-center">
           <span class="font-serif font-semibold text-sm text-slate-600">Partnerzy Klubowi</span>
           <span class="text-[11px] text-slate-400 mt-0.5">Miejsce dla sponsorów PKG</span>
         </div>
@@ -683,38 +833,30 @@
       <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800">
         <!-- Logo i dane adresowe -->
         <div class="flex items-center gap-4 text-center md:text-left">
-          <img
-            src="img/logo-pkg.jpeg"
-            alt="Logo Polskiego Klubu Górskiego"
+          <img src="img/logo-pkg.jpeg?v=2" alt="Logo Polskiego Klubu Górskiego – dziewięćsił"
             onerror="handleLogoError(this)"
-            class="w-12 h-12 rounded-full bg-white p-1.5 shadow-lg object-contain shrink-0"
-          />
+            class="h-16 w-16 md:h-20 md:w-20 rounded-2xl bg-white p-1.5 shadow-lg object-contain scale-110 border border-white/80" />
           <div>
             <p class="font-serif text-lg font-semibold text-white">Polski Klub Górski (PKG)</p>
             <p class="text-xs text-slate-400 mt-0.5">
-              ul. Batuty 1/lok. 303, 02-743 Warszawa &bull; Tel.: <a href="tel:+48228471407" class="text-slate-300 hover:text-white underline-offset-2 hover:underline">22 847 14 07</a>
+              ul. Batuty 1/lok. 303, 02-743 Warszawa &bull; Tel.: <a href="tel:+48228471407"
+                class="text-slate-300 hover:text-white underline-offset-2 hover:underline">22 847 14 07</a>
             </p>
           </div>
         </div>
 
         <!-- Linki w stopce: Mapa + Facebook -->
         <div class="flex flex-wrap items-center justify-center gap-3">
-          <a
-            href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x471ecceeb353dc17:0x771ce9a77a17177e?entry=s&sa=X&ved=2ahUKEwiFmdqw3K2YAxUQR_EDHXrNNqIQ4kB6BAgwEAA&hl=pl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs sm:text-sm font-medium transition-colors"
-          >
+          <a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x471ecceeb353dc17:0x771ce9a77a17177e?entry=s&sa=X&ved=2ahUKEwiFmdqw3K2YAxUQR_EDHXrNNqIQ4kB6BAgwEAA&hl=pl"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs sm:text-sm font-medium transition-colors">
             <span>Mapa dojazdu</span>
           </a>
-          <a
-            href="https://www.facebook.com/polskiklubgorski"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-800 hover:bg-[#1877F2] text-slate-100 hover:text-white border border-slate-700 hover:border-[#1877F2] text-xs sm:text-sm font-medium transition-all"
-          >
+          <a href="https://www.facebook.com/polskiklubgorski" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-800 hover:bg-[#1877F2] text-slate-100 hover:text-white border border-slate-700 hover:border-[#1877F2] text-xs sm:text-sm font-medium transition-all">
             <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z" />
+              <path
+                d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z" />
             </svg>
             <span>Facebook PKG</span>
           </a>
@@ -725,10 +867,12 @@
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
         <p>&copy; <span id="currentYear">2026</span> Polski Klub Górski. Wszelkie prawa zastrzeżone.</p>
         <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-          <button type="button" onclick="openLegalModal('rodo')" class="hover:text-white underline-offset-4 hover:underline transition-colors">
+          <button type="button" onclick="openLegalModal('rodo')"
+            class="hover:text-white underline-offset-4 hover:underline transition-colors">
             Polityka prywatności (RODO)
           </button>
-          <button type="button" onclick="openLegalModal('cookies')" class="hover:text-white underline-offset-4 hover:underline transition-colors">
+          <button type="button" onclick="openLegalModal('cookies')"
+            class="hover:text-white underline-offset-4 hover:underline transition-colors">
             Polityka cookies
           </button>
         </div>
@@ -741,43 +885,70 @@
   <!-- ===================================================================== -->
 
   <!-- Modal Wyszukiwarki Globalnej -->
-  <div id="searchModal" class="hidden fixed inset-0 z-50 bg-slateDark/65 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4" role="dialog" aria-modal="true" aria-label="Wyszukiwarka strony">
+  <div id="searchModal"
+    class="hidden fixed inset-0 z-50 bg-slateDark/65 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4"
+    role="dialog" aria-modal="true" aria-label="Wyszukiwarka strony">
     <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
       <div class="flex items-center px-4 py-3.5 border-b border-slate-200">
-        <svg class="w-5 h-5 text-forest mr-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+        <svg class="w-5 h-5 text-forest mr-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2"
+          viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
         </svg>
-        <input id="globalSearchInput" type="search" placeholder="Szukaj w aktualnościach, kalendarium, członkach, archiwum i rekordach..." class="w-full text-sm sm:text-base text-slateDark focus:outline-none" autocomplete="off" />
-        <button id="closeSearchBtn" type="button" class="ml-2 p-1.5 rounded-lg text-slate-400 hover:text-slateDark hover:bg-slate-100" aria-label="Zamknij wyszukiwarkę">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        <input id="globalSearchInput" type="search"
+          placeholder="Szukaj w aktualnościach, kalendarium, członkach, archiwum i rekordach..."
+          class="w-full text-sm sm:text-base text-slateDark focus:outline-none" autocomplete="off" />
+        <button id="closeSearchBtn" type="button"
+          class="ml-2 p-1.5 rounded-lg text-slate-400 hover:text-slateDark hover:bg-slate-100"
+          aria-label="Zamknij wyszukiwarkę">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
         </button>
       </div>
       <div id="globalSearchResults" class="max-h-[60vh] overflow-y-auto p-3 space-y-1.5 text-sm">
-        <p class="text-slate-400 text-center py-8">Wpisz co najmniej 2 znaki, np. <em>Kangbaczen</em>, <em>Młotecki</em>, <em>Dziewięćsił</em> lub <em>1978</em>.</p>
+        <p class="text-slate-400 text-center py-8">Wpisz co najmniej 2 znaki, np. <em>Kangbaczen</em>,
+          <em>Młotecki</em>, <em>Dziewięćsił</em> lub <em>1978</em>.</p>
       </div>
     </div>
   </div>
 
   <!-- Uniwersalny Modal Treści (Aktualności, Wspomnienia, RODO, Polityka cookies) -->
-  <div id="contentModal" class="hidden fixed inset-0 z-50 bg-slateDark/65 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="contentModalTitle">
-    <div class="bg-white w-full max-w-3xl max-h-[85vh] rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
+  <div id="contentModal"
+    class="hidden fixed inset-0 z-50 bg-slateDark/65 backdrop-blur-sm flex items-center justify-center p-4"
+    role="dialog" aria-modal="true" aria-labelledby="contentModalTitle">
+    <div
+      class="bg-white w-full max-w-3xl max-h-[85vh] rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
       <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
         <h3 id="contentModalTitle" class="text-lg sm:text-xl font-bold text-slateDark font-serif pr-4">Tytuł</h3>
-        <button id="closeContentModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slateDark hover:bg-slate-200/70" aria-label="Zamknij okno">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        <button id="closeContentModalBtn" type="button"
+          class="p-1.5 rounded-lg text-slate-400 hover:text-slateDark hover:bg-slate-200/70" aria-label="Zamknij okno">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
         </button>
       </div>
-      <div id="contentModalBody" class="p-6 overflow-y-auto text-sm sm:text-[15px] text-slate-700 leading-relaxed space-y-4"></div>
+      <div id="contentModalBody"
+        class="p-6 overflow-y-auto text-sm sm:text-[15px] text-slate-700 leading-relaxed space-y-4"></div>
     </div>
   </div>
 
   <!-- Modal Lightbox dla Galerii -->
-  <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-slateDark/95 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia w galerii">
-    <button id="lightboxClose" type="button" class="absolute top-4 right-4 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="Zamknij podgląd">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-slateDark/95 flex items-center justify-center p-4"
+    role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia w galerii">
+    <button id="lightboxClose" type="button"
+      class="absolute top-4 right-4 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+      aria-label="Zamknij podgląd">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
     </button>
-    <button id="lightboxPrev" type="button" class="absolute left-3 sm:left-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="Poprzednie zdjęcie">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+    <button id="lightboxPrev" type="button"
+      class="absolute left-3 sm:left-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+      aria-label="Poprzednie zdjęcie">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+      </svg>
     </button>
     <div class="max-w-4xl w-full flex flex-col items-center">
       <img id="lightboxImg" src="" alt="" class="max-h-[75vh] w-auto rounded-xl shadow-2xl object-contain" />
@@ -786,23 +957,32 @@
         <p id="lightboxDesc" class="text-xs sm:text-sm text-slate-300 mt-1"></p>
       </div>
     </div>
-    <button id="lightboxNext" type="button" class="absolute right-3 sm:right-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="Następne zdjęcie">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+    <button id="lightboxNext" type="button"
+      class="absolute right-3 sm:right-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+      aria-label="Następne zdjęcie">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+      </svg>
     </button>
   </div>
 
   <!-- Dyskretny pasek informacyjny o prywatności i cookies (bez ciasteczek śledzących) -->
-  <div id="cookieBanner" class="hidden fixed bottom-4 left-4 right-4 z-50 max-w-4xl mx-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-2xl border border-slate-200 px-5 py-4">
+  <div id="cookieBanner"
+    class="hidden fixed bottom-4 left-4 right-4 z-50 max-w-4xl mx-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-2xl border border-slate-200 px-5 py-4">
     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
       <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
         <strong class="text-slateDark font-semibold">Informacja o prywatności:</strong>
-        Ta strona ma charakter czysto informacyjny — <strong>nie używa plików cookies reklamowych ani analitycznych</strong>. Zapisuje wyłącznie lokalnie w Twojej przeglądarce (<code>localStorage</code>) fakt zamknięcia tego paska.
+        Ta strona ma charakter czysto informacyjny — <strong>nie używa plików cookies reklamowych ani
+          analitycznych</strong>. Zapisuje wyłącznie lokalnie w Twojej przeglądarce (<code>localStorage</code>) fakt
+        zamknięcia tego paska.
       </p>
       <div class="flex items-center gap-2 shrink-0">
-        <button type="button" onclick="openLegalModal('cookies')" class="px-3.5 py-2 rounded-xl border border-slate-300 hover:bg-slate-100 text-slateDark text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">
+        <button type="button" onclick="openLegalModal('cookies')"
+          class="px-3.5 py-2 rounded-xl border border-slate-300 hover:bg-slate-100 text-slateDark text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">
           Polityka cookies / RODO
         </button>
-        <button id="cookieCloseBtn" type="button" class="px-4 py-2 rounded-xl bg-forest hover:bg-forestHover text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm whitespace-nowrap">
+        <button id="cookieCloseBtn" type="button"
+          class="px-4 py-2 rounded-xl bg-forest hover:bg-forestHover text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm whitespace-nowrap">
           Rozumiem
         </button>
       </div>
@@ -815,8 +995,8 @@
   <script>
     // Bezpieczny odczyt/zapis localStorage (wyłącznie techniczne zapamiętanie zamknięcia paska)
     const techStorage = {
-      get(key) { try { return localStorage.getItem(key); } catch { return null; } },
-      set(key, val) { try { localStorage.setItem(key, val); } catch {} }
+      get(key) {try {return localStorage.getItem(key);} catch {return null;} },
+      set(key, val) {try {localStorage.setItem(key, val);} catch { } }
     };
 
     // ======================== 1. AKTUALNOŚCI ========================
@@ -863,159 +1043,159 @@
 
     // ======================== 2. PEŁNE KALENDARIUM (1957–2008) ========================
     const kalendariumData = [
-      { year: 1957, decade: '1957-1969', items: ['14.12 — zebranie założycielskie Klubu Turystów Górskich, powołanie Rady Założycielskiej w składzie: Tadeusz Banaszczyk, Halina Barańska, Krzysztof Eychler, Tadeusz Jacobi, Maria Niedziałkowska.'] },
-      { year: 1958, decade: '1957-1969', items: ['10.01 — ukazuje się pierwszy klubowy Komunikat.', '20.02 — I Walne Zgromadzenie, uchwalenie statutu, wybór władz Klubu: prezes T. Jacobi, wiceprezes H. Barańska, skarbnik K. Eychler; pierwsza lista członków liczy 60 nazwisk.', '18.04 — wpisanie klubu do Rejestru Stowarzyszeń i Związków w ramach Federacji Sportowej „Sparta”; uzyskanie osobowości prawnej.', '11.06 — wybór Sądu Koleżeńskiego, zmiany w statucie.', 'Pierwsze obozy wędrowne na Węgrzech i w Tatrach Słowackich.', 'P. Młotecki i A. Wachal ze wsparciem J. Stanucha dokonują przejścia grani Tatr Polskich od Przełęczy pod Żabią Czubą do Przełęczy Tomanowej.'] },
-      { year: 1959, decade: '1957-1969', items: ['Wyprawa narciarska w Bieszczady z przejściem Połonin Wetlińskiej i Caryńskiej oraz wejściem i zjazdem z Halicza.', 'Z okazji I rocznicy powstania Klubu ukazuje się jednodniówka „Dziewięćsił” i wybity zostaje znaczek klubowy.', 'Pierwsze wyjazdy w góry Bułgarii (Piryn, Riła, Rodopy), Alpy Austriackie (Wysokie Taury) i góry Jugosławii.'] },
-      { year: 1960, decade: '1957-1969', items: ['Klub pozyskuje lokal przy ul. Wąski Dunaj 10, w kamienicy Cechu Rzemiosł Skórzanych (wejście od Szerokiego Dunaju).', 'Walne zgromadzenie wybiera nowy zarząd Klubu: prezes T. Jacobi, wiceprezes P. Młotecki, sekretarz W. Tomaszewski, skarbnik J. Stanuch.', 'Zimowy obóz z bazą w schronisku Téryego, wejścia na Kopę Lodową i Lodowy.', 'Nawiązanie kontaktów z organizacją turystyczną Naturfreunde; wizyta 31 węgierskich turystów i sportowców.', 'Pierwszy wyjazd w góry Kaukazu w rejon Polany Dombajskiej (Biełała-Kaja) oraz kolejne wyjazdy na Węgry, do Bułgarii i Jugosławii.'] },
-      { year: 1961, decade: '1957-1969', items: ['Wyjazdy: Jugosławia i Alpy Julijskie (12 osób, kier. A. Wachal), Austria i Alpy Ötztalskie (6 osób, kier. P. Młotecki).', 'Wystawa fotogramów z wyjazdu klubowego na Kaukaz podczas krajowego zjazdu FS „Sparta” oraz wystawa „W górach Kaukazu” w Klubie MPiK w Warszawie.', 'Powołanie śląskiej filii KTG z siedzibą w Gliwicach.'] },
-      { year: 1962, decade: '1957-1969', items: ['Rewizyta 15 radzieckich alpinistów-narciarzy (m.in. E. Rakatian, A. A. Kuźniecow, K. G. Kropf).', 'II klubowy wyjazd w rejon Kaukazu Centralnego: Nakra Tau (4277 m), Pik Wolnej Hiszpanii (4200 m), Pik Szczurowskiego (4269 m), Centralna Szchelda (4320 m — I polskie przejście drogi „przez łopatę” 5B), Elbrus.', 'Organizacja masowego Pieszego Rajdu Górskiego w Sudetach zleconego przez FS „Sparta”.', 'Wyjazd w góry Jugosławii (Prokletije, Alpy Julijskie) — wejścia na Djerowicę (2656 m) i Triglav (2863 m).', 'Wystawa fotografii górskiej Zbigniewa Staszyszyna „Góry lodowcowe” w Klubie MPiK w Warszawie.'] },
-      { year: 1963, decade: '1957-1969', items: ['Rewizyty alpinistów z Leningradu i Moskwy (Lokomotiw), narciarzy Naturfreunde z Austrii, alpinistów z Rabatu (Maroko), delegacji Planiarske drustvo Djerovica z Peczu i przewodniczek z Marsylii.', 'III klubowy wyjazd na Kaukaz w rejon Adył-Su oraz wyjazd turystyczny w rejon Riły (Bułgaria).', 'Organizacja II Rajdu Górskiego w Beskidzie Żywieckim na zlecenie FS „Sparta”.', 'Obchody jubileuszu 5-lecia KTG i nadanie pierwszych odznak „Dziewięćsiłów” (złota, srebrna, brązowa).'] },
-      { year: 1964, decade: '1957-1969', items: ['Udział KTG w ogólnopolskiej ekspozycji w Domu Chłopa w Warszawie.', 'IV klubowy wyjazd (wespół z KW) na Kaukaz w rejon Bezingi: wejścia na Dych-Tau (5204 m, 5B), Misses-Tau (4421 m, 4A) i Elbrus (5633 m).', 'Wyjazd alpinistyczny (7 osób) w Alpy Szwajcarskie w rejon Zermatt: Mettelhorn (3400 m), Monte Rosa (4638 m), Matterhorn; wyjazd turystyczny do Bułgarii (Riła) i wizyta grupy szwajcarskiej Naturfreunde.', 'Wystawy fotograficzne Z. Staszyszyna „Kaukaz” (Poznań) oraz „Bezingi 1964” (Warszawa, Bydgoszcz, Łódź).'] },
-      { year: 1965, decade: '1957-1969', items: ['Przejście KTG z FS „Sparta” do pionu CRZZ poprzez ZZPPiS w Warszawie; powołanie klubowego Oddziału Towarzystwa Przyjaźni Polsko-Afrykańskiej.', 'V klubowy wyjazd na Kaukaz (rejon Bezingi): 7 wejść szczytowych, 15-minutowy film S. Wdowiaka „Bezingi 65”; śmiertelny wypadek Zofii Sobolewskiej.', 'Wyjazd turystyczny w rejon Mont Blanc (dolina Veni, Włochy) oraz wizyta 25-osobowej grupy z Turynu.'] },
-      { year: 1966, decade: '1957-1969', items: ['Zmiany w statucie związane ze zmianą nazwy na Polski Klub Górski (PKG) oraz formalnym ustaleniem wielosekcyjnej struktury: sekcji kwalifikowanej turystyki górskiej, sekcji alpinistycznej i sekcji narciarskiej.', 'VI klubowy wyjazd na Kaukaz (15 osób): 7 wejść szczytowych, w tym Wsch. Szchara (5050 m), Kazbek (5047 m) i Elbrus.', 'I nagroda w ogólnopolskim konkursie fotografii prasowej (RSW Prasa) dla Z. Staszyszyna za cykl „Droga lodowa”.', 'Wizyty grup z ZSRR oraz szwajcarskich grup Naturfreunde.'] },
-      { year: 1967, decade: '1957-1969', items: ['Powołanie klubowego Koła Fotograficzno-Filmowego.', 'I Polska Wyprawa w Ałtaj Mongolski w rejon Tabun Bogdo (13 uczestników, kier. W. Michałowski): zdobycie 14 dziewiczych szczytów (w tym ośmiu czterotysięczników) oraz 3 filmy średniometrażowe i reportaż S. Wdowiaka.', 'Międzynarodowa alpiniada pod Szczytem Lenina (7134 m) w Pamirze — na szczyt wchodzą członkowie PKG: P. Młotecki, A. Sobolewski i Z. Staszyszyn.', 'VII klubowy wyjazd na Kaukaz (Adył-Su): Nakra-Tau, Dżangi-Tau, Płn. Uszba, oba wierzchołki Elbrusa; podczas wejścia na Dżan-Tugan w lawinie kamiennej giną Ryszard Karpiński (kierownik) i Antoni Kozłowski.', 'Obchody 10-lecia PKG w Klubie Trzech Kontynentów, wystawa grafiki J. Niedźwieckiego oraz wystawa A. Strumiłły w Kordegardzie.'] },
-      { year: 1968, decade: '1957-1969', items: ['Z inicjatywy Teresy Kozłowskiej powstaje Koło Przyjaciół Antoniego Kozłowskiego (pomoc wybranym ubogim wiejskim dzieciom).', 'VIII wyjazd klubowy na Kaukaz (Adył-Su i Bezingi): wmurowanie na Polanie Missis-Kosz tablic upamiętniających Z. Sobolewską, A. Kozłowskiego i R. Karpińskiego; wejścia m.in. na Szczyt Szczurowskiego, Zach. Czatyn-Tau, Pn. Uszbę, Zach. Dżajłyk, Kiczkidar i Wsch. Elbrus.', 'W. Olech kieruje V Polską Wyprawą w Hindukusz z udziałem członków PKG: wejścia (także pierwsze) na Lunkho (6868 m), Kohe Farzand (6185 m) i I polskie wejście na Kohe Urgent (7038 m).', 'Udział delegacji PKG w kongresie UISP w Turynie, wyjazd w Alpy Szwajcarskie i Włoskie; brązowy medal w Zachęcie dla A. Strumiłły i III nagroda dla E. Abgarowicz w Tbilisi.'] },
-      { year: 1969, decade: '1957-1969', items: ['Ustalenie kryteriów i zasad działania Sekcji Alpinizmu PKG pod przewodnictwem Piotra Młoteckiego.', 'IX wyjazd na Kaukaz (rejon lentechski, Ajłama) — wejścia m.in. na Kazbek (5047 m).', 'Udział 5-osobowej ekipy PKG w międzynarodowym obozie pod Pikiem Lenina (7134 m) — wejście zachodnią granią (5A) przez szczyt Razdielnaja (6148 m).', 'Wizyty alpinistów z Rygi, Mongolii i Turynu; wystawa fotograficzna S. Wdowiaka „Tabun Bogdo” i I nagroda dla W. K. Olecha w konkursie fotograficznym.'] },
-      { year: 1970, decade: '1970-1979', items: ['Nowa Rada Klubu: prezes T. Jacobi, wiceprezesi P. Młotecki i J. Stanuch, sekretarz J. Robakiewicz, skarbnik Z. Szajuk.', 'I Polska Wyprawa Alpinistyczno-Eksploracyjna w Pamir (kier. P. Młotecki): wejście na Pik Lenina (7134 m) przez Skały Lipkina, trawers 3 dziewiczych sześciotysięczników nazwanych Poronin (6205 m), Warszawa (6042 m) i Tatry (6142 m); Zofia Szajuk ustanawia polski kobiecy rekord wysokości.', 'X wyjazd klubowy na Kaukaz (Adył-Su): I polski trawers obu wierzchołków Elbrusa, Ort-Weri i Kazbek.', 'Wyjazdy do Mongolii (Tabun Bogdo, Chujten 4356 m), w Alpy (Dom, Breithorn, Etna) i Alpy Julijskie (Triglav); nagrody fotograficzne w Tbilisi dla E. Abgarowicz (I) i W. K. Olecha (III); wizyta płk. Władimira Racka.'] },
-      { year: 1971, decade: '1970-1979', items: ['W masywie Mont Blanc ginie Zygmunt Kwinta.', 'Walne zgromadzenie Klubu, wybór J. Strojnego na skarbnika.', 'Wyjazd 5-osobowej grupy w Ałtaj Mongolski (rejon Turgenu) oraz XI wyjazd klubowy w Kaukaz (pierwszy w rejon Gwandry/Uzunkoł — 19 wejść szczytowych).', 'Fotogramy W. Olecha prezentowane na wystawie fotograficznej w Kabulu (Afganistan).'] },
-      { year: 1972, decade: '1970-1979', items: ['II Wyprawa Alpinistyczna w Pamir (13 osób): I polskie wejście (10 osób) na Szczyt Eugenii Korżeniewskiej (7105 m) oraz II polskie wejście (11 osób) na Pik Kommunizma (7495 m) — Anna Okopińska ustanawia polski i europejski rekord wysokości kobiet.', 'Wyjazdy w Kaukaz: rejon Ceju (oba wierzchołki Kazbeka) i Dolina Chde (Kaukaz Wschodni), wyjazd w Alpy Włoskie (Gran Paradiso 4061 m) oraz do Jugosławii.', 'Wystawa fotograficzna L. Charewicza z Ałtaju Mongolskiego, emisja filmu S. Wdowiaka „Na szczyt” w TVP oraz wręczenie nagrody E. Abgarowicz przez sekretarza Gruzińskiej Federacji Alpinizmu.'] },
-      { year: 1973, decade: '1970-1979', items: ['Pozwolenie rządu Królestwa Nepalu na zdobywanie dziewiczego szczytu Kangbaczen (7902 m) w 1974 r. i zawiązanie komitetu organizacyjnego wyprawy himalajskiej.', 'Wystawa „Na Szczytach Kaukazu i Pamiru” w Galerii Wola przy KMPiK i w Krakowie (140 wielkoformatowych zdjęć).', 'XIII wyjazd na Kaukaz (Adył-Su), obchody 15-lecia PKG oraz udział Anny Pietraszek w I Krakowskiej Studenckiej Wyprawie do Afganistanu.', 'W rejonie Morskiego Oka ginie śmiercią tragiczną Andrzej Mulawa.'] },
-      { year: 1974, decade: '1970-1979', items: ['26.05 — pięcioosobowy zespół szturmowy PKG (W. Brański, W. Kłaput, M. Malatyński, W. Olech, Z. Rubinowski) z wyprawy „Himalaje ’74” (16 osób, kier. P. Młotecki) zdobywa dziewiczy Kangbaczen (7902 m) w masywie Kangczendzongi; złote medale GKKFiT dla wszystkich uczestników.', 'Grupa 4 członków PKG pod wodzą J. Stanucha wchodzi na Meru (4556 m) i Uhuru Peak (5895 m) w masywie Kilimandżaro.', 'XIV wyjazd na Kaukaz (Cej), wyjazd w góry Turcji (Kaczkar 3937 m, Munzur, Bey Daglari) oraz I wejście S. Czerwińskiego i M. Janasa na Kohane Gharbi (6309 m) w Hindukuszu.', 'Wystawa fotogramów S. Wdowiaka „Himalaje ’74” w KMPiK na Ścianie Wschodniej w Warszawie.'] },
-      { year: 1975, decade: '1970-1979', items: ['Odznaczenia państwowe: Krzyż Kawalerski OOP dla T. Jacobiego, Srebrny Krzyż Zasługi dla P. Młoteckiego, Brązowe Krzyże Zasługi dla W. K. Olecha i W. Brańskiego.', 'Grand Prix w Tbilisi dla filmu S. Wdowiaka „Kangbachen zdobyty” oraz I nagroda dla jego zestawu fotogramów „Himalaje ’74”.', 'XV wyjazdy na Kaukaz (Dombaj oraz rejon Elbrusa z 4-osobowym wejściem kobiecym); autorska wystawa L. Charewicza w KMPiK przy Nowym Świecie.', '20.08 — w trakcie wyprawy na Tiricz Mir umiera Andrzej Jankowski.'] },
-      { year: 1976, decade: '1970-1979', items: ['I wyprawa PKG w Hindukusz Afgański (14 osób, kier. W. K. Olech): wejścia na Noszak (7492 m), Szingeik Zom (7291 m) i Darban Zom (7219 m).', 'XVI wyjazd na Kaukaz (Ajłama), wyjazd w Alpy Walijskie oraz udział 4 członków PKG w wyprawie WKW na Alaskę (Góry św. Eljasza — dziewicze szczyty i 3 filmy S. Wdowiaka).', 'Przyłączenie grupy taternicko-żeglarskiej z Mrągowa; nowym skarbnikiem zostaje J. Germaniuk.', 'W Zakopanem tragicznie umiera Tadeusz Ewy, naczelnik Grupy Tatrzańskiej GOPR, członek PKG.'] },
-      { year: 1977, decade: '1970-1979', items: ['Na mocy porozumienia z PZA Sekcja Alpinizmu PKG staje się członkiem Polskiego Związku Alpinizmu.', 'Kurt Diemberger gościem PKG; wyjazd 4-osobowej grupy z P. Młoteckim do Nepalu w sprawie pozwolenia na kolejną wyprawę himalajską.', 'Wydawnictwo „Sport i Turystyka” wydaje książkę „Kangbachen zdobyty” pod red. P. Młoteckiego.', 'II wyprawa PKG w Hindukusz Wysoki (kier. P. Młotecki — przy schodzeniu z Nadir Szach ginie J. Wehr); wyjazd Sekcji Turystycznej w Ladakh (kier. E. Grajewska).', 'Wyprawa na Alaskę ze wsparciem PKG — E. Miszczak-Piekarczyk staje się pierwszą Polką na Denali (McKinley).'] },
-      { year: 1978, decade: '1970-1979', items: ['Wyprawa „Himalaje ’78” (24 osoby, kier. P. Młotecki): 19.05 E. Chrobak i W. Wróż osiągają dziewiczą Kangczendzongę Południową (8490 m — polski rekord wysokości), a 23.05 W. Brański, Z. A. Heinrich i W. K. Olech dziewiczą Kangczendzongę Środkową (8496 m — ponownie polski rekord wysokości). Złote i srebrne medale GKKFiT.', 'Wyprawa PKG na Dunagiri (7066 m, kier. Z. Rubinowski — do ok. 6000 m) oraz XVII wyjazd na Kaukaz (Adył-Su; w lawinie na Uszbie Płn. giną R. Kołodziejski, W. P. Malinowski i K. Porada).', 'Wydawnictwo Iskry wydaje książkę M. Malatyńskiego „W cieniu Kangczendzengi”; prace adaptacyjne piwnicy klubowej.'] },
-      { year: 1979, decade: '1970-1979', items: ['Wybory nowych władz: prezes J. Wesołowski, wiceprezesi P. Młotecki i M. Rogalski, sekretarz J. Dłużniewska, skarbnik A. Sobolewski; P. Młotecki odznaczony Krzyżem Kawalerskim OOP.', '24.05 — otwarcie wyremontowanej piwnicy klubowej przy Szerokim Dunaju; wystawy „Trzy pełnie w Himalajach” w Kordegardzie i „Poles in the Vertical World of Himalayas” w Katmandu; filmy S. Wdowiaka „Tryptyk himalajski” w TVP.', 'Obóz narciarski na Polanie Dombajskiej (21 osób), wejście na Pik Lenina, wyprawa w Karpaty Płd. i Piryn; udział W. Olecha w zimowo-wiosennej wyprawie PZA na Mount Everest.', 'Sekcja Alpinizmu PKG liczy na koniec roku 190 osób (44 taterników zwyczajnych, 50 samodzielnych, 96 kandydatów).'] },
-      { year: 1980, decade: '1980-1989', items: ['Wyprawa „Kolumbia ’80” (8 osób, kier. Z. Kozłowski): wejścia m.in. na Bolivar (5770 m) oraz w Ekwadorze na wulkany Chimborazo (6310 m) i Cotopaxi (5947 m).', 'Udział J. Serafina jako lekarza w wiosennej części wyprawy PZA na Mount Everest.', 'Poczta Polska wydaje znaczek o nominale 6,5 zł upamiętniający wyprawę na Kangczendzongę, a Mennica Państwowa wybija plakietki „Tryptyk himalajski”.', 'Wystawa „Trzy pełnie w Himalajach” w piwnicy klubowej, wyjazd w góry Piryn oraz szkolenie strażników ochrony przyrody.'] },
-      { year: 1981, decade: '1980-1989', items: ['Wyprawa PKG w Karakorum „Maszerbrum 1981” (9 osób, kier. P. Młotecki): 17.09 Z. A. Heinrich, M. Malatyński i P. Nowacki zdobywają dziewiczy pd.-wsch. wierzchołek Maszerbrum (7860 m); Malatyński i Nowacki nie przetrwali nieprzygotowanego biwaku, ocalał Heinrich.', 'Wyjazdy w Piryn zimą i góry Rumunii (Góry Fogarskie); podczas wycofywania się z drogi Stanisławskiego na Małym Kieżmarskim ginie Jarosław Domińczak.', 'Ukazuje się książka W. Brańskiego „Do Himalajów wiecznych śniegów skarbnicy”.'] },
-      { year: 1982, decade: '1980-1989', items: ['Wyjazd trekkingowo-rekonesansowy w Himalaje Nepalu (rejon Pokhary — boczne wierzchołki Dapa Peak 5700 m i 5600 m).', 'Powołanie Komisji Sportowej pod kierownictwem B. Uchmańskiego; Sekcja Alpinizmu podejmuje działalność gospodarczą (prace wysokościowe).', 'Ukazuje się książka W. Wróża „Święta góra Sikkimu”, opisująca dzieje wyprawy PKG na Kangczendzongę w 1978 r.'] },
-      { year: 1983, decade: '1980-1989', items: ['Wydawnictwo „Sport i Turystyka” wydaje książkę „Dwie Kangczendzongi” pod red. P. Młoteckiego.', 'Z. A. Heinrich i V. Stallbohm zdobywają Baturę IV i Baturę III w wyprawie KWK; wystawa fotograficzna „Maszerbrum 1981” w piwnicy klubowej.', 'Wybory nowych władz klubu: prezes P. Młotecki, wiceprezesi W. K. Olech i M. Rogalski, skarbnik A. Sobolewski, sekretarz P. Kubalski.'] },
-      { year: 1984, decade: '1980-1989', items: ['17.04 — umiera Tadeusz Jacobi, założyciel i pierwszy prezes klubu.', 'I wyprawa PKG na Alaskę w Góry Wrangla (kier. A. Piekarczyk — 3 dziewicze szczyty) oraz wyprawa na Satopanth (7075 m) w Himalajach Garhwalu (kier. W. K. Olech — Satopanth, Kedarnath 6831 m, Handani Parbat 6193 m).', 'Trekkingi w dolinie Langtang i wokół Annapurny, obóz sportowy w Chamonix (13 wejść) oraz obsługa wystawy „Trzy pełnie w Himalajach” w Delhi.'] },
-      { year: 1985, decade: '1980-1989', items: ['Obóz sportowy w Chamonix (15 osób, kier. M. Bulik — m.in. Mont Blanc i Barre des Écrins) oraz wyprawa trekkingowa przez Tybet do Nepalu (kier. J. Lewandowski).', 'Wystawy w piwnicy klubowej: malarstwo W. Serafina, karykatury górskie M. Koneckiego oraz fotografia Tatr K. Wiśniewskiego.'] },
-      { year: 1986, decade: '1980-1989', items: ['II wyprawa PKG na Alaskę w rejon Gór Granitowych i Thompsona (kier. Z. Kozłowski): 19 wejść szczytowych, w tym 17 na szczyty dziewicze.', 'Członkowie PKG we władzach PZA (A. Sobolewski, S. Mączyński, M. Bulik, P. Kubalski); J. Wesołowski otrzymuje godność Członka Honorowego PZA.', 'W trakcie zejścia z K2 ginie Wojciech Wróż, zdobywca Kangczendzongi Południowej.'] },
-      { year: 1987, decade: '1980-1989', items: ['II wyprawa PKG w Andy „Aconcagua ’87” (13 osób, kier. A. Gardas): wejście na Aconcaguę (6960 m) czterema drogami, w tym 1. wejście kobiece.', 'Powołanie koła PTTK przy PKG (prezes R. Gaczek) oraz obóz wspinaczkowy w Chamonix.', 'Podczas wspinaczki na Wołową Turnię ginie Dariusz Dybich.'] },
-      { year: 1988, decade: '1980-1989', items: ['II wyprawa PKG w Karakorum w masyw Batury (15 osób, kier. P. Młotecki): Z. A. Heinrich, P. Kubalski i V. Stallbohm dokonują 3. wejścia na główny wierzchołek Batura I (7785 m).', 'W Dolinie Małej Łąki ginie Gerard Kowalski; pod koniec roku klub nominalnie liczy 787 członków.'] },
-      { year: 1989, decade: '1980-1989', items: ['Wyprawa „Alaska ’89” (8 osób, kier. Leszek Cichy): zdobycie Denali (6187 m) dwiema drogami, w tym filarem Cassina; na szczycie staje m.in. P. Młotecki.', 'Działalność w Alpach Włoskich i Dolomitach (kier. A. Gardas), rekonesans na Uralu subpolarnym oraz wystawa A. Czarnowskiego „Dawniej w Beskidach”.', 'W lawinie pod przełęczą Lo La na Mount Evereście giną Eugeniusz Chrobak i Zygmunt Andrzej Heinrich — zdobywcy Kangczendzongi z 1978 r.'] },
-      { year: 1990, decade: '1990-2008', items: ['W. Brański reprezentuje PKG w Chamonix na obchodach 40-lecia zdobycia Annapurny; wejście grupy H. Sobolewskiej na Kilimandżaro, wyprawa filmowo-alpinistyczna A. Pietraszek w Ałtaj (Biełucha) i wyjazd na Ural.', 'Nowe władze klubu: prezes Z. Pawłowski, wiceprezesi A. Kowalik i L. Radło, sekretarz M. Malinowski, skarbnik S. Mróz.', 'Udział L. Charewicza i S. Wdowiaka w wystawie „Dla ochrony krajobrazu tatrzańskiego” w Filharmonii Narodowej i na Politechnice Warszawskiej.'] },
-      { year: 1991, decade: '1990-2008', items: ['Utworzenie Funduszu Pomocy wspierającego finansowo członków PKG potrzebujących wsparcia; kontynuacja prac Zarządu pod przewodnictwem Z. Pawłowskiego i prezentacji wystawowych fotografii tatrzańskiej.'] },
-      { year: 1992, decade: '1990-2008', items: ['PZA nadaje godność Członka Honorowego Piotrowi Młoteckiemu; powołanie Fundacji im. Gen. Mariusza Zaruskiego „Człowiek-Ruch-Przyroda”.', 'Pożegnania zasłużonych członków: 19.06 umiera Zdzisław Kozłowski, 13.12 Jerzy Wesołowski (drugi prezes PKG), 26.12 Bolesław Chwaściński (Członek Honorowy PKG).'] },
-      { year: 1993, decade: '1990-2008', items: ['Zmiany statutu (podział kompetencji między Zarządem a Radą Klubu): P. Młotecki wybrany Honorowym Prezesem PKG i przewodniczącym Rady, Z. Pawłowski prezesem Zarządu, S. Mróz sekretarzem; weryfikacja listy członków.'] },
-      { year: 1995, decade: '1990-2008', items: ['8 czerwca w Andach Peruwiańskich na ścianie Alpamayo ginie Bernard Uchmański.'] },
-      { year: 1996, decade: '1990-2008', items: ['Walne zebranie odrzuca wniosek o rozwiązanie Klubu; wybory władz: prezes P. Młotecki, wiceprezesi A. Sobolewski i P. Bucki, sekretarz E. Lendzion, skarbnik S. Mróz.', 'Klub traci siedzibę przy Szerokim Dunaju i przenosi spotkania na ul. Nowogrodzką 4 m. 3.', 'Specjalne wyróżnienie na festiwalu w Trento dla filmu S. Wdowiaka i A. Palczewskiego „Czerwona tajga”.'] },
-      { year: 1997, decade: '1990-2008', items: ['11.02 — podczas wyjazdu w Alpy Salzburskie w wyniku nieszczęśliwego wypadku narciarskiego umiera Zbigniew Rubinowski.'] },
-      { year: 1998, decade: '1990-2008', items: ['5.10 — uroczystości 40-lecia PKG w Domu Wspólnoty Polskiej na Krakowskim Przedmieściu: wystawa „Od gór zielonych po Wielkie Himalaje”, projekcje filmów S. Wdowiaka i A. Pietraszek oraz prelekcje.'] },
-      { year: 2000, decade: '1990-2008', items: ['Andrzej Sobolewski pracuje nad Księgą osiągnięć PKG i sporządza listę 1140 osób, które uzyskały członkostwo klubu od początku jego istnienia.', 'W lawinie ze Skupniowego Upłazu ginie Piotr Aspras.'] },
-      { year: 2001, decade: '1990-2008', items: ['Wybór władz: prezes J. Buczyński, wiceprezesi W. Brański i W. Łukasik, sekretarz S. Bogusławski, skarbnik S. Mróz; spotkania klubowe przeniesione do Instytutu Techniki Cieplnej Politechniki Warszawskiej.', 'Wyprawa „Solar Eclipse Tour 2001” (Kilimandżaro i zaćmienie słońca w Zambii), przejście Czarnohory (B. Czechowski, A. Hetmanek), spływ rzekami na Uralu, wspinaczki w Tajlandii oraz wejście na Grossglockner.', '29.12 — w lawinie na stoku Rakonia giną Piotr Ciesielski „Paladyn” i Małgorzata Dłużewska.'] },
-      { year: 2003, decade: '1990-2008', items: ['17.06 — po długiej chorobie umiera Piotr Młotecki. Z inicjatywy A. Młoteckiej wznowiona zostaje jednodniówka „Dziewięćsił” przy okazji I Warszawskiego Przeglądu Filmów Górskich.', 'Medal 100-lecia Organizacji Taternickich otrzymuje 10 członków PKG; Członkami Honorowymi PZA zostają J. Serafin i A. Sobolewski (Krzyż Kawalerski OOP).', 'Wejścia na Piz Badile (filar płn.), Mont Blanc, Gran Paradiso i Petros oraz spływ rzeką Stryj; obowiązki prezesa przejmuje W. Brański.'] },
-      { year: 2004, decade: '1990-2008', items: ['Historyczne przeniesienie spotkań klubowych do lokalu przy ul. Noakowskiego 10 m. 12 (pozyskanego wspólnie z PZA/WKW); wybory władz: prezes W. Brański, wiceprezes W. Łukasik, sekretarz K. Czeczot-Łukasik, skarbnik D. Ostrowska-Hermanowska.', 'W. Brański reprezentuje PKG na spotkaniu z Edmundem Hillarym w Polsce; przejście Czarnohory, Korona Alp Austriackich (W. Pieńkowski), Cerro Chirripó w Kostaryce, Breithorn i Castor, wyjazd w skałki Jury.'] },
-      { year: 2005, decade: '1990-2008', items: ['Wpisanie PKG do rejestru stowarzyszeń kultury fizycznej Urzędu m.st. Warszawy pod nr 92.', 'Wyprawa w Andy (kier. W. Lewandowski) w 70-lecie I polskiej wyprawy andyjskiej — Aconcagua (6957 m) dwiema drogami; wejścia w Wenezueli (Pico Bolívar), Monte Rosa i Tatrach (solowo A. Kowalik); reaktywacja sekcji narciarskiej (Val Thorens) i skałki w Rzędkowicach.', 'Na stokach Mont Blanc ginie Zbigniew Studniarek (członek PKG od 1976 r.).'] },
-      { year: 2006, decade: '1990-2008', items: ['Wyprawa „Andy 2006” (kier. A. Kowalik — próba południowej ściany Mercedario); wspinaczki w Wąwozie Todra (Maroko), na Kalymnos (Grecja) i w Rzędkowicach.', 'Funkcję skarbnika przejmuje E. Malinowska; J. Żmija broni na AWF w Krakowie pracę magisterską „Materiały do dziejów Polskiego Klubu Górskiego”.'] },
-      { year: 2007, decade: '1990-2008', items: ['Trekking w Kordylierze Huayhuash (W. Lewandowski z zespołem), podróż B. Czechowskiego na Wyspy Sołowieckie oraz spływ pontonowy rzekami Stryj i Dniestr (B. Czechowski, A. Hetmanek).'] },
-      { year: 2008, decade: '1990-2008', items: ['Współudział Klubu w XV Przeglądzie Filmów Alpinistycznych im. Wandy Rutkiewicz („Kangczendzonga — polska góra”) i wystawie „Z Podola w najwyższe góry świata” poświęconej P. Młoteckiemu.', 'Andrzej Sobolewski wydaje ilustrowaną „Kronikę Jubileuszową — 50 lat Polskiego Klubu Górskiego”.', 'Wojciech Lewandowski z towarzyszami wchodzi na Mustagh Ata (7546 m).'] }
+      {year: 1957, decade: '1957-1969', items: ['14.12 — zebranie założycielskie Klubu Turystów Górskich, powołanie Rady Założycielskiej w składzie: Tadeusz Banaszczyk, Halina Barańska, Krzysztof Eychler, Tadeusz Jacobi, Maria Niedziałkowska.']},
+      {year: 1958, decade: '1957-1969', items: ['10.01 — ukazuje się pierwszy klubowy Komunikat.', '20.02 — I Walne Zgromadzenie, uchwalenie statutu, wybór władz Klubu: prezes T. Jacobi, wiceprezes H. Barańska, skarbnik K. Eychler; pierwsza lista członków liczy 60 nazwisk.', '18.04 — wpisanie klubu do Rejestru Stowarzyszeń i Związków w ramach Federacji Sportowej „Sparta”; uzyskanie osobowości prawnej.', '11.06 — wybór Sądu Koleżeńskiego, zmiany w statucie.', 'Pierwsze obozy wędrowne na Węgrzech i w Tatrach Słowackich.', 'P. Młotecki i A. Wachal ze wsparciem J. Stanucha dokonują przejścia grani Tatr Polskich od Przełęczy pod Żabią Czubą do Przełęczy Tomanowej.']},
+      {year: 1959, decade: '1957-1969', items: ['Wyprawa narciarska w Bieszczady z przejściem Połonin Wetlińskiej i Caryńskiej oraz wejściem i zjazdem z Halicza.', 'Z okazji I rocznicy powstania Klubu ukazuje się jednodniówka „Dziewięćsił” i wybity zostaje znaczek klubowy.', 'Pierwsze wyjazdy w góry Bułgarii (Piryn, Riła, Rodopy), Alpy Austriackie (Wysokie Taury) i góry Jugosławii.']},
+      {year: 1960, decade: '1957-1969', items: ['Klub pozyskuje lokal przy ul. Wąski Dunaj 10, w kamienicy Cechu Rzemiosł Skórzanych (wejście od Szerokiego Dunaju).', 'Walne zgromadzenie wybiera nowy zarząd Klubu: prezes T. Jacobi, wiceprezes P. Młotecki, sekretarz W. Tomaszewski, skarbnik J. Stanuch.', 'Zimowy obóz z bazą w schronisku Téryego, wejścia na Kopę Lodową i Lodowy.', 'Nawiązanie kontaktów z organizacją turystyczną Naturfreunde; wizyta 31 węgierskich turystów i sportowców.', 'Pierwszy wyjazd w góry Kaukazu w rejon Polany Dombajskiej (Biełała-Kaja) oraz kolejne wyjazdy na Węgry, do Bułgarii i Jugosławii.']},
+      {year: 1961, decade: '1957-1969', items: ['Wyjazdy: Jugosławia i Alpy Julijskie (12 osób, kier. A. Wachal), Austria i Alpy Ötztalskie (6 osób, kier. P. Młotecki).', 'Wystawa fotogramów z wyjazdu klubowego na Kaukaz podczas krajowego zjazdu FS „Sparta” oraz wystawa „W górach Kaukazu” w Klubie MPiK w Warszawie.', 'Powołanie śląskiej filii KTG z siedzibą w Gliwicach.']},
+      {year: 1962, decade: '1957-1969', items: ['Rewizyta 15 radzieckich alpinistów-narciarzy (m.in. E. Rakatian, A. A. Kuźniecow, K. G. Kropf).', 'II klubowy wyjazd w rejon Kaukazu Centralnego: Nakra Tau (4277 m), Pik Wolnej Hiszpanii (4200 m), Pik Szczurowskiego (4269 m), Centralna Szchelda (4320 m — I polskie przejście drogi „przez łopatę” 5B), Elbrus.', 'Organizacja masowego Pieszego Rajdu Górskiego w Sudetach zleconego przez FS „Sparta”.', 'Wyjazd w góry Jugosławii (Prokletije, Alpy Julijskie) — wejścia na Djerowicę (2656 m) i Triglav (2863 m).', 'Wystawa fotografii górskiej Zbigniewa Staszyszyna „Góry lodowcowe” w Klubie MPiK w Warszawie.']},
+      {year: 1963, decade: '1957-1969', items: ['Rewizyty alpinistów z Leningradu i Moskwy (Lokomotiw), narciarzy Naturfreunde z Austrii, alpinistów z Rabatu (Maroko), delegacji Planiarske drustvo Djerovica z Peczu i przewodniczek z Marsylii.', 'III klubowy wyjazd na Kaukaz w rejon Adył-Su oraz wyjazd turystyczny w rejon Riły (Bułgaria).', 'Organizacja II Rajdu Górskiego w Beskidzie Żywieckim na zlecenie FS „Sparta”.', 'Obchody jubileuszu 5-lecia KTG i nadanie pierwszych odznak „Dziewięćsiłów” (złota, srebrna, brązowa).']},
+      {year: 1964, decade: '1957-1969', items: ['Udział KTG w ogólnopolskiej ekspozycji w Domu Chłopa w Warszawie.', 'IV klubowy wyjazd (wespół z KW) na Kaukaz w rejon Bezingi: wejścia na Dych-Tau (5204 m, 5B), Misses-Tau (4421 m, 4A) i Elbrus (5633 m).', 'Wyjazd alpinistyczny (7 osób) w Alpy Szwajcarskie w rejon Zermatt: Mettelhorn (3400 m), Monte Rosa (4638 m), Matterhorn; wyjazd turystyczny do Bułgarii (Riła) i wizyta grupy szwajcarskiej Naturfreunde.', 'Wystawy fotograficzne Z. Staszyszyna „Kaukaz” (Poznań) oraz „Bezingi 1964” (Warszawa, Bydgoszcz, Łódź).']},
+      {year: 1965, decade: '1957-1969', items: ['Przejście KTG z FS „Sparta” do pionu CRZZ poprzez ZZPPiS w Warszawie; powołanie klubowego Oddziału Towarzystwa Przyjaźni Polsko-Afrykańskiej.', 'V klubowy wyjazd na Kaukaz (rejon Bezingi): 7 wejść szczytowych, 15-minutowy film S. Wdowiaka „Bezingi 65”; śmiertelny wypadek Zofii Sobolewskiej.', 'Wyjazd turystyczny w rejon Mont Blanc (dolina Veni, Włochy) oraz wizyta 25-osobowej grupy z Turynu.']},
+      {year: 1966, decade: '1957-1969', items: ['Zmiany w statucie związane ze zmianą nazwy na Polski Klub Górski (PKG) oraz formalnym ustaleniem wielosekcyjnej struktury: sekcji kwalifikowanej turystyki górskiej, sekcji alpinistycznej i sekcji narciarskiej.', 'VI klubowy wyjazd na Kaukaz (15 osób): 7 wejść szczytowych, w tym Wsch. Szchara (5050 m), Kazbek (5047 m) i Elbrus.', 'I nagroda w ogólnopolskim konkursie fotografii prasowej (RSW Prasa) dla Z. Staszyszyna za cykl „Droga lodowa”.', 'Wizyty grup z ZSRR oraz szwajcarskich grup Naturfreunde.']},
+      {year: 1967, decade: '1957-1969', items: ['Powołanie klubowego Koła Fotograficzno-Filmowego.', 'I Polska Wyprawa w Ałtaj Mongolski w rejon Tabun Bogdo (13 uczestników, kier. W. Michałowski): zdobycie 14 dziewiczych szczytów (w tym ośmiu czterotysięczników) oraz 3 filmy średniometrażowe i reportaż S. Wdowiaka.', 'Międzynarodowa alpiniada pod Szczytem Lenina (7134 m) w Pamirze — na szczyt wchodzą członkowie PKG: P. Młotecki, A. Sobolewski i Z. Staszyszyn.', 'VII klubowy wyjazd na Kaukaz (Adył-Su): Nakra-Tau, Dżangi-Tau, Płn. Uszba, oba wierzchołki Elbrusa; podczas wejścia na Dżan-Tugan w lawinie kamiennej giną Ryszard Karpiński (kierownik) i Antoni Kozłowski.', 'Obchody 10-lecia PKG w Klubie Trzech Kontynentów, wystawa grafiki J. Niedźwieckiego oraz wystawa A. Strumiłły w Kordegardzie.']},
+      {year: 1968, decade: '1957-1969', items: ['Z inicjatywy Teresy Kozłowskiej powstaje Koło Przyjaciół Antoniego Kozłowskiego (pomoc wybranym ubogim wiejskim dzieciom).', 'VIII wyjazd klubowy na Kaukaz (Adył-Su i Bezingi): wmurowanie na Polanie Missis-Kosz tablic upamiętniających Z. Sobolewską, A. Kozłowskiego i R. Karpińskiego; wejścia m.in. na Szczyt Szczurowskiego, Zach. Czatyn-Tau, Pn. Uszbę, Zach. Dżajłyk, Kiczkidar i Wsch. Elbrus.', 'W. Olech kieruje V Polską Wyprawą w Hindukusz z udziałem członków PKG: wejścia (także pierwsze) na Lunkho (6868 m), Kohe Farzand (6185 m) i I polskie wejście na Kohe Urgent (7038 m).', 'Udział delegacji PKG w kongresie UISP w Turynie, wyjazd w Alpy Szwajcarskie i Włoskie; brązowy medal w Zachęcie dla A. Strumiłły i III nagroda dla E. Abgarowicz w Tbilisi.']},
+      {year: 1969, decade: '1957-1969', items: ['Ustalenie kryteriów i zasad działania Sekcji Alpinizmu PKG pod przewodnictwem Piotra Młoteckiego.', 'IX wyjazd na Kaukaz (rejon lentechski, Ajłama) — wejścia m.in. na Kazbek (5047 m).', 'Udział 5-osobowej ekipy PKG w międzynarodowym obozie pod Pikiem Lenina (7134 m) — wejście zachodnią granią (5A) przez szczyt Razdielnaja (6148 m).', 'Wizyty alpinistów z Rygi, Mongolii i Turynu; wystawa fotograficzna S. Wdowiaka „Tabun Bogdo” i I nagroda dla W. K. Olecha w konkursie fotograficznym.']},
+      {year: 1970, decade: '1970-1979', items: ['Nowa Rada Klubu: prezes T. Jacobi, wiceprezesi P. Młotecki i J. Stanuch, sekretarz J. Robakiewicz, skarbnik Z. Szajuk.', 'I Polska Wyprawa Alpinistyczno-Eksploracyjna w Pamir (kier. P. Młotecki): wejście na Pik Lenina (7134 m) przez Skały Lipkina, trawers 3 dziewiczych sześciotysięczników nazwanych Poronin (6205 m), Warszawa (6042 m) i Tatry (6142 m); Zofia Szajuk ustanawia polski kobiecy rekord wysokości.', 'X wyjazd klubowy na Kaukaz (Adył-Su): I polski trawers obu wierzchołków Elbrusa, Ort-Weri i Kazbek.', 'Wyjazdy do Mongolii (Tabun Bogdo, Chujten 4356 m), w Alpy (Dom, Breithorn, Etna) i Alpy Julijskie (Triglav); nagrody fotograficzne w Tbilisi dla E. Abgarowicz (I) i W. K. Olecha (III); wizyta płk. Władimira Racka.']},
+      {year: 1971, decade: '1970-1979', items: ['W masywie Mont Blanc ginie Zygmunt Kwinta.', 'Walne zgromadzenie Klubu, wybór J. Strojnego na skarbnika.', 'Wyjazd 5-osobowej grupy w Ałtaj Mongolski (rejon Turgenu) oraz XI wyjazd klubowy w Kaukaz (pierwszy w rejon Gwandry/Uzunkoł — 19 wejść szczytowych).', 'Fotogramy W. Olecha prezentowane na wystawie fotograficznej w Kabulu (Afganistan).']},
+      {year: 1972, decade: '1970-1979', items: ['II Wyprawa Alpinistyczna w Pamir (13 osób): I polskie wejście (10 osób) na Szczyt Eugenii Korżeniewskiej (7105 m) oraz II polskie wejście (11 osób) na Pik Kommunizma (7495 m) — Anna Okopińska ustanawia polski i europejski rekord wysokości kobiet.', 'Wyjazdy w Kaukaz: rejon Ceju (oba wierzchołki Kazbeka) i Dolina Chde (Kaukaz Wschodni), wyjazd w Alpy Włoskie (Gran Paradiso 4061 m) oraz do Jugosławii.', 'Wystawa fotograficzna L. Charewicza z Ałtaju Mongolskiego, emisja filmu S. Wdowiaka „Na szczyt” w TVP oraz wręczenie nagrody E. Abgarowicz przez sekretarza Gruzińskiej Federacji Alpinizmu.']},
+      {year: 1973, decade: '1970-1979', items: ['Pozwolenie rządu Królestwa Nepalu na zdobywanie dziewiczego szczytu Kangbaczen (7902 m) w 1974 r. i zawiązanie komitetu organizacyjnego wyprawy himalajskiej.', 'Wystawa „Na Szczytach Kaukazu i Pamiru” w Galerii Wola przy KMPiK i w Krakowie (140 wielkoformatowych zdjęć).', 'XIII wyjazd na Kaukaz (Adył-Su), obchody 15-lecia PKG oraz udział Anny Pietraszek w I Krakowskiej Studenckiej Wyprawie do Afganistanu.', 'W rejonie Morskiego Oka ginie śmiercią tragiczną Andrzej Mulawa.']},
+      {year: 1974, decade: '1970-1979', items: ['26.05 — pięcioosobowy zespół szturmowy PKG (W. Brański, W. Kłaput, M. Malatyński, W. Olech, Z. Rubinowski) z wyprawy „Himalaje ’74” (16 osób, kier. P. Młotecki) zdobywa dziewiczy Kangbaczen (7902 m) w masywie Kangczendzongi; złote medale GKKFiT dla wszystkich uczestników.', 'Grupa 4 członków PKG pod wodzą J. Stanucha wchodzi na Meru (4556 m) i Uhuru Peak (5895 m) w masywie Kilimandżaro.', 'XIV wyjazd na Kaukaz (Cej), wyjazd w góry Turcji (Kaczkar 3937 m, Munzur, Bey Daglari) oraz I wejście S. Czerwińskiego i M. Janasa na Kohane Gharbi (6309 m) w Hindukuszu.', 'Wystawa fotogramów S. Wdowiaka „Himalaje ’74” w KMPiK na Ścianie Wschodniej w Warszawie.']},
+      {year: 1975, decade: '1970-1979', items: ['Odznaczenia państwowe: Krzyż Kawalerski OOP dla T. Jacobiego, Srebrny Krzyż Zasługi dla P. Młoteckiego, Brązowe Krzyże Zasługi dla W. K. Olecha i W. Brańskiego.', 'Grand Prix w Tbilisi dla filmu S. Wdowiaka „Kangbachen zdobyty” oraz I nagroda dla jego zestawu fotogramów „Himalaje ’74”.', 'XV wyjazdy na Kaukaz (Dombaj oraz rejon Elbrusa z 4-osobowym wejściem kobiecym); autorska wystawa L. Charewicza w KMPiK przy Nowym Świecie.', '20.08 — w trakcie wyprawy na Tiricz Mir umiera Andrzej Jankowski.']},
+      {year: 1976, decade: '1970-1979', items: ['I wyprawa PKG w Hindukusz Afgański (14 osób, kier. W. K. Olech): wejścia na Noszak (7492 m), Szingeik Zom (7291 m) i Darban Zom (7219 m).', 'XVI wyjazd na Kaukaz (Ajłama), wyjazd w Alpy Walijskie oraz udział 4 członków PKG w wyprawie WKW na Alaskę (Góry św. Eljasza — dziewicze szczyty i 3 filmy S. Wdowiaka).', 'Przyłączenie grupy taternicko-żeglarskiej z Mrągowa; nowym skarbnikiem zostaje J. Germaniuk.', 'W Zakopanem tragicznie umiera Tadeusz Ewy, naczelnik Grupy Tatrzańskiej GOPR, członek PKG.']},
+      {year: 1977, decade: '1970-1979', items: ['Na mocy porozumienia z PZA Sekcja Alpinizmu PKG staje się członkiem Polskiego Związku Alpinizmu.', 'Kurt Diemberger gościem PKG; wyjazd 4-osobowej grupy z P. Młoteckim do Nepalu w sprawie pozwolenia na kolejną wyprawę himalajską.', 'Wydawnictwo „Sport i Turystyka” wydaje książkę „Kangbachen zdobyty” pod red. P. Młoteckiego.', 'II wyprawa PKG w Hindukusz Wysoki (kier. P. Młotecki — przy schodzeniu z Nadir Szach ginie J. Wehr); wyjazd Sekcji Turystycznej w Ladakh (kier. E. Grajewska).', 'Wyprawa na Alaskę ze wsparciem PKG — E. Miszczak-Piekarczyk staje się pierwszą Polką na Denali (McKinley).']},
+      {year: 1978, decade: '1970-1979', items: ['Wyprawa „Himalaje ’78” (24 osoby, kier. P. Młotecki): 19.05 E. Chrobak i W. Wróż osiągają dziewiczą Kangczendzongę Południową (8490 m — polski rekord wysokości), a 23.05 W. Brański, Z. A. Heinrich i W. K. Olech dziewiczą Kangczendzongę Środkową (8496 m — ponownie polski rekord wysokości). Złote i srebrne medale GKKFiT.', 'Wyprawa PKG na Dunagiri (7066 m, kier. Z. Rubinowski — do ok. 6000 m) oraz XVII wyjazd na Kaukaz (Adył-Su; w lawinie na Uszbie Płn. giną R. Kołodziejski, W. P. Malinowski i K. Porada).', 'Wydawnictwo Iskry wydaje książkę M. Malatyńskiego „W cieniu Kangczendzengi”; prace adaptacyjne piwnicy klubowej.']},
+      {year: 1979, decade: '1970-1979', items: ['Wybory nowych władz: prezes J. Wesołowski, wiceprezesi P. Młotecki i M. Rogalski, sekretarz J. Dłużniewska, skarbnik A. Sobolewski; P. Młotecki odznaczony Krzyżem Kawalerskim OOP.', '24.05 — otwarcie wyremontowanej piwnicy klubowej przy Szerokim Dunaju; wystawy „Trzy pełnie w Himalajach” w Kordegardzie i „Poles in the Vertical World of Himalayas” w Katmandu; filmy S. Wdowiaka „Tryptyk himalajski” w TVP.', 'Obóz narciarski na Polanie Dombajskiej (21 osób), wejście na Pik Lenina, wyprawa w Karpaty Płd. i Piryn; udział W. Olecha w zimowo-wiosennej wyprawie PZA na Mount Everest.', 'Sekcja Alpinizmu PKG liczy na koniec roku 190 osób (44 taterników zwyczajnych, 50 samodzielnych, 96 kandydatów).']},
+      {year: 1980, decade: '1980-1989', items: ['Wyprawa „Kolumbia ’80” (8 osób, kier. Z. Kozłowski): wejścia m.in. na Bolivar (5770 m) oraz w Ekwadorze na wulkany Chimborazo (6310 m) i Cotopaxi (5947 m).', 'Udział J. Serafina jako lekarza w wiosennej części wyprawy PZA na Mount Everest.', 'Poczta Polska wydaje znaczek o nominale 6,5 zł upamiętniający wyprawę na Kangczendzongę, a Mennica Państwowa wybija plakietki „Tryptyk himalajski”.', 'Wystawa „Trzy pełnie w Himalajach” w piwnicy klubowej, wyjazd w góry Piryn oraz szkolenie strażników ochrony przyrody.']},
+      {year: 1981, decade: '1980-1989', items: ['Wyprawa PKG w Karakorum „Maszerbrum 1981” (9 osób, kier. P. Młotecki): 17.09 Z. A. Heinrich, M. Malatyński i P. Nowacki zdobywają dziewiczy pd.-wsch. wierzchołek Maszerbrum (7860 m); Malatyński i Nowacki nie przetrwali nieprzygotowanego biwaku, ocalał Heinrich.', 'Wyjazdy w Piryn zimą i góry Rumunii (Góry Fogarskie); podczas wycofywania się z drogi Stanisławskiego na Małym Kieżmarskim ginie Jarosław Domińczak.', 'Ukazuje się książka W. Brańskiego „Do Himalajów wiecznych śniegów skarbnicy”.']},
+      {year: 1982, decade: '1980-1989', items: ['Wyjazd trekkingowo-rekonesansowy w Himalaje Nepalu (rejon Pokhary — boczne wierzchołki Dapa Peak 5700 m i 5600 m).', 'Powołanie Komisji Sportowej pod kierownictwem B. Uchmańskiego; Sekcja Alpinizmu podejmuje działalność gospodarczą (prace wysokościowe).', 'Ukazuje się książka W. Wróża „Święta góra Sikkimu”, opisująca dzieje wyprawy PKG na Kangczendzongę w 1978 r.']},
+      {year: 1983, decade: '1980-1989', items: ['Wydawnictwo „Sport i Turystyka” wydaje książkę „Dwie Kangczendzongi” pod red. P. Młoteckiego.', 'Z. A. Heinrich i V. Stallbohm zdobywają Baturę IV i Baturę III w wyprawie KWK; wystawa fotograficzna „Maszerbrum 1981” w piwnicy klubowej.', 'Wybory nowych władz klubu: prezes P. Młotecki, wiceprezesi W. K. Olech i M. Rogalski, skarbnik A. Sobolewski, sekretarz P. Kubalski.']},
+      {year: 1984, decade: '1980-1989', items: ['17.04 — umiera Tadeusz Jacobi, założyciel i pierwszy prezes klubu.', 'I wyprawa PKG na Alaskę w Góry Wrangla (kier. A. Piekarczyk — 3 dziewicze szczyty) oraz wyprawa na Satopanth (7075 m) w Himalajach Garhwalu (kier. W. K. Olech — Satopanth, Kedarnath 6831 m, Handani Parbat 6193 m).', 'Trekkingi w dolinie Langtang i wokół Annapurny, obóz sportowy w Chamonix (13 wejść) oraz obsługa wystawy „Trzy pełnie w Himalajach” w Delhi.']},
+      {year: 1985, decade: '1980-1989', items: ['Obóz sportowy w Chamonix (15 osób, kier. M. Bulik — m.in. Mont Blanc i Barre des Écrins) oraz wyprawa trekkingowa przez Tybet do Nepalu (kier. J. Lewandowski).', 'Wystawy w piwnicy klubowej: malarstwo W. Serafina, karykatury górskie M. Koneckiego oraz fotografia Tatr K. Wiśniewskiego.']},
+      {year: 1986, decade: '1980-1989', items: ['II wyprawa PKG na Alaskę w rejon Gór Granitowych i Thompsona (kier. Z. Kozłowski): 19 wejść szczytowych, w tym 17 na szczyty dziewicze.', 'Członkowie PKG we władzach PZA (A. Sobolewski, S. Mączyński, M. Bulik, P. Kubalski); J. Wesołowski otrzymuje godność Członka Honorowego PZA.', 'W trakcie zejścia z K2 ginie Wojciech Wróż, zdobywca Kangczendzongi Południowej.']},
+      {year: 1987, decade: '1980-1989', items: ['II wyprawa PKG w Andy „Aconcagua ’87” (13 osób, kier. A. Gardas): wejście na Aconcaguę (6960 m) czterema drogami, w tym 1. wejście kobiece.', 'Powołanie koła PTTK przy PKG (prezes R. Gaczek) oraz obóz wspinaczkowy w Chamonix.', 'Podczas wspinaczki na Wołową Turnię ginie Dariusz Dybich.']},
+      {year: 1988, decade: '1980-1989', items: ['II wyprawa PKG w Karakorum w masyw Batury (15 osób, kier. P. Młotecki): Z. A. Heinrich, P. Kubalski i V. Stallbohm dokonują 3. wejścia na główny wierzchołek Batura I (7785 m).', 'W Dolinie Małej Łąki ginie Gerard Kowalski; pod koniec roku klub nominalnie liczy 787 członków.']},
+      {year: 1989, decade: '1980-1989', items: ['Wyprawa „Alaska ’89” (8 osób, kier. Leszek Cichy): zdobycie Denali (6187 m) dwiema drogami, w tym filarem Cassina; na szczycie staje m.in. P. Młotecki.', 'Działalność w Alpach Włoskich i Dolomitach (kier. A. Gardas), rekonesans na Uralu subpolarnym oraz wystawa A. Czarnowskiego „Dawniej w Beskidach”.', 'W lawinie pod przełęczą Lo La na Mount Evereście giną Eugeniusz Chrobak i Zygmunt Andrzej Heinrich — zdobywcy Kangczendzongi z 1978 r.']},
+      {year: 1990, decade: '1990-2008', items: ['W. Brański reprezentuje PKG w Chamonix na obchodach 40-lecia zdobycia Annapurny; wejście grupy H. Sobolewskiej na Kilimandżaro, wyprawa filmowo-alpinistyczna A. Pietraszek w Ałtaj (Biełucha) i wyjazd na Ural.', 'Nowe władze klubu: prezes Z. Pawłowski, wiceprezesi A. Kowalik i L. Radło, sekretarz M. Malinowski, skarbnik S. Mróz.', 'Udział L. Charewicza i S. Wdowiaka w wystawie „Dla ochrony krajobrazu tatrzańskiego” w Filharmonii Narodowej i na Politechnice Warszawskiej.']},
+      {year: 1991, decade: '1990-2008', items: ['Utworzenie Funduszu Pomocy wspierającego finansowo członków PKG potrzebujących wsparcia; kontynuacja prac Zarządu pod przewodnictwem Z. Pawłowskiego i prezentacji wystawowych fotografii tatrzańskiej.']},
+      {year: 1992, decade: '1990-2008', items: ['PZA nadaje godność Członka Honorowego Piotrowi Młoteckiemu; powołanie Fundacji im. Gen. Mariusza Zaruskiego „Człowiek-Ruch-Przyroda”.', 'Pożegnania zasłużonych członków: 19.06 umiera Zdzisław Kozłowski, 13.12 Jerzy Wesołowski (drugi prezes PKG), 26.12 Bolesław Chwaściński (Członek Honorowy PKG).']},
+      {year: 1993, decade: '1990-2008', items: ['Zmiany statutu (podział kompetencji między Zarządem a Radą Klubu): P. Młotecki wybrany Honorowym Prezesem PKG i przewodniczącym Rady, Z. Pawłowski prezesem Zarządu, S. Mróz sekretarzem; weryfikacja listy członków.']},
+      {year: 1995, decade: '1990-2008', items: ['8 czerwca w Andach Peruwiańskich na ścianie Alpamayo ginie Bernard Uchmański.']},
+      {year: 1996, decade: '1990-2008', items: ['Walne zebranie odrzuca wniosek o rozwiązanie Klubu; wybory władz: prezes P. Młotecki, wiceprezesi A. Sobolewski i P. Bucki, sekretarz E. Lendzion, skarbnik S. Mróz.', 'Klub traci siedzibę przy Szerokim Dunaju i przenosi spotkania na ul. Nowogrodzką 4 m. 3.', 'Specjalne wyróżnienie na festiwalu w Trento dla filmu S. Wdowiaka i A. Palczewskiego „Czerwona tajga”.']},
+      {year: 1997, decade: '1990-2008', items: ['11.02 — podczas wyjazdu w Alpy Salzburskie w wyniku nieszczęśliwego wypadku narciarskiego umiera Zbigniew Rubinowski.']},
+      {year: 1998, decade: '1990-2008', items: ['5.10 — uroczystości 40-lecia PKG w Domu Wspólnoty Polskiej na Krakowskim Przedmieściu: wystawa „Od gór zielonych po Wielkie Himalaje”, projekcje filmów S. Wdowiaka i A. Pietraszek oraz prelekcje.']},
+      {year: 2000, decade: '1990-2008', items: ['Andrzej Sobolewski pracuje nad Księgą osiągnięć PKG i sporządza listę 1140 osób, które uzyskały członkostwo klubu od początku jego istnienia.', 'W lawinie ze Skupniowego Upłazu ginie Piotr Aspras.']},
+      {year: 2001, decade: '1990-2008', items: ['Wybór władz: prezes J. Buczyński, wiceprezesi W. Brański i W. Łukasik, sekretarz S. Bogusławski, skarbnik S. Mróz; spotkania klubowe przeniesione do Instytutu Techniki Cieplnej Politechniki Warszawskiej.', 'Wyprawa „Solar Eclipse Tour 2001” (Kilimandżaro i zaćmienie słońca w Zambii), przejście Czarnohory (B. Czechowski, A. Hetmanek), spływ rzekami na Uralu, wspinaczki w Tajlandii oraz wejście na Grossglockner.', '29.12 — w lawinie na stoku Rakonia giną Piotr Ciesielski „Paladyn” i Małgorzata Dłużewska.']},
+      {year: 2003, decade: '1990-2008', items: ['17.06 — po długiej chorobie umiera Piotr Młotecki. Z inicjatywy A. Młoteckiej wznowiona zostaje jednodniówka „Dziewięćsił” przy okazji I Warszawskiego Przeglądu Filmów Górskich.', 'Medal 100-lecia Organizacji Taternickich otrzymuje 10 członków PKG; Członkami Honorowymi PZA zostają J. Serafin i A. Sobolewski (Krzyż Kawalerski OOP).', 'Wejścia na Piz Badile (filar płn.), Mont Blanc, Gran Paradiso i Petros oraz spływ rzeką Stryj; obowiązki prezesa przejmuje W. Brański.']},
+      {year: 2004, decade: '1990-2008', items: ['Historyczne przeniesienie spotkań klubowych do lokalu przy ul. Noakowskiego 10 m. 12 (pozyskanego wspólnie z PZA/WKW); wybory władz: prezes W. Brański, wiceprezes W. Łukasik, sekretarz K. Czeczot-Łukasik, skarbnik D. Ostrowska-Hermanowska.', 'W. Brański reprezentuje PKG na spotkaniu z Edmundem Hillarym w Polsce; przejście Czarnohory, Korona Alp Austriackich (W. Pieńkowski), Cerro Chirripó w Kostaryce, Breithorn i Castor, wyjazd w skałki Jury.']},
+      {year: 2005, decade: '1990-2008', items: ['Wpisanie PKG do rejestru stowarzyszeń kultury fizycznej Urzędu m.st. Warszawy pod nr 92.', 'Wyprawa w Andy (kier. W. Lewandowski) w 70-lecie I polskiej wyprawy andyjskiej — Aconcagua (6957 m) dwiema drogami; wejścia w Wenezueli (Pico Bolívar), Monte Rosa i Tatrach (solowo A. Kowalik); reaktywacja sekcji narciarskiej (Val Thorens) i skałki w Rzędkowicach.', 'Na stokach Mont Blanc ginie Zbigniew Studniarek (członek PKG od 1976 r.).']},
+      {year: 2006, decade: '1990-2008', items: ['Wyprawa „Andy 2006” (kier. A. Kowalik — próba południowej ściany Mercedario); wspinaczki w Wąwozie Todra (Maroko), na Kalymnos (Grecja) i w Rzędkowicach.', 'Funkcję skarbnika przejmuje E. Malinowska; J. Żmija broni na AWF w Krakowie pracę magisterską „Materiały do dziejów Polskiego Klubu Górskiego”.']},
+      {year: 2007, decade: '1990-2008', items: ['Trekking w Kordylierze Huayhuash (W. Lewandowski z zespołem), podróż B. Czechowskiego na Wyspy Sołowieckie oraz spływ pontonowy rzekami Stryj i Dniestr (B. Czechowski, A. Hetmanek).']},
+      {year: 2008, decade: '1990-2008', items: ['Współudział Klubu w XV Przeglądzie Filmów Alpinistycznych im. Wandy Rutkiewicz („Kangczendzonga — polska góra”) i wystawie „Z Podola w najwyższe góry świata” poświęconej P. Młoteckiemu.', 'Andrzej Sobolewski wydaje ilustrowaną „Kronikę Jubileuszową — 50 lat Polskiego Klubu Górskiego”.', 'Wojciech Lewandowski z towarzyszami wchodzi na Mustagh Ata (7546 m).']}
     ];
 
     // ======================== 3. CZŁONKOWIE I PAMIĘCI KOLEGÓW ========================
     const membersData = [
       // Rada Założycielska (1957) & Prezesi
-      { name: 'Tadeusz Jacobi', roles: ['Rada Założycielska 1957', 'Prezes PKG'], info: 'Współzałożyciel (14.12.1957) i pierwszy prezes KTG/PKG (1958–1979), odznaczony Krzyżem Kawalerskim OOP (zm. 1984).' },
-      { name: 'Halina Barańska', roles: ['Rada Założycielska 1957'], info: 'Członkini Rady Założycielskiej (14.12.1957) i pierwsza wiceprezes Klubu.' },
-      { name: 'Tadeusz Banaszczyk', roles: ['Rada Założycielska 1957'], info: 'Członek Rady Założycielskiej Klubu Turystów Górskich (1957).' },
-      { name: 'Krzysztof Eychler', roles: ['Rada Założycielska 1957'], info: 'Członek Rady Założycielskiej (1957) i pierwszy skarbnik Klubu.' },
-      { name: 'Maria Niedziałkowska', roles: ['Rada Założycielska 1957'], info: 'Członkini Rady Założycielskiej Klubu Turystów Górskich (1957).' },
-      { name: 'Jerzy Wesołowski', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Drugi prezes PKG (wybrany w 1979 r.), Członek Honorowy PZA, zasłużony organizator wypraw (zm. 1992).' },
-      { name: 'Piotr Młotecki', roles: ['Prezes PKG', 'Zdobywca i działacz PKG', 'In Memoriam'], info: 'Honorowy Prezes PKG, Członek Honorowy PZA, kierownik wypraw na Kangbaczen (1974), Kangczendzongę (1978), Maszerbrum (1981) i Baturę (1988); zdobywca Piku Lenina i Denali (zm. 17.06.2003).' },
-      { name: 'Zbigniew Pawłowski', roles: ['Prezes PKG'], info: 'Prezes Zarządu PKG w latach 90. (wybrany w 1990 i 1993 r.).' },
-      { name: 'Jerzy Buczyński', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Prezes PKG wybrany w 2001 roku, aktywny wspinacz skalny i działacz klubowy.' },
-      { name: 'Wojciech Brański', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Prezes PKG (od 2004 r.), zdobywca dziewiczych Kangbaczena (1974) i Kangczendzongi Środkowej (1978), autor książki „Do Himalajów wiecznych śniegów skarbnicy”.' },
+      {name: 'Tadeusz Jacobi', roles: ['Rada Założycielska 1957', 'Prezes PKG'], info: 'Współzałożyciel (14.12.1957) i pierwszy prezes KTG/PKG (1958–1979), odznaczony Krzyżem Kawalerskim OOP (zm. 1984).'},
+      {name: 'Halina Barańska', roles: ['Rada Założycielska 1957'], info: 'Członkini Rady Założycielskiej (14.12.1957) i pierwsza wiceprezes Klubu.'},
+      {name: 'Tadeusz Banaszczyk', roles: ['Rada Założycielska 1957'], info: 'Członek Rady Założycielskiej Klubu Turystów Górskich (1957).'},
+      {name: 'Krzysztof Eychler', roles: ['Rada Założycielska 1957'], info: 'Członek Rady Założycielskiej (1957) i pierwszy skarbnik Klubu.'},
+      {name: 'Maria Niedziałkowska', roles: ['Rada Założycielska 1957'], info: 'Członkini Rady Założycielskiej Klubu Turystów Górskich (1957).'},
+      {name: 'Jerzy Wesołowski', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Drugi prezes PKG (wybrany w 1979 r.), Członek Honorowy PZA, zasłużony organizator wypraw (zm. 1992).'},
+      {name: 'Piotr Młotecki', roles: ['Prezes PKG', 'Zdobywca i działacz PKG', 'In Memoriam'], info: 'Honorowy Prezes PKG, Członek Honorowy PZA, kierownik wypraw na Kangbaczen (1974), Kangczendzongę (1978), Maszerbrum (1981) i Baturę (1988); zdobywca Piku Lenina i Denali (zm. 17.06.2003).'},
+      {name: 'Zbigniew Pawłowski', roles: ['Prezes PKG'], info: 'Prezes Zarządu PKG w latach 90. (wybrany w 1990 i 1993 r.).'},
+      {name: 'Jerzy Buczyński', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Prezes PKG wybrany w 2001 roku, aktywny wspinacz skalny i działacz klubowy.'},
+      {name: 'Wojciech Brański', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Prezes PKG (od 2004 r.), zdobywca dziewiczych Kangbaczena (1974) i Kangczendzongi Środkowej (1978), autor książki „Do Himalajów wiecznych śniegów skarbnicy”.'},
 
       // Zdobywcy i wybitni działacze PKG
-      { name: 'Wiesław Kłaput', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik wyprawy Himalaje ’74, zdobywca dziewiczego Kangbaczena (7902 m).' },
-      { name: 'Marek Malatyński', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangbaczena (1974) i Maszerbrum (1981), autor książki „W cieniu Kangczendzengi” (zginął w 1981 r. na Maszerbrum).' },
-      { name: 'Waldemar K. Olech', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Kangbaczena (1974) i Kangczendzongi Środkowej (1978), kierownik wypraw w Hindukusz (1968, 1976) i na Satopanth (1984), uczestnik zimowej wyprawy na Everest.' },
-      { name: 'Zbigniew Rubinowski', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Noszaka (1960) i dziewiczego Kangbaczena (1974), kierownik wyprawy na Dunagiri (1978) (zm. 11.02.1997 w Alpach Salzburskich).' },
-      { name: 'Eugeniusz Chrobak', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca dziewiczego wierzchołka Kangczendzongi Południowej (8490 m, 1978) (zginął w 1989 r. pod przełęczą Lo La na Mount Evereście).' },
-      { name: 'Wojciech Wróż', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangczendzongi Południowej (1978), autor książki „Święta góra Sikkimu” (zginął w 1986 r. podczas zejścia z K2).' },
-      { name: 'Zygmunt Andrzej Heinrich', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangczendzongi Środkowej (1978), Maszerbrum (1981), Batury I (1988) oraz Kunjang Czhisz (1971) (zginął w 1989 r. na Mount Evereście).' },
-      { name: 'Zofia Szajuk (Pietraszek)', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywczyni Piku Lenina (7134 m, 1970) z ekipą PKG — polski kobiecy rekord wysokości.' },
-      { name: 'Anna Okopińska', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywczyni Piku Kommunizma (7495 m, 1972) z ekipą PKG — polski i europejski kobiecy rekord wysokości oraz Gaszerbruma II (1975).' },
-      { name: 'Stanisław Wdowiak', roles: ['Zdobywca i działacz PKG'], info: 'Wybitny filmowiec i fotograf wyprawowy, twórca filmów „Kangbachen zdobyty”, „Tryptyk himalajski” i „Czerwona tajga”.' },
-      { name: 'Andrzej Sobolewski', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Piku Lenina (1967), autor spisu 1140 członków i Kroniki 50-lecia PKG, Członek Honorowy PZA, Krzyż Kawalerski OOP.' },
-      { name: 'Zbigniew Staszyszyn', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Piku Lenina (1967), wielokrotnie nagradzany fotograf górski (cykl „Droga lodowa”, wystawy kaukaskie).' },
-      { name: 'Jan Serafin', roles: ['Zdobywca i działacz PKG'], info: 'Lekarz wypraw wysokogórskich (Kangczendzonga 1978, Mount Everest 1980), zdobywca Piku Lenina, Członek Honorowy PZA.' },
-      { name: 'Andrzej Gardas', roles: ['Zdobywca i działacz PKG'], info: 'Kierownik wyprawy „Aconcagua ’87” i wyjazdów alpejskich, odznaczony medalem 100-lecia Organizacji Taternickich.' },
-      { name: 'A. Skowrońska-Gardas', roles: ['Zdobywca i działacz PKG'], info: 'Kierowniczka obozu sportowego w Chamonix (1984), wieloletnia wspinaczka, medal 100-lecia Organizacji Taternickich.' },
-      { name: 'Marek Janas', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik wypraw w Hindukusz (1974) i na Kangczendzongę (1978, wys. ok. 8420 m), medal 100-lecia Organizacji Taternickich.' },
-      { name: 'Wojciech Lewandowski', roles: ['Zdobywca i działacz PKG'], info: 'Kierownik wyprawy w Andy (2005, Aconcagua), zdobywca Mustagh Ata (7546 m, 2008) i Pico Bolívar.' },
-      { name: 'B. Czechowski', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik zimowych przejść Czarnohory (2001, 2003, 2004), wypraw na Wyspy Sołowieckie i spływów rzekami Uralu, Stryja i Dniestru.' },
-      { name: 'A. Hetmanek', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik przejść głównego grzbietu Czarnohory (2001–2004) oraz wypraw kajakowo-pontonowych na Uralu i w Bieszczadach Wschodnich.' },
-      { name: 'Andrzej Kowalik', roles: ['Zdobywca i działacz PKG'], info: 'Wiceprezes PKG (1990), kierownik wyprawy „Andy 2006”, autor solowych przejść w Tatrach (m.in. filar Leporowskiego na Kozim Wierchu).' },
-      { name: 'E. Miszczak-Piekarczyk', roles: ['Zdobywca i działacz PKG'], info: 'Pierwsza Polka na najwyższym szczycie Ameryki Północnej — Denali / McKinley (1977, ze wsparciem organizacyjnym PKG).' },
+      {name: 'Wiesław Kłaput', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik wyprawy Himalaje ’74, zdobywca dziewiczego Kangbaczena (7902 m).'},
+      {name: 'Marek Malatyński', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangbaczena (1974) i Maszerbrum (1981), autor książki „W cieniu Kangczendzengi” (zginął w 1981 r. na Maszerbrum).'},
+      {name: 'Waldemar K. Olech', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Kangbaczena (1974) i Kangczendzongi Środkowej (1978), kierownik wypraw w Hindukusz (1968, 1976) i na Satopanth (1984), uczestnik zimowej wyprawy na Everest.'},
+      {name: 'Zbigniew Rubinowski', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Noszaka (1960) i dziewiczego Kangbaczena (1974), kierownik wyprawy na Dunagiri (1978) (zm. 11.02.1997 w Alpach Salzburskich).'},
+      {name: 'Eugeniusz Chrobak', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca dziewiczego wierzchołka Kangczendzongi Południowej (8490 m, 1978) (zginął w 1989 r. pod przełęczą Lo La na Mount Evereście).'},
+      {name: 'Wojciech Wróż', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangczendzongi Południowej (1978), autor książki „Święta góra Sikkimu” (zginął w 1986 r. podczas zejścia z K2).'},
+      {name: 'Zygmunt Andrzej Heinrich', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangczendzongi Środkowej (1978), Maszerbrum (1981), Batury I (1988) oraz Kunjang Czhisz (1971) (zginął w 1989 r. na Mount Evereście).'},
+      {name: 'Zofia Szajuk (Pietraszek)', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywczyni Piku Lenina (7134 m, 1970) z ekipą PKG — polski kobiecy rekord wysokości.'},
+      {name: 'Anna Okopińska', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywczyni Piku Kommunizma (7495 m, 1972) z ekipą PKG — polski i europejski kobiecy rekord wysokości oraz Gaszerbruma II (1975).'},
+      {name: 'Stanisław Wdowiak', roles: ['Zdobywca i działacz PKG'], info: 'Wybitny filmowiec i fotograf wyprawowy, twórca filmów „Kangbachen zdobyty”, „Tryptyk himalajski” i „Czerwona tajga”.'},
+      {name: 'Andrzej Sobolewski', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Piku Lenina (1967), autor spisu 1140 członków i Kroniki 50-lecia PKG, Członek Honorowy PZA, Krzyż Kawalerski OOP.'},
+      {name: 'Zbigniew Staszyszyn', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Piku Lenina (1967), wielokrotnie nagradzany fotograf górski (cykl „Droga lodowa”, wystawy kaukaskie).'},
+      {name: 'Jan Serafin', roles: ['Zdobywca i działacz PKG'], info: 'Lekarz wypraw wysokogórskich (Kangczendzonga 1978, Mount Everest 1980), zdobywca Piku Lenina, Członek Honorowy PZA.'},
+      {name: 'Andrzej Gardas', roles: ['Zdobywca i działacz PKG'], info: 'Kierownik wyprawy „Aconcagua ’87” i wyjazdów alpejskich, odznaczony medalem 100-lecia Organizacji Taternickich.'},
+      {name: 'A. Skowrońska-Gardas', roles: ['Zdobywca i działacz PKG'], info: 'Kierowniczka obozu sportowego w Chamonix (1984), wieloletnia wspinaczka, medal 100-lecia Organizacji Taternickich.'},
+      {name: 'Marek Janas', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik wypraw w Hindukusz (1974) i na Kangczendzongę (1978, wys. ok. 8420 m), medal 100-lecia Organizacji Taternickich.'},
+      {name: 'Wojciech Lewandowski', roles: ['Zdobywca i działacz PKG'], info: 'Kierownik wyprawy w Andy (2005, Aconcagua), zdobywca Mustagh Ata (7546 m, 2008) i Pico Bolívar.'},
+      {name: 'B. Czechowski', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik zimowych przejść Czarnohory (2001, 2003, 2004), wypraw na Wyspy Sołowieckie i spływów rzekami Uralu, Stryja i Dniestru.'},
+      {name: 'A. Hetmanek', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik przejść głównego grzbietu Czarnohory (2001–2004) oraz wypraw kajakowo-pontonowych na Uralu i w Bieszczadach Wschodnich.'},
+      {name: 'Andrzej Kowalik', roles: ['Zdobywca i działacz PKG'], info: 'Wiceprezes PKG (1990), kierownik wyprawy „Andy 2006”, autor solowych przejść w Tatrach (m.in. filar Leporowskiego na Kozim Wierchu).'},
+      {name: 'E. Miszczak-Piekarczyk', roles: ['Zdobywca i działacz PKG'], info: 'Pierwsza Polka na najwyższym szczycie Ameryki Północnej — Denali / McKinley (1977, ze wsparciem organizacyjnym PKG).'},
 
       // Pamięci kolegów (In Memoriam)
-      { name: 'Zofia Sobolewska', roles: ['In Memoriam'], info: 'Zginęła w 1965 r. podczas V klubowego wyjazdu na Kaukaz w rejonie Bezingi (upamiętniona tablicą na Polanie Missis-Kosz).' },
-      { name: 'Ryszard Karpiński', roles: ['In Memoriam'], info: 'Kierownik VII wyjazdu na Kaukaz — zginął w 1967 r. w lawinie kamiennej podczas wejścia na Dżan-Tugan.' },
-      { name: 'Antoni Kozłowski', roles: ['In Memoriam'], info: 'Zginął w 1967 r. w lawinie kamiennej na Dżan-Tugan w Kaukazie; jego imię upamiętniło charytatywne Koło Przyjaciół.' },
-      { name: 'Zygmunt Kwinta', roles: ['In Memoriam'], info: 'Zginął w 1971 r. w masywie Mont Blanc.' },
-      { name: 'Andrzej Mulawa', roles: ['In Memoriam'], info: 'Członek PKG, AKA i KW — zginął tragicznie w 1973 r. w rejonie Morskiego Oka.' },
-      { name: 'Andrzej Jankowski', roles: ['In Memoriam'], info: 'Zmarł 20.08.1975 r. w trakcie wyprawy na Tiricz Mir w Hindukuszu.' },
-      { name: 'Tadeusz Ewy', roles: ['In Memoriam'], info: 'Naczelnik Grupy Tatrzańskiej GOPR, członek PKG — zmarł tragicznie w 1976 r. w Zakopanem.' },
-      { name: 'J. Wehr', roles: ['In Memoriam'], info: 'Zginął w 1977 r. podczas zejścia z Nadir Szach (wys. ok. 6400 m) w Hindukuszu Wysokim.' },
-      { name: 'Rafał Kołodziejski', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.' },
-      { name: 'Władysław Paweł Malinowski', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.' },
-      { name: 'Krzysztof Porada', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.' },
-      { name: 'Jarosław Domińczak', roles: ['In Memoriam'], info: 'Zginął w 1981 r. w trakcie wycofywania się z drogi Stanisławskiego na Małym Kieżmarskim.' },
-      { name: 'P. Nowacki', roles: ['In Memoriam'], info: 'Zdobywca dziewiczego pd.-wsch. wierzchołka Maszerbrum (7860 m) — zginął w 1981 r. na biwaku pod szczytem.' },
-      { name: 'Dariusz Dybich', roles: ['In Memoriam'], info: 'Zginął w 1987 r. podczas wspinaczki na Wołową Turnię w Tatrach.' },
-      { name: 'Gerard Kowalski', roles: ['In Memoriam'], info: 'Członek zwyczajny PKG — zginął w 1988 r. podczas zimowej wędrówki w Dolinie Małej Łąki.' },
-      { name: 'Bernard Uchmański', roles: ['In Memoriam'], info: 'Przewodniczący Komisji Sportowej PKG, kierownik wyprawy na Alaskę (1976) — zginął 8.06.1995 r. na ścianie Alpamayo w Andach Peruwiańskich.' },
-      { name: 'Piotr Aspras', roles: ['In Memoriam'], info: 'Zginął w 2000 r. w lawinie spadającej ze Skupniowego Upłazu w Tatrach.' },
-      { name: 'Piotr Ciesielski „Paladyn”', roles: ['In Memoriam'], info: 'Zginął 29.12.2001 r. w lawinie na stoku Rakonia w Tatrach Zachodnich.' },
-      { name: 'Małgorzata Dłużewska', roles: ['In Memoriam'], info: 'Zginęła 29.12.2001 r. w lawinie na stoku Rakonia w Tatrach Zachodnich.' },
-      { name: 'Zbigniew Studniarek', roles: ['In Memoriam'], info: 'Członek PKG od 1976 r. — zginął w 2005 r. na stokach Mont Blanc.' }
+      {name: 'Zofia Sobolewska', roles: ['In Memoriam'], info: 'Zginęła w 1965 r. podczas V klubowego wyjazdu na Kaukaz w rejonie Bezingi (upamiętniona tablicą na Polanie Missis-Kosz).'},
+      {name: 'Ryszard Karpiński', roles: ['In Memoriam'], info: 'Kierownik VII wyjazdu na Kaukaz — zginął w 1967 r. w lawinie kamiennej podczas wejścia na Dżan-Tugan.'},
+      {name: 'Antoni Kozłowski', roles: ['In Memoriam'], info: 'Zginął w 1967 r. w lawinie kamiennej na Dżan-Tugan w Kaukazie; jego imię upamiętniło charytatywne Koło Przyjaciół.'},
+      {name: 'Zygmunt Kwinta', roles: ['In Memoriam'], info: 'Zginął w 1971 r. w masywie Mont Blanc.'},
+      {name: 'Andrzej Mulawa', roles: ['In Memoriam'], info: 'Członek PKG, AKA i KW — zginął tragicznie w 1973 r. w rejonie Morskiego Oka.'},
+      {name: 'Andrzej Jankowski', roles: ['In Memoriam'], info: 'Zmarł 20.08.1975 r. w trakcie wyprawy na Tiricz Mir w Hindukuszu.'},
+      {name: 'Tadeusz Ewy', roles: ['In Memoriam'], info: 'Naczelnik Grupy Tatrzańskiej GOPR, członek PKG — zmarł tragicznie w 1976 r. w Zakopanem.'},
+      {name: 'J. Wehr', roles: ['In Memoriam'], info: 'Zginął w 1977 r. podczas zejścia z Nadir Szach (wys. ok. 6400 m) w Hindukuszu Wysokim.'},
+      {name: 'Rafał Kołodziejski', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.'},
+      {name: 'Władysław Paweł Malinowski', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.'},
+      {name: 'Krzysztof Porada', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.'},
+      {name: 'Jarosław Domińczak', roles: ['In Memoriam'], info: 'Zginął w 1981 r. w trakcie wycofywania się z drogi Stanisławskiego na Małym Kieżmarskim.'},
+      {name: 'P. Nowacki', roles: ['In Memoriam'], info: 'Zdobywca dziewiczego pd.-wsch. wierzchołka Maszerbrum (7860 m) — zginął w 1981 r. na biwaku pod szczytem.'},
+      {name: 'Dariusz Dybich', roles: ['In Memoriam'], info: 'Zginął w 1987 r. podczas wspinaczki na Wołową Turnię w Tatrach.'},
+      {name: 'Gerard Kowalski', roles: ['In Memoriam'], info: 'Członek zwyczajny PKG — zginął w 1988 r. podczas zimowej wędrówki w Dolinie Małej Łąki.'},
+      {name: 'Bernard Uchmański', roles: ['In Memoriam'], info: 'Przewodniczący Komisji Sportowej PKG, kierownik wyprawy na Alaskę (1976) — zginął 8.06.1995 r. na ścianie Alpamayo w Andach Peruwiańskich.'},
+      {name: 'Piotr Aspras', roles: ['In Memoriam'], info: 'Zginął w 2000 r. w lawinie spadającej ze Skupniowego Upłazu w Tatrach.'},
+      {name: 'Piotr Ciesielski „Paladyn”', roles: ['In Memoriam'], info: 'Zginął 29.12.2001 r. w lawinie na stoku Rakonia w Tatrach Zachodnich.'},
+      {name: 'Małgorzata Dłużewska', roles: ['In Memoriam'], info: 'Zginęła 29.12.2001 r. w lawinie na stoku Rakonia w Tatrach Zachodnich.'},
+      {name: 'Zbigniew Studniarek', roles: ['In Memoriam'], info: 'Członek PKG od 1976 r. — zginął w 2005 r. na stokach Mont Blanc.'}
     ];
 
     // ======================== 4. POLSKI REKORD WYSOKOŚCI ========================
     const recordsMen = [
-      { year: '1818', peak: 'Mont Blanc', height: '4807', range: 'Alpy', team: 'Antoni Malczewski', pkg: false, virgin: false },
-      { year: '1850', peak: 'Ararat', height: '5156', range: 'Ararat', team: 'Józef Chodźko', pkg: false, virgin: false },
-      { year: '1852', peak: 'Demawend', height: '5670', range: 'Elburs', team: 'Józef Czarnota', pkg: false, virgin: false },
-      { year: '1934', peak: 'Mercedario', height: '6800', range: 'Andy', team: 'Stanisław Daszyński, Adam Karpiński, Stefan Osiecki, Wiktor Ostrowski', pkg: false, virgin: true },
-      { year: '1934', peak: 'Aconcagua', height: '6959', range: 'Andy', team: 'Stefan Daszyński, Konstanty Narkiewicz-Jodko, Stefan Osiecki, Wiktor Ostrowski', pkg: false, virgin: false },
-      { year: '1939', peak: 'Nanda Devi Wsch.', height: '7434', range: 'Himalaje', team: 'Jakub Bujak, Janusz Klarner', pkg: false, virgin: true },
-      { year: '1960', peak: 'Noszak¹', height: '7492', range: 'Hindukusz', team: 'Krzysztof Berbeka, Stanisław Biel, Jerzy Krajski, Stanisław Kuliński, Jan Mostowski, Zbigniew Rubinowski, Stanisław Zierhoffer', pkg: false, virgin: false },
-      { year: '1971', peak: 'Kunjang Czhisz', height: '7852', range: 'Karakorum', team: 'Zygmunt Heinrich, Jan Stryczyński, Ryszard Szafirski, Andrzej Zawada', pkg: false, virgin: true },
-      { year: '1974', peak: 'Kangbaczen', height: '7902', range: 'Himalaje', team: 'Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Waldemar K. Olech, Zbigniew Rubinowski', pkg: true, virgin: true },
-      { year: '1975', peak: 'Falczan Tengri² (Broad Peak Middle)', height: '8016', range: 'Karakorum', team: 'Kazimierz Głazek, Marek Kęsicki, Janusz Kuliś, Bohdan Nowaczyk, Andrzej Sikorski', pkg: false, virgin: true },
-      { year: '1975', peak: 'Gaszerbrum II', height: '8035', range: 'Karakorum', team: 'Leszek Cichy, Janusz Onyszkiewicz, Krzysztof Zdzitowiecki', pkg: false, virgin: false },
-      { year: '1978 (V)', peak: 'Kangczendzonga Południowa', height: '8476', range: 'Himalaje', team: 'Eugeniusz Chrobak, Wojciech Wróż', pkg: true, virgin: true },
-      { year: '1978 (V)', peak: 'Kangczendzonga Środkowa', height: '8482', range: 'Himalaje', team: 'Wojciech Brański, Zygmunt Heinrich, Waldemar K. Olech', pkg: true, virgin: true },
-      { year: '1978 (X)', peak: 'Mount Everest', height: '8848', range: 'Himalaje', team: 'Wanda Rutkiewicz', pkg: false, virgin: false }
+      {year: '1818', peak: 'Mont Blanc', height: '4807', range: 'Alpy', team: 'Antoni Malczewski', pkg: false, virgin: false},
+      {year: '1850', peak: 'Ararat', height: '5156', range: 'Ararat', team: 'Józef Chodźko', pkg: false, virgin: false},
+      {year: '1852', peak: 'Demawend', height: '5670', range: 'Elburs', team: 'Józef Czarnota', pkg: false, virgin: false},
+      {year: '1934', peak: 'Mercedario', height: '6800', range: 'Andy', team: 'Stanisław Daszyński, Adam Karpiński, Stefan Osiecki, Wiktor Ostrowski', pkg: false, virgin: true},
+      {year: '1934', peak: 'Aconcagua', height: '6959', range: 'Andy', team: 'Stefan Daszyński, Konstanty Narkiewicz-Jodko, Stefan Osiecki, Wiktor Ostrowski', pkg: false, virgin: false},
+      {year: '1939', peak: 'Nanda Devi Wsch.', height: '7434', range: 'Himalaje', team: 'Jakub Bujak, Janusz Klarner', pkg: false, virgin: true},
+      {year: '1960', peak: 'Noszak¹', height: '7492', range: 'Hindukusz', team: 'Krzysztof Berbeka, Stanisław Biel, Jerzy Krajski, Stanisław Kuliński, Jan Mostowski, Zbigniew Rubinowski, Stanisław Zierhoffer', pkg: false, virgin: false},
+      {year: '1971', peak: 'Kunjang Czhisz', height: '7852', range: 'Karakorum', team: 'Zygmunt Heinrich, Jan Stryczyński, Ryszard Szafirski, Andrzej Zawada', pkg: false, virgin: true},
+      {year: '1974', peak: 'Kangbaczen', height: '7902', range: 'Himalaje', team: 'Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Waldemar K. Olech, Zbigniew Rubinowski', pkg: true, virgin: true},
+      {year: '1975', peak: 'Falczan Tengri² (Broad Peak Middle)', height: '8016', range: 'Karakorum', team: 'Kazimierz Głazek, Marek Kęsicki, Janusz Kuliś, Bohdan Nowaczyk, Andrzej Sikorski', pkg: false, virgin: true},
+      {year: '1975', peak: 'Gaszerbrum II', height: '8035', range: 'Karakorum', team: 'Leszek Cichy, Janusz Onyszkiewicz, Krzysztof Zdzitowiecki', pkg: false, virgin: false},
+      {year: '1978 (V)', peak: 'Kangczendzonga Południowa', height: '8476', range: 'Himalaje', team: 'Eugeniusz Chrobak, Wojciech Wróż', pkg: true, virgin: true},
+      {year: '1978 (V)', peak: 'Kangczendzonga Środkowa', height: '8482', range: 'Himalaje', team: 'Wojciech Brański, Zygmunt Heinrich, Waldemar K. Olech', pkg: true, virgin: true},
+      {year: '1978 (X)', peak: 'Mount Everest', height: '8848', range: 'Himalaje', team: 'Wanda Rutkiewicz', pkg: false, virgin: false}
     ];
 
     const recordsWomen = [
-      { year: '1889', peak: 'Ararat', height: '5156', range: 'Ararat', team: 'Julia Młokosiewiczówna (osiągnęła wys. ok. 5100 m)', pkg: false, virgin: false },
-      { year: '1914', peak: 'Grossvenediger', height: '3674', range: 'Alpy', team: 'Elżbieta Michalewska³', pkg: false, virgin: false },
-      { year: '1958', peak: 'Elbrus', height: '5633', range: 'Kaukaz', team: 'Helena Hajdukiewicz, Bogna Skoczylasowa, Krystyna Sałyga, Zofia Siwak (Klauznicer)', pkg: false, virgin: false },
-      { year: '1966', peak: 'Kharposhte Yakhi', height: '5698', range: 'Hindukusz', team: 'Ewa Śledziewska', pkg: false, virgin: false },
-      { year: '1966', peak: 'Aspe Safed', height: '6607', range: 'Hindukusz', team: 'Danuta Topczewska-Baranowska (do wys. ok. 6500 m)', pkg: false, virgin: false },
-      { year: '1970', peak: 'Pik Lenina', height: '7134', range: 'Pamir', team: 'Zofia Szajuk (Pietraszek) z ekipą PKG', pkg: true, virgin: false },
-      { year: '1972', peak: 'Pik Kommunizma', height: '7483', range: 'Pamir', team: 'Anna Okopińska z ekipą PKG', pkg: true, virgin: false },
-      { year: '1972', peak: 'Noszak', height: '7492', range: 'Hindukusz', team: 'Alison Chadwick-Onyszkiewicz, Ewa Czarniecka (Marczakowa), Wanda Rutkiewicz z ekipą Koła Warsz. KW', pkg: false, virgin: false },
-      { year: '1975', peak: 'Gaszerbrum III⁴', height: '7952', range: 'Karakorum', team: 'Alison Chadwick-Onyszkiewicz, Wanda Rutkiewicz z ekipą Koła Warszawskiego KW', pkg: false, virgin: true },
-      { year: '1975', peak: 'Gaszerbrum II⁵', height: '8035', range: 'Karakorum', team: 'Halina Krüger, Anna Okopińska', pkg: false, virgin: false },
-      { year: '1978', peak: 'Mount Everest', height: '8848', range: 'Himalaje', team: 'Wanda Rutkiewicz z ekipą K. Herrligkoffera', pkg: false, virgin: false }
+      {year: '1889', peak: 'Ararat', height: '5156', range: 'Ararat', team: 'Julia Młokosiewiczówna (osiągnęła wys. ok. 5100 m)', pkg: false, virgin: false},
+      {year: '1914', peak: 'Grossvenediger', height: '3674', range: 'Alpy', team: 'Elżbieta Michalewska³', pkg: false, virgin: false},
+      {year: '1958', peak: 'Elbrus', height: '5633', range: 'Kaukaz', team: 'Helena Hajdukiewicz, Bogna Skoczylasowa, Krystyna Sałyga, Zofia Siwak (Klauznicer)', pkg: false, virgin: false},
+      {year: '1966', peak: 'Kharposhte Yakhi', height: '5698', range: 'Hindukusz', team: 'Ewa Śledziewska', pkg: false, virgin: false},
+      {year: '1966', peak: 'Aspe Safed', height: '6607', range: 'Hindukusz', team: 'Danuta Topczewska-Baranowska (do wys. ok. 6500 m)', pkg: false, virgin: false},
+      {year: '1970', peak: 'Pik Lenina', height: '7134', range: 'Pamir', team: 'Zofia Szajuk (Pietraszek) z ekipą PKG', pkg: true, virgin: false},
+      {year: '1972', peak: 'Pik Kommunizma', height: '7483', range: 'Pamir', team: 'Anna Okopińska z ekipą PKG', pkg: true, virgin: false},
+      {year: '1972', peak: 'Noszak', height: '7492', range: 'Hindukusz', team: 'Alison Chadwick-Onyszkiewicz, Ewa Czarniecka (Marczakowa), Wanda Rutkiewicz z ekipą Koła Warsz. KW', pkg: false, virgin: false},
+      {year: '1975', peak: 'Gaszerbrum III⁴', height: '7952', range: 'Karakorum', team: 'Alison Chadwick-Onyszkiewicz, Wanda Rutkiewicz z ekipą Koła Warszawskiego KW', pkg: false, virgin: true},
+      {year: '1975', peak: 'Gaszerbrum II⁵', height: '8035', range: 'Karakorum', team: 'Halina Krüger, Anna Okopińska', pkg: false, virgin: false},
+      {year: '1978', peak: 'Mount Everest', height: '8848', range: 'Himalaje', team: 'Wanda Rutkiewicz z ekipą K. Herrligkoffera', pkg: false, virgin: false}
     ];
 
     // ======================== 5. BIBLIOGRAFIA I WSPOMNIENIA ========================
     const archiveData = [
-      { title: 'Jednodniówka „Dziewięćsił”', type: 'Wydawnictwo klubowe', year: '1959 & 2003', summary: 'Pierwsze wydanie z okazji I rocznicy powstania Klubu (1959) oraz wznowienie z 2003 r. z inicjatywy A. Młoteckiej ku pamięci Piotra Młoteckiego.' },
-      { title: '„Kangbachen zdobyty” (red. P. Młotecki)', type: 'Książka', year: '1977', summary: 'Wydawnictwo „Sport i Turystyka”. Zbiór relacji uczestników historycznej wyprawy PKG w Himalaje Nepalu (1974).' },
-      { title: '„W cieniu Kangczendzengi” (M. Malatyński)', type: 'Książka', year: '1978', summary: 'Wydawnictwo Iskry. Opowieść Marka Malatyńskiego o wyprawie PKG na dziewiczy Kangbaczen (7902 m).' },
-      { title: '„Do Himalajów wiecznych śniegów skarbnicy” (W. Brański)', type: 'Książka', year: '1981', summary: 'Książka Wojciecha Brańskiego poświęcona polskim wyprawom wysokogórskim w Himalaje.' },
-      { title: '„Święta góra Sikkimu” (W. Wróż)', type: 'Książka', year: '1982', summary: 'Relacja Wojciecha Wróża opisująca wyprawę Polskiego Klubu Górskiego na Kangczendzongę w 1978 r.' },
-      { title: '„Dwie Kangczendzongi” (red. P. Młotecki)', type: 'Książka', year: '1983', summary: 'Wydawnictwo „Sport i Turystyka”. Relacje uczestników zdobycia Kangczendzongi Południowej i Środkowej.' },
-      { title: '„Kronika Jubileuszowa – 50 lat PKG” (A. Sobolewski)', type: 'Kronika', year: '2008', summary: 'Ilustrowana kronika półwiecza Polskiego Klubu Górskiego wydana własnym sumptem przez Andrzeja Sobolewskiego.' },
-      { title: 'Filmy S. Wdowiaka: „Tryptyk himalajski” i „Kangbachen zdobyty”', type: 'Dokument filmowy', year: '1974–1979', summary: 'Nagrodzony Grand Prix w Tbilisi film z wyprawy Himalaje ’74 oraz cykl „Tryptyk himalajski” prezentowany w TVP.' }
+      {title: 'Jednodniówka „Dziewięćsił”', type: 'Wydawnictwo klubowe', year: '1959 & 2003', summary: 'Pierwsze wydanie z okazji I rocznicy powstania Klubu (1959) oraz wznowienie z 2003 r. z inicjatywy A. Młoteckiej ku pamięci Piotra Młoteckiego.'},
+      {title: '„Kangbachen zdobyty” (red. P. Młotecki)', type: 'Książka', year: '1977', summary: 'Wydawnictwo „Sport i Turystyka”. Zbiór relacji uczestników historycznej wyprawy PKG w Himalaje Nepalu (1974).'},
+      {title: '„W cieniu Kangczendzengi” (M. Malatyński)', type: 'Książka', year: '1978', summary: 'Wydawnictwo Iskry. Opowieść Marka Malatyńskiego o wyprawie PKG na dziewiczy Kangbaczen (7902 m).'},
+      {title: '„Do Himalajów wiecznych śniegów skarbnicy” (W. Brański)', type: 'Książka', year: '1981', summary: 'Książka Wojciecha Brańskiego poświęcona polskim wyprawom wysokogórskim w Himalaje.'},
+      {title: '„Święta góra Sikkimu” (W. Wróż)', type: 'Książka', year: '1982', summary: 'Relacja Wojciecha Wróża opisująca wyprawę Polskiego Klubu Górskiego na Kangczendzongę w 1978 r.'},
+      {title: '„Dwie Kangczendzongi” (red. P. Młotecki)', type: 'Książka', year: '1983', summary: 'Wydawnictwo „Sport i Turystyka”. Relacje uczestników zdobycia Kangczendzongi Południowej i Środkowej.'},
+      {title: '„Kronika Jubileuszowa – 50 lat PKG” (A. Sobolewski)', type: 'Kronika', year: '2008', summary: 'Ilustrowana kronika półwiecza Polskiego Klubu Górskiego wydana własnym sumptem przez Andrzeja Sobolewskiego.'},
+      {title: 'Filmy S. Wdowiaka: „Tryptyk himalajski” i „Kangbachen zdobyty”', type: 'Dokument filmowy', year: '1974–1979', summary: 'Nagrodzony Grand Prix w Tbilisi film z wyprawy Himalaje ’74 oraz cykl „Tryptyk himalajski” prezentowany w TVP.'}
     ];
 
     const memoirsData = [
@@ -1036,12 +1216,12 @@
     // ======================== 6. GALERIA (LUDZIE I GÓRY) ========================
     // Aby dodać własne zdjęcie, wrzuć je do folderu img/ i zamień wartość `src` np. na: 'img/nazwa-pliku.jpg'
     const galleryData = [
-      { id: 0, cat: 'Himalaje i Wysokie Góry', title: 'Świt nad pasmem Himalajów', desc: 'Wysokogórska panorama o wschodzie słońca — nawiązanie do wypraw PKG w masyw Kangczendzongi.', src: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80' },
-      { id: 1, cat: 'Ludzie na szlaku', title: 'Zimowe przejście granią', desc: 'Zimowe obozy tatrzańskie i alpejskie od 1958 roku budują doświadczenie wysokogórskie członków klubu.', src: 'https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1200&q=80' },
-      { id: 2, cat: 'Himalaje i Wysokie Góry', title: 'Ściany lodowcowe wysokich gór', desc: 'Lodowce wysokogórskie przypominające wyprawy PKG w Pamir, Hindukusz i Karakorum.', src: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80' },
-      { id: 3, cat: 'Archiwum wypraw', title: 'Baza pod szczytami', desc: 'Obóz bazowy na morenie — miejsce aklimatyzacji i planowania działalności górskiej.', src: 'https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1200&q=80' },
-      { id: 4, cat: 'Ludzie na szlaku', title: 'Wspinaczka w terenie skalnym', desc: 'Działalność wspinaczkowa w skałkach Jury Krakowsko-Częstochowskiej, Tatrach i Alpach.', src: 'https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=1200&q=80' },
-      { id: 5, cat: 'Archiwum wypraw', title: 'Narciarstwo wysokogórskie', desc: 'Sekcja Narciarska PKG od wyprawy w Bieszczady w 1959 roku pielęgnuje tradycję narciarstwa górskiego.', src: 'https://images.unsplash.com/photo-1519904981063-b0cf448d479e?auto=format&fit=crop&w=1200&q=80' }
+      {id: 0, cat: 'Himalaje i Wysokie Góry', title: 'Świt nad pasmem Himalajów', desc: 'Wysokogórska panorama o wschodzie słońca — nawiązanie do wypraw PKG w masyw Kangczendzongi.', src: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80'},
+      {id: 1, cat: 'Ludzie na szlaku', title: 'Zimowe przejście granią', desc: 'Zimowe obozy tatrzańskie i alpejskie od 1958 roku budują doświadczenie wysokogórskie członków klubu.', src: 'https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1200&q=80'},
+      {id: 2, cat: 'Himalaje i Wysokie Góry', title: 'Ściany lodowcowe wysokich gór', desc: 'Lodowce wysokogórskie przypominające wyprawy PKG w Pamir, Hindukusz i Karakorum.', src: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80'},
+      {id: 3, cat: 'Archiwum wypraw', title: 'Baza pod szczytami', desc: 'Obóz bazowy na morenie — miejsce aklimatyzacji i planowania działalności górskiej.', src: 'https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1200&q=80'},
+      {id: 4, cat: 'Ludzie na szlaku', title: 'Wspinaczka w terenie skalnym', desc: 'Działalność wspinaczkowa w skałkach Jury Krakowsko-Częstochowskiej, Tatrach i Alpach.', src: 'https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=1200&q=80'},
+      {id: 5, cat: 'Archiwum wypraw', title: 'Narciarstwo wysokogórskie', desc: 'Sekcja Narciarska PKG od wyprawy w Bieszczady w 1959 roku pielęgnuje tradycję narciarstwa górskiego.', src: 'https://images.unsplash.com/photo-1519904981063-b0cf448d479e?auto=format&fit=crop&w=1200&q=80'}
     ];
 
     // ======================== NAWIGACJA I ZAKŁADKI ========================
@@ -1069,7 +1249,7 @@
       }
 
       if (scrollToMain) {
-        document.getElementById('mainContent').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        document.getElementById('mainContent').scrollIntoView({behavior: 'smooth', block: 'start'});
       }
     }
 
@@ -1150,12 +1330,12 @@
             <div>
               <div class="flex flex-wrap gap-1.5 mb-2.5">
                 ${m.roles.map(r => {
-                  let cls = 'bg-forest/10 text-forest';
-                  if (r === 'Prezes PKG') cls = 'bg-amber-100/80 text-amber-900';
-                  else if (r === 'Rada Założycielska 1957') cls = 'bg-emerald-100 text-forest';
-                  else if (r === 'In Memoriam') cls = 'bg-slate-200 text-slate-700';
-                  return `<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold ${cls}">${r === 'In Memoriam' ? 'Pamięci kolegów' : r}</span>`;
-                }).join('')}
+          let cls = 'bg-forest/10 text-forest';
+          if (r === 'Prezes PKG') cls = 'bg-amber-100/80 text-amber-900';
+          else if (r === 'Rada Założycielska 1957') cls = 'bg-emerald-100 text-forest';
+          else if (r === 'In Memoriam') cls = 'bg-slate-200 text-slate-700';
+          return `<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold ${cls}">${r === 'In Memoriam' ? 'Pamięci kolegów' : r}</span>`;
+        }).join('')}
               </div>
               <h3 class="font-serif text-lg font-bold text-slateDark">${m.name}</h3>
               <p class="text-sm text-slate-600 leading-relaxed mt-1.5">${m.info}</p>
@@ -1370,7 +1550,7 @@
       const results = [];
       newsData.forEach(n => {
         if (n.title.toLowerCase().includes(query) || n.excerpt.toLowerCase().includes(query))
-          results.push({ cat: 'Aktualności', title: n.title, tab: 'aktualnosci', action: () => openNewsModal(n.id) });
+          results.push({cat: 'Aktualności', title: n.title, tab: 'aktualnosci', action: () => openNewsModal(n.id)});
       });
       kalendariumData.forEach(k => {
         const joined = k.items.join(' ');
@@ -1380,7 +1560,7 @@
             cat: `Kalendarium (${k.year})`,
             title: matchLine.length > 105 ? matchLine.slice(0, 105) + '…' : matchLine,
             tab: 'kalendarium',
-            action: () => { currentDecade = 'all'; updateDecadeBtns(); document.getElementById('kalendariumSearch').value = q; renderKalendarium(); }
+            action: () => {currentDecade = 'all'; updateDecadeBtns(); document.getElementById('kalendariumSearch').value = q; renderKalendarium();}
           });
         }
       });
@@ -1390,7 +1570,7 @@
             cat: m.roles.includes('In Memoriam') ? 'Członkowie · Pamięci kolegów' : 'Członkowie',
             title: `${m.name} — ${m.info.slice(0, 75)}${m.info.length > 75 ? '…' : ''}`,
             tab: 'czlonkowie',
-            action: () => { currentMemberRole = 'all'; updateMemberBtns(); document.getElementById('memberSearch').value = m.name; renderMembers(); }
+            action: () => {currentMemberRole = 'all'; updateMemberBtns(); document.getElementById('memberSearch').value = m.name; renderMembers();}
           });
       });
       archiveData.forEach(a => {
@@ -1399,7 +1579,7 @@
             cat: 'Archiwum i Bibliografia',
             title: `${a.title} (${a.year})`,
             tab: 'archiwum',
-            action: () => { switchArchiveSubtab('wydawnictwa'); document.getElementById('archiveSearch').value = q; renderArchive(); }
+            action: () => {switchArchiveSubtab('wydawnictwa'); document.getElementById('archiveSearch').value = q; renderArchive();}
           });
       });
       memoirsData.forEach((m, idx) => {
@@ -1408,7 +1588,7 @@
             cat: 'Wspomnienia',
             title: m.title,
             tab: 'archiwum',
-            action: () => { switchArchiveSubtab('wspomnienia'); openMemoirModal(idx); }
+            action: () => {switchArchiveSubtab('wspomnienia'); openMemoirModal(idx);}
           });
       });
       [...recordsMen, ...recordsWomen].forEach(r => {
@@ -1491,14 +1671,14 @@
 
       // Kalendarium
       document.querySelectorAll('.decade-btn').forEach(b => {
-        b.addEventListener('click', () => { currentDecade = b.dataset.decade; updateDecadeBtns(); renderKalendarium(); });
+        b.addEventListener('click', () => {currentDecade = b.dataset.decade; updateDecadeBtns(); renderKalendarium();});
       });
       document.getElementById('kalendariumSearch').addEventListener('input', renderKalendarium);
       updateDecadeBtns();
 
       // Członkowie
       document.querySelectorAll('.member-btn').forEach(b => {
-        b.addEventListener('click', () => { currentMemberRole = b.dataset.role; updateMemberBtns(); renderMembers(); });
+        b.addEventListener('click', () => {currentMemberRole = b.dataset.role; updateMemberBtns(); renderMembers();});
       });
       document.getElementById('memberSearch').addEventListener('input', renderMembers);
       updateMemberBtns();
@@ -1512,12 +1692,12 @@
 
       // Galeria i Lightbox
       document.querySelectorAll('.gal-btn').forEach(b => {
-        b.addEventListener('click', () => { currentGalleryCat = b.dataset.cat; updateGalBtns(); renderGallery(); });
+        b.addEventListener('click', () => {currentGalleryCat = b.dataset.cat; updateGalBtns(); renderGallery();});
       });
       updateGalBtns();
 
       document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
-      document.getElementById('lightboxModal').addEventListener('click', e => { if (e.target.id === 'lightboxModal') closeLightbox(); });
+      document.getElementById('lightboxModal').addEventListener('click', e => {if (e.target.id === 'lightboxModal') closeLightbox();});
       document.getElementById('lightboxPrev').addEventListener('click', () => {
         lightboxIndex = (lightboxIndex - 1 + filteredGallery.length) % filteredGallery.length;
         updateLightbox();
@@ -1535,12 +1715,12 @@
         setTimeout(() => searchInput.focus(), 50);
       });
       document.getElementById('closeSearchBtn').addEventListener('click', () => searchModal.classList.add('hidden'));
-      searchModal.addEventListener('click', e => { if (e.target === searchModal) searchModal.classList.add('hidden'); });
+      searchModal.addEventListener('click', e => {if (e.target === searchModal) searchModal.classList.add('hidden');});
       searchInput.addEventListener('input', e => runGlobalSearch(e.target.value));
 
       // Modal treści / RODO / Cookies
       document.getElementById('closeContentModalBtn').addEventListener('click', closeContentModal);
-      document.getElementById('contentModal').addEventListener('click', e => { if (e.target.id === 'contentModal') closeContentModal(); });
+      document.getElementById('contentModal').addEventListener('click', e => {if (e.target.id === 'contentModal') closeContentModal();});
 
       // Obsługa klawiatury (ESC oraz strzałki w Lightbox)
       document.addEventListener('keydown', e => {
@@ -1578,4 +1758,5 @@
     });
   </script>
 </body>
+
 </html>
