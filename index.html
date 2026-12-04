@@ -159,21 +159,11 @@
   <!-- 1. HERO / ZDJĘCIE TYTUŁOWE                                             -->
   <!-- ===================================================================== -->
   <header
-    class="relative w-full min-h-[420px] md:min-h-[540px] lg:min-h-[600px] bg-[#061026] overflow-hidden flex flex-col justify-end">
-    <!-- Rozmyte tło wypełniające boki na szerokich ekranach -->
-    <img src="img/hero.jpg" alt="" aria-hidden="true"
-      class="hidden md:block absolute inset-0 w-full h-full object-cover object-center scale-110 blur-2xl opacity-60 pointer-events-none" />
-    <!-- Zdjęcie na telefonach (pełna szerokość, wyśrodkowany kadr) -->
+    class="relative w-full min-h-[420px] md:min-h-[540px] lg:min-h-[640px] bg-slateDark overflow-hidden flex flex-col justify-end">
+    <!-- ZDJĘCIE GŁÓWNE: wrzuć plik hero.jpg do folderu img/ -->
     <img src="img/hero.jpg" alt="Polski Klub Górski – panorama wysokogórska"
       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=2000&q=80';"
-      class="md:hidden absolute inset-0 w-full h-full object-cover object-[center_45%]" />
-    <!-- Oddalone zdjęcie na komputerach (cały kadr z miękkim przejściem po bokach) -->
-    <div class="hidden md:flex absolute inset-0 items-center justify-center pointer-events-none">
-      <img src="img/hero.jpg" alt="Polski Klub Górski – panorama wysokogórska"
-        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=2000&q=80';"
-        class="h-full w-auto max-w-none"
-        style="-webkit-mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);" />
-    </div>
+      class="absolute inset-0 w-full h-full object-cover object-[center_45%]" />
 
     <!-- Subtelny gradient wyłącznie przy dolnej krawędzi, aby nie zasłaniać szczytów -->
     <div
