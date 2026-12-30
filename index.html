@@ -8,7 +8,7 @@
   <meta name="description"
     content="Oficjalna strona stowarzyszenia Polski Klub Górski (PKG) w Warszawie, założonego 14 grudnia 1957 roku. Aktualności, pełne kalendarium 1957–2008, historia wypraw na Kangbaczen i Kangczendzongę, lista członków, archiwum, Polski Rekord Wysokości i kontakt." />
   <meta name="keywords"
-    content="Polski Klub Górski, PKG, Warszawa, ul. Batuty 1, alpinizm, turystyka wysokogórska, narciarstwo wysokogórskie, Kangbaczen, Kangczendzonga, Polski Rekord Wysokości, PZA" />
+    content="Polski Klub Górski, PKG, Warszawa, alpinizm, turystyka wysokogórska, narciarstwo wysokogórskie, Kangbaczen, Kangczendzonga, Polski Rekord Wysokości, PZA" />
   <meta name="author" content="Polski Klub Górski" />
   <meta name="robots" content="index, follow" />
 
@@ -33,19 +33,17 @@
     "name": "Polski Klub Górski",
     "alternateName": "PKG",
     "foundingDate": "1957-12-14",
-    "telephone": "+48 22 847 14 07",
+    "email": "polskiklubgorski@gmail.com",
+    "telephone": "+48 604 401 057",
     "sport": ["Alpinizm", "Turystyka wysokogórska", "Narciarstwo wysokogórskie"],
     "sameAs": [
       "https://www.facebook.com/polskiklubgorski"
     ],
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "ul. Batuty 1/lok. 303",
-      "postalCode": "02-743",
       "addressLocality": "Warszawa",
       "addressCountry": "PL"
     },
-    "hasMap": "https://maps.google.com/maps/place//data=!4m2!3m1!1s0x471ecceeb353dc17:0x771ce9a77a17177e?entry=s&sa=X&ved=2ahUKEwiFmdqw3K2YAxUQR_EDHXrNNqIQ4kB6BAgwEAA&hl=pl",
     "description": "Stowarzyszenie kultury fizycznej założone 14 grudnia 1957 roku w Warszawie, zrzeszające miłośników alpinizmu, kwalifikowanej turystyki górskiej i narciarstwa wysokogórskiego."
   }
   </script>
@@ -190,7 +188,7 @@
       </div>
     </div>
     <p class="absolute bottom-2.5 right-4 z-10 text-[11px] text-white/80 drop-shadow">
-      fot. 
+      fot. Wojciech Lewandowski
     </p>
   </header>
 
@@ -267,7 +265,7 @@
         </p>
       </div>
 
-      <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <!-- Generowane dynamicznie przez JavaScript -->
       </div>
     </section>
@@ -513,6 +511,7 @@
       </div>
 
       <!-- Karty członków -->
+      <p id="membersCount" class="text-xs text-slate-500 mb-4"></p>
       <div id="membersGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
         <!-- Generowane dynamicznie przez JavaScript -->
       </div>
@@ -705,14 +704,29 @@
           </div>
           <h3 class="text-xl font-bold text-slateDark mb-3">Dane o klubie</h3>
           <ul class="space-y-2.5 text-sm text-slate-600 leading-relaxed">
-            <li><strong class="text-slateDark">Status:</strong> Stowarzyszenie kultury fizycznej założone 14 grudnia
-              1957 r. (wpis do rejestru Urzędu m.st. Warszawy nr <strong>92</strong>).</li>
-            <li><strong class="text-slateDark">Siedziba:</strong> ul. Batuty 1/lok. 303, 02-743 Warszawa.</li>
-            <li><strong class="text-slateDark">Władze klubu:</strong> Bieżący skład Zarządu i Komisji Rewizyjnej <span
-                class="text-slate-400">[do uzupełnienia]</span>.</li>
-            <li><strong class="text-slateDark">Składki i wstąpienie:</strong> Wysokość składek rocznych oraz wzór
-              deklaracji członkowskiej udostępniane są przez Zarząd Klubu <span class="text-slate-400">[do
-                uzupełnienia]</span>.</li>
+            <li><strong class="text-slateDark">Status:</strong> Stowarzyszenie kultury fizycznej założone 14 grudnia 1957 r. (ewidencja klubów sportowych Prezydenta m.st. Warszawy nr <strong>92</strong>, wpis 12.05.2005 r.).</li>
+            <li>
+              <strong class="text-slateDark">Zarząd (kadencja 2025–2028):</strong>
+              <ul class="mt-1 space-y-1 pl-3 border-l-2 border-forest/25">
+                <li><strong>Elżbieta Malinowska</strong> — Prezes</li>
+                <li><strong>Paweł Kubalski</strong> — Wiceprezes</li>
+                <li><strong>Tomasz Dominas</strong> — Skarbnik (<a href="tel:+48604401057" class="text-forest font-semibold hover:underline">604 401 057</a>)</li>
+              </ul>
+            </li>
+            <li><strong class="text-slateDark">Składki i wstąpienie:</strong> Wysokość składek rocznych oraz wzór deklaracji członkowskiej udostępniane są przez Zarząd Klubu <span class="text-slate-400">[do uzupełnienia]</span>.</li>
+            <li class="pt-1">
+              <strong class="text-slateDark block mb-1.5">Dokumenty klubowe:</strong>
+              <div class="space-y-1.5">
+                <a href="docs/wyciag-um-2025.pdf" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-forest font-semibold hover:underline">
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                  </svg>
+                  <span>Wyciąg z ewidencji klubów sportowych (2025, PDF)</span>
+                </a>
+                <p class="text-xs text-slate-500">Statut Polskiego Klubu Górskiego — <span class="text-slate-400">[do uzupełnienia]</span></p>
+              </div>
+            </li>
           </ul>
         </div>
 
@@ -749,36 +763,31 @@
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
                 aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round"
-                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
             </div>
             <h3 class="text-xl font-bold text-slateDark mb-3">Kontakt</h3>
-            <address class="not-italic space-y-2 text-sm text-slate-600 mb-4">
+            <address class="not-italic space-y-3 text-sm text-slate-600 mb-5">
               <p class="font-semibold text-slateDark">Polski Klub Górski</p>
-              <p>ul. Batuty 1/lok. 303<br />02-743 Warszawa</p>
               <p>
-                <strong class="text-slateDark">Tel.:</strong>
-                <a href="tel:+48228471407" class="text-forest font-semibold hover:underline">22 847 14 07</a>
+                <strong class="text-slateDark block">E-mail:</strong>
+                <a href="mailto:polskiklubgorski@gmail.com" class="text-forest font-semibold hover:underline break-all">polskiklubgorski@gmail.com</a>
               </p>
               <p>
-                <strong class="text-slateDark">E-mail:</strong>
-                <span class="text-slate-500">[e-mail do uzupełnienia]</span>
+                <strong class="text-slateDark block">Kontakt telefoniczny:</strong>
+                <span>Tomasz Dominas — </span>
+                <a href="tel:+48604401057" class="text-forest font-semibold hover:underline whitespace-nowrap">604 401 057</a>
               </p>
             </address>
           </div>
 
           <div class="space-y-2.5 pt-2">
-            <a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x471ecceeb353dc17:0x771ce9a77a17177e?entry=s&sa=X&ved=2ahUKEwiFmdqw3K2YAxUQR_EDHXrNNqIQ4kB6BAgwEAA&hl=pl"
-              target="_blank" rel="noopener noreferrer"
+            <a href="mailto:polskiklubgorski@gmail.com"
               class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-slate-100 text-forest border border-forest/30 text-sm font-semibold transition-colors shadow-sm">
-              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
-                aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round"
-                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
-              <span>Zobacz na mapie Google</span>
+              <span>Napisz e-mail do Klubu</span>
             </a>
 
             <a href="https://www.facebook.com/polskiklubgorski" target="_blank" rel="noopener noreferrer"
@@ -804,7 +813,7 @@
       <p class="text-center text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 mb-6">
         Partnerzy i Sponsorzy
       </p>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
         <a href="https://pza.org.pl" target="_blank" rel="noopener noreferrer"
           class="bg-white rounded-xl border border-slate-200 p-2 flex items-center justify-center shadow-sm hover:border-forest/40 transition-colors overflow-hidden"
           aria-label="Polski Związek Alpinizmu (PZA)">
@@ -817,11 +826,6 @@
           <span class="text-[11px] text-slate-500 mt-0.5">Turystyka i Krajoznawstwo</span>
         </div>
         <div
-          class="bg-white rounded-xl border border-slate-200 px-4 py-5 flex flex-col items-center justify-center text-center shadow-sm">
-          <span class="font-serif font-bold text-sm text-slateDark">Muzeum Sportu i Turystyki</span>
-          <span class="text-[11px] text-slate-500 mt-0.5">Warszawa</span>
-        </div>
-        <div
           class="bg-white/70 rounded-xl border border-dashed border-slate-300 px-4 py-5 flex flex-col items-center justify-center text-center">
           <span class="font-serif font-semibold text-sm text-slate-600">Partnerzy Klubowi</span>
           <span class="text-[11px] text-slate-400 mt-0.5">Miejsce dla sponsorów PKG</span>
@@ -831,32 +835,27 @@
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 6. STOPKA (Logotyp + Adres Batuty 1 + Facebook + RODO / Cookies)       -->
+  <!-- 6. STOPKA (Logotyp + Facebook + RODO / Cookies)       -->
   <!-- ===================================================================== -->
   <footer class="bg-slateDark text-slate-300 pt-10 pb-8 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800">
-        <!-- Logo i dane adresowe -->
+        <!-- Logo i dane kontaktowe -->
         <div class="flex items-center gap-4 text-center md:text-left">
           <img src="img/logo-pkg.jpeg?v=2" alt="Logo Polskiego Klubu Górskiego – dziewięćsił"
             onerror="handleLogoError(this)"
-            class="h-16 w-16 md:h-20 md:w-20 rounded-2xl bg-white p-1.5 shadow-lg object-contain scale-110 border border-white/80" />
+            class="h-14 w-14 rounded-xl bg-white p-1.5 shadow-lg object-contain scale-110 border border-white/80 shrink-0" />
           <div>
             <p class="font-serif text-lg font-semibold text-white">Polski Klub Górski (PKG)</p>
             <p class="text-xs text-slate-400 mt-0.5">
-              ul. Batuty 1/lok. 303, 02-743 Warszawa &bull; Tel.: <a href="tel:+48228471407"
-                class="text-slate-300 hover:text-white underline-offset-2 hover:underline">22 847 14 07</a>
+              <a href="mailto:polskiklubgorski@gmail.com" class="text-slate-300 hover:text-white underline-offset-2 hover:underline">polskiklubgorski@gmail.com</a>
+              &bull; Tomasz Dominas: <a href="tel:+48604401057" class="text-slate-300 hover:text-white underline-offset-2 hover:underline">604 401 057</a>
             </p>
           </div>
         </div>
 
-        <!-- Linki w stopce: Mapa + Facebook -->
+        <!-- Link w stopce: Facebook -->
         <div class="flex flex-wrap items-center justify-center gap-3">
-          <a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x471ecceeb353dc17:0x771ce9a77a17177e?entry=s&sa=X&ved=2ahUKEwiFmdqw3K2YAxUQR_EDHXrNNqIQ4kB6BAgwEAA&hl=pl"
-            target="_blank" rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs sm:text-sm font-medium transition-colors">
-            <span>Mapa dojazdu</span>
-          </a>
           <a href="https://www.facebook.com/polskiklubgorski" target="_blank" rel="noopener noreferrer"
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-800 hover:bg-[#1877F2] text-slate-100 hover:text-white border border-slate-700 hover:border-[#1877F2] text-xs sm:text-sm font-medium transition-all">
             <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -1034,15 +1033,6 @@
         fbLink: 'https://www.facebook.com/polskiklubgorski',
         content: `<p>Najświeższe informacje z bieżących wyjazdów w Tatry, Alpy, Beskidy i skałki, a także zdjęcia udostępniane przez członków klubu, znajdziesz na oficjalnej stronie Polskiego Klubu Górskiego na Facebooku.</p>
         <p class="pt-2"><a href="https://www.facebook.com/polskiklubgorski" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1877F2] hover:bg-[#1665D8] text-white font-semibold text-sm transition-colors">Przejdź na Facebook Polskiego Klubu Górskiego &rarr;</a></p>`
-      },
-      {
-        id: 'news-4',
-        date: 'Sekcje klubowe',
-        category: 'Wyjazdy i spotkania',
-        title: 'Klubowe wyjazdy skałkowe w Jurze i spotkania sekcji PKG',
-        excerpt: 'Kontynuujemy tradycję wspólnych wyjazdów w skałki Jury Krakowsko-Częstochowskiej (Rzędkowice) oraz spotkań sekcji alpinistycznej, turystycznej i narciarskiej.',
-        content: `<p>Zapraszamy członków oraz osoby zainteresowane wstąpieniem do Polskiego Klubu Górskiego na spotkania sekcji oraz wyjazdy terenowe.</p>
-        <p>Wiosną i jesienią tradycyjnie spotykamy się na drogach skalnych Jury Krakowsko-Częstochowskiej (m.in. w Rzędkowicach), a zimą podczas wyjść tatrzańskich i wyjazdów Sekcji Narciarskiej. Szczegóły terminów przekazywane są członkom klubu oraz na profilu na Facebooku.</p>`
       }
     ];
 
@@ -1112,29 +1102,32 @@
       {name: 'Zbigniew Pawłowski', roles: ['Prezes PKG'], info: 'Prezes Zarządu PKG w latach 90. (wybrany w 1990 i 1993 r.).'},
       {name: 'Jerzy Buczyński', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Prezes PKG wybrany w 2001 roku, aktywny wspinacz skalny i działacz klubowy.'},
       {name: 'Wojciech Brański', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Prezes PKG (od 2004 r.), zdobywca dziewiczych Kangbaczena (1974) i Kangczendzongi Środkowej (1978), autor książki „Do Himalajów wiecznych śniegów skarbnicy”.'},
+      {name: 'Elżbieta Malinowska', roles: ['Prezes PKG'], info: 'Prezes Zarządu Polskiego Klubu Górskiego (kadencja od 25.03.2025 r.), wieloletnia skarbnik klubu (od 2006 r.).'},
+      {name: 'Paweł Kubalski', roles: ['Zdobywca i działacz PKG'], info: 'Wiceprezes Zarządu Polskiego Klubu Górskiego (kadencja od 25.03.2025 r.), sekretarz klubu (1983), zdobywca Batury I (7785 m, 1988).'},
+      {name: 'Tomasz Dominas', roles: ['Zdobywca i działacz PKG'], info: 'Skarbnik Zarządu Polskiego Klubu Górskiego (kadencja od 25.03.2025 r.).'},
 
       // Zdobywcy i wybitni działacze PKG
       {name: 'Wiesław Kłaput', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik wyprawy Himalaje ’74, zdobywca dziewiczego Kangbaczena (7902 m).'},
       {name: 'Marek Malatyński', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangbaczena (1974) i Maszerbrum (1981), autor książki „W cieniu Kangczendzengi” (zginął w 1981 r. na Maszerbrum).'},
-      {name: 'Waldemar K. Olech', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Kangbaczena (1974) i Kangczendzongi Środkowej (1978), kierownik wypraw w Hindukusz (1968, 1976) i na Satopanth (1984), uczestnik zimowej wyprawy na Everest.'},
+      {name: 'Kazimierz Waldemar Olech', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Kangbaczena (1974) i Kangczendzongi Środkowej (1978), kierownik wypraw w Hindukusz (1968, 1976) i na Satopanth (1984), uczestnik zimowej wyprawy na Everest.'},
       {name: 'Zbigniew Rubinowski', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Noszaka (1960) i dziewiczego Kangbaczena (1974), kierownik wyprawy na Dunagiri (1978) (zm. 11.02.1997 w Alpach Salzburskich).'},
       {name: 'Eugeniusz Chrobak', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca dziewiczego wierzchołka Kangczendzongi Południowej (8490 m, 1978) (zginął w 1989 r. pod przełęczą Lo La na Mount Evereście).'},
       {name: 'Wojciech Wróż', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangczendzongi Południowej (1978), autor książki „Święta góra Sikkimu” (zginął w 1986 r. podczas zejścia z K2).'},
       {name: 'Zygmunt Andrzej Heinrich', roles: ['Zdobywca i działacz PKG', 'In Memoriam'], info: 'Zdobywca Kangczendzongi Środkowej (1978), Maszerbrum (1981), Batury I (1988) oraz Kunjang Czhisz (1971) (zginął w 1989 r. na Mount Evereście).'},
-      {name: 'Zofia Szajuk (Pietraszek)', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywczyni Piku Lenina (7134 m, 1970) z ekipą PKG — polski kobiecy rekord wysokości.'},
+      {name: 'Zofia Szajuk-Pietraszek', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywczyni Piku Lenina (7134 m, 1970) z ekipą PKG — polski kobiecy rekord wysokości.'},
       {name: 'Anna Okopińska', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywczyni Piku Kommunizma (7495 m, 1972) z ekipą PKG — polski i europejski kobiecy rekord wysokości oraz Gaszerbruma II (1975).'},
       {name: 'Stanisław Wdowiak', roles: ['Zdobywca i działacz PKG'], info: 'Wybitny filmowiec i fotograf wyprawowy, twórca filmów „Kangbachen zdobyty”, „Tryptyk himalajski” i „Czerwona tajga”.'},
       {name: 'Andrzej Sobolewski', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Piku Lenina (1967), autor spisu 1140 członków i Kroniki 50-lecia PKG, Członek Honorowy PZA, Krzyż Kawalerski OOP.'},
       {name: 'Zbigniew Staszyszyn', roles: ['Zdobywca i działacz PKG'], info: 'Zdobywca Piku Lenina (1967), wielokrotnie nagradzany fotograf górski (cykl „Droga lodowa”, wystawy kaukaskie).'},
       {name: 'Jan Serafin', roles: ['Zdobywca i działacz PKG'], info: 'Lekarz wypraw wysokogórskich (Kangczendzonga 1978, Mount Everest 1980), zdobywca Piku Lenina, Członek Honorowy PZA.'},
       {name: 'Andrzej Gardas', roles: ['Zdobywca i działacz PKG'], info: 'Kierownik wyprawy „Aconcagua ’87” i wyjazdów alpejskich, odznaczony medalem 100-lecia Organizacji Taternickich.'},
-      {name: 'A. Skowrońska-Gardas', roles: ['Zdobywca i działacz PKG'], info: 'Kierowniczka obozu sportowego w Chamonix (1984), wieloletnia wspinaczka, medal 100-lecia Organizacji Taternickich.'},
+      {name: 'Anna Skowrońska-Gardas', roles: ['Zdobywca i działacz PKG'], info: 'Kierowniczka obozu sportowego w Chamonix (1984), wieloletnia wspinaczka, medal 100-lecia Organizacji Taternickich.'},
       {name: 'Marek Janas', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik wypraw w Hindukusz (1974) i na Kangczendzongę (1978, wys. ok. 8420 m), medal 100-lecia Organizacji Taternickich.'},
       {name: 'Wojciech Lewandowski', roles: ['Zdobywca i działacz PKG'], info: 'Kierownik wyprawy w Andy (2005, Aconcagua), zdobywca Mustagh Ata (7546 m, 2008) i Pico Bolívar.'},
-      {name: 'B. Czechowski', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik zimowych przejść Czarnohory (2001, 2003, 2004), wypraw na Wyspy Sołowieckie i spływów rzekami Uralu, Stryja i Dniestru.'},
-      {name: 'A. Hetmanek', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik przejść głównego grzbietu Czarnohory (2001–2004) oraz wypraw kajakowo-pontonowych na Uralu i w Bieszczadach Wschodnich.'},
+      {name: 'Benon Czechowski', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik zimowych przejść Czarnohory (2001, 2003, 2004), wypraw na Wyspy Sołowieckie i spływów rzekami Uralu, Stryja i Dniestru.'},
+      {name: 'Andrzej Hetmanek', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik przejść głównego grzbietu Czarnohory (2001–2004) oraz wypraw kajakowo-pontonowych na Uralu i w Bieszczadach Wschodnich.'},
       {name: 'Andrzej Kowalik', roles: ['Zdobywca i działacz PKG'], info: 'Wiceprezes PKG (1990), kierownik wyprawy „Andy 2006”, autor solowych przejść w Tatrach (m.in. filar Leporowskiego na Kozim Wierchu).'},
-      {name: 'E. Miszczak-Piekarczyk', roles: ['Zdobywca i działacz PKG'], info: 'Pierwsza Polka na najwyższym szczycie Ameryki Północnej — Denali / McKinley (1977, ze wsparciem organizacyjnym PKG).'},
+      {name: 'Elżbieta Miszczak-Piekarczyk', roles: ['Zdobywca i działacz PKG'], info: 'Pierwsza Polka na najwyższym szczycie Ameryki Północnej — Denali / McKinley (1977, ze wsparciem organizacyjnym PKG).'},
 
       // Pamięci kolegów (In Memoriam)
       {name: 'Zofia Sobolewska', roles: ['In Memoriam'], info: 'Zginęła w 1965 r. podczas V klubowego wyjazdu na Kaukaz w rejonie Bezingi (upamiętniona tablicą na Polanie Missis-Kosz).'},
@@ -1144,12 +1137,12 @@
       {name: 'Andrzej Mulawa', roles: ['In Memoriam'], info: 'Członek PKG, AKA i KW — zginął tragicznie w 1973 r. w rejonie Morskiego Oka.'},
       {name: 'Andrzej Jankowski', roles: ['In Memoriam'], info: 'Zmarł 20.08.1975 r. w trakcie wyprawy na Tiricz Mir w Hindukuszu.'},
       {name: 'Tadeusz Ewy', roles: ['In Memoriam'], info: 'Naczelnik Grupy Tatrzańskiej GOPR, członek PKG — zmarł tragicznie w 1976 r. w Zakopanem.'},
-      {name: 'J. Wehr', roles: ['In Memoriam'], info: 'Zginął w 1977 r. podczas zejścia z Nadir Szach (wys. ok. 6400 m) w Hindukuszu Wysokim.'},
+      {name: 'Jerzy Wehr', roles: ['In Memoriam'], info: 'Zginął w 1977 r. podczas zejścia z Nadir Szach (wys. ok. 6400 m) w Hindukuszu Wysokim.'},
       {name: 'Rafał Kołodziejski', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.'},
       {name: 'Władysław Paweł Malinowski', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.'},
       {name: 'Krzysztof Porada', roles: ['In Memoriam'], info: 'Zginął w 1978 r. w lawinie podczas próby wejścia na Uszbę Północną w Kaukazie.'},
       {name: 'Jarosław Domińczak', roles: ['In Memoriam'], info: 'Zginął w 1981 r. w trakcie wycofywania się z drogi Stanisławskiego na Małym Kieżmarskim.'},
-      {name: 'P. Nowacki', roles: ['In Memoriam'], info: 'Zdobywca dziewiczego pd.-wsch. wierzchołka Maszerbrum (7860 m) — zginął w 1981 r. na biwaku pod szczytem.'},
+      {name: 'Przemysław Nowacki', roles: ['In Memoriam'], info: 'Zdobywca dziewiczego pd.-wsch. wierzchołka Maszerbrum (7860 m) — zginął w 1981 r. na biwaku pod szczytem.'},
       {name: 'Dariusz Dybich', roles: ['In Memoriam'], info: 'Zginął w 1987 r. podczas wspinaczki na Wołową Turnię w Tatrach.'},
       {name: 'Gerard Kowalski', roles: ['In Memoriam'], info: 'Członek zwyczajny PKG — zginął w 1988 r. podczas zimowej wędrówki w Dolinie Małej Łąki.'},
       {name: 'Bernard Uchmański', roles: ['In Memoriam'], info: 'Przewodniczący Komisji Sportowej PKG, kierownik wyprawy na Alaskę (1976) — zginął 8.06.1995 r. na ścianie Alpamayo w Andach Peruwiańskich.'},
@@ -1314,6 +1307,16 @@
     }
 
     let currentMemberRole = 'all';
+    function filterByMemberRole(role, scrollUp = false) {
+      currentMemberRole = role;
+      updateMemberBtns();
+      renderMembers();
+      if (scrollUp) {
+        const el = document.getElementById('memberFilters');
+        if (el) el.scrollIntoView({behavior: 'smooth', block: 'center'});
+      }
+    }
+
     function renderMembers() {
       const query = document.getElementById('memberSearch').value.trim().toLowerCase();
       const filtered = membersData.filter(m => {
@@ -1321,6 +1324,18 @@
         const matchQuery = !query || m.name.toLowerCase().includes(query) || m.info.toLowerCase().includes(query) || m.roles.join(' ').toLowerCase().includes(query);
         return matchRole && matchQuery;
       });
+
+      const countEl = document.getElementById('membersCount');
+      if (countEl) {
+        countEl.textContent = `Wyświetlane osoby: ${filtered.length} z ${membersData.length}`;
+      }
+
+      const roleLabels = {
+        'Rada Założycielska 1957': 'Rada Założycielska (1957)',
+        'Prezes PKG': 'Prezesi PKG',
+        'Zdobywca i działacz PKG': 'Zdobywcy i wybitni działacze',
+        'In Memoriam': 'Pamięci kolegów (In Memoriam)'
+      };
 
       const grid = document.getElementById('membersGrid');
       if (!filtered.length) {
@@ -1335,11 +1350,12 @@
             <div>
               <div class="flex flex-wrap gap-1.5 mb-2.5">
                 ${m.roles.map(r => {
-          let cls = 'bg-forest/10 text-forest';
-          if (r === 'Prezes PKG') cls = 'bg-amber-100/80 text-amber-900';
-          else if (r === 'Rada Założycielska 1957') cls = 'bg-emerald-100 text-forest';
-          else if (r === 'In Memoriam') cls = 'bg-slate-200 text-slate-700';
-          return `<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold ${cls}">${r === 'In Memoriam' ? 'Pamięci kolegów' : r}</span>`;
+          let cls = 'bg-forest/10 text-forest hover:bg-forest hover:text-white';
+          if (r === 'Prezes PKG') cls = 'bg-amber-100/80 text-amber-900 hover:bg-amber-600 hover:text-white';
+          else if (r === 'Rada Założycielska 1957') cls = 'bg-emerald-100 text-forest hover:bg-forest hover:text-white';
+          else if (r === 'In Memoriam') cls = 'bg-slate-200 text-slate-700 hover:bg-slate-700 hover:text-white';
+          const isSelected = currentMemberRole === r ? ' ring-2 ring-offset-1 ring-forest/40' : '';
+          return `<button type="button" onclick="filterByMemberRole('${r}', true)" title="Pokaż wszystkich z grupy: ${roleLabels[r] || r}" class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold cursor-pointer transition-colors ${cls}${isSelected}">${roleLabels[r] || r}</button>`;
         }).join('')}
               </div>
               <h3 class="font-serif text-lg font-bold text-slateDark">${m.name}</h3>
@@ -1475,7 +1491,7 @@
 
             <div>
               <h4 class="font-bold text-slateDark mb-1">1. Administrator Danych Osobowych</h4>
-              <p>Administratorem Twoich danych osobowych jest stowarzyszenie <strong>Polski Klub Górski (PKG)</strong>, z siedzibą przy <strong>ul. Batuty 1/lok. 303, 02-743 Warszawa</strong>, tel.: <strong>22 847 14 07</strong>, adres e-mail: <strong>[e-mail do uzupełnienia]</strong>.</p>
+              <p>Administratorem Twoich danych osobowych jest stowarzyszenie <strong>Polski Klub Górski (PKG)</strong> z siedzibą w Warszawie (ewidencja klubów sportowych Prezydenta m.st. Warszawy nr 92), adres e-mail: <strong>polskiklubgorski@gmail.com</strong>, kontakt telefoniczny: <strong>604 401 057</strong> (Tomasz Dominas).</p>
             </div>
 
             <div>
@@ -1485,7 +1501,7 @@
 
             <div>
               <h4 class="font-bold text-slateDark mb-1">3. Kontakt telefoniczny i mailowy (cele i podstawa prawna)</h4>
-              <p>Jeśli skontaktujesz się z Klubem telefonicznie (pod numerem 22 847 14 07) lub drogą elektroniczną, Twoje dane osobowe podane dobrowolnie podczas kontaktu przetwarzane są w celu udzielenia odpowiedzi oraz obsługi korespondencji — na podstawie <strong>art. 6 ust. 1 lit. f RODO</strong> (prawnie uzasadniony interes Administratora). Dane te przechowywane są wyłącznie przez czas niezbędny do załatwienia sprawy oraz ewentualnego zabezpieczenia roszczeń.</p>
+              <p>Jeśli skontaktujesz się z Klubem telefonicznie (pod numerem 604 401 057) lub drogą elektroniczną (polskiklubgorski@gmail.com), Twoje dane osobowe podane dobrowolnie podczas kontaktu przetwarzane są w celu udzielenia odpowiedzi oraz obsługi korespondencji — na podstawie <strong>art. 6 ust. 1 lit. f RODO</strong> (prawnie uzasadniony interes Administratora). Dane te przechowywane są wyłącznie przez czas niezbędny do załatwienia sprawy oraz ewentualnego zabezpieczenia roszczeń.</p>
             </div>
 
             <div>
@@ -1495,7 +1511,7 @@
 
             <div>
               <h4 class="font-bold text-slateDark mb-1">5. Odnośniki do serwisów zewnętrznych</h4>
-              <p>Na stronie znajdują się wyłącznie zwykłe linki przekierowujące do zewnętrznych serwisów: profilu Klubu na portalu <strong>Facebook</strong> (Meta Platforms Ireland Ltd.) oraz lokalizacji w usłudze <strong>Google Maps</strong> (Google Ireland Ltd.). Przekazanie jakichkolwiek danych do tych podmiotów następuje dopiero w momencie dobrowolnego kliknięcia odnośnika i opuszczenia naszej witryny.</p>
+              <p>Na stronie znajdują się wyłącznie zwykłe linki przekierowujące do zewnętrznych serwisów (m.in. profilu Klubu na portalu <strong>Facebook</strong> — Meta Platforms Ireland Ltd. oraz strony PZA). Przekazanie jakichkolwiek danych do tych podmiotów następuje dopiero w momencie dobrowolnego kliknięcia odnośnika i opuszczenia naszej witryny.</p>
             </div>
 
             <div>
@@ -1525,7 +1541,7 @@
 
             <div>
               <h4 class="font-bold text-slateDark mb-1">3. Zasoby techniczne i serwisy zewnętrzne</h4>
-              <p>Podczas wyświetlania strony przeglądarka pobiera niezbędne zasoby techniczne z serwerów GitHub Pages oraz kroje pisma Google Fonts. Kliknięcie linków do Facebooka lub Map Google przenosi użytkownika na zewnętrzne serwisy, które stosują własne polityki cookies.</p>
+              <p>Podczas wyświetlania strony przeglądarka pobiera niezbędne zasoby techniczne z serwerów GitHub Pages oraz kroje pisma Google Fonts. Kliknięcie linków do Facebooka lub stron partnerów przenosi użytkownika na zewnętrzne serwisy, które stosują własne polityki cookies.</p>
             </div>
 
             <div>
