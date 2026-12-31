@@ -8,19 +8,24 @@
   <meta name="description" content="Oficjalna strona stowarzyszenia Polski Klub Górski (PKG) w Warszawie (rok założenia 1957). Historia wypraw na Kangbaczen i Kangczendzongę, Polski Rekord Wysokości, pierwsze wejścia Polaków, kalendarium 1957–2008, lista członków i kontakt." />
   <meta name="keywords" content="Polski Klub Górski, PKG Warszawa, alpinizm, himalaizm, turystyka wysokogórska, Kangbaczen, Kangczendzonga, Polski Rekord Wysokości, pierwsze wejścia Polaków, kalendarium PKG, PZA" />
   <meta name="author" content="Polski Klub Górski" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#14532d" />
 
-  <!-- Open Graph / Media społecznościowe -->
-  <meta property="og:title" content="Polski Klub Górski (PKG) — Rok założenia 1957 · Warszawa" />
+  <!-- Open Graph / Media społecznościowe / SEO -->
+  <link rel="canonical" href="https://polskiklubgorski.github.io/pkg-warszawa/" />
+  <meta property="og:title" content="Polski Klub Górski (PKG) Warszawa — Wyprawy, Kalendarium i Rekordy" />
   <meta property="og:description"
-    content="Dziedzictwo polskich wypraw wysokogórskich od 1957 roku. Aktualności, kalendarium dziejów, lista członków, archiwum tekstów, Polski Rekord Wysokości i galeria Ludzie i góry." />
+    content="Oficjalna strona stowarzyszenia Polski Klub Górski (PKG) w Warszawie, założonego w 1957 r. Wyprawy na Kangbaczen i Kangczendzongę, kalendarium 1957–2008, Polski Rekord Wysokości i lista członków." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pl_PL" />
   <meta property="og:site_name" content="Polski Klub Górski" />
-  <link rel="canonical" href="https://polskiklubgorski.github.io/pkg-warszawa/" />
   <meta property="og:url" content="https://polskiklubgorski.github.io/pkg-warszawa/" />
   <meta property="og:image" content="https://polskiklubgorski.github.io/pkg-warszawa/img/hero.jpg" />
+  <meta property="og:image:alt" content="Polski Klub Górski – panorama wysokogórska (fot. Wojciech Lewandowski)" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Polski Klub Górski (PKG) — Rok założenia 1957 · Warszawa" />
+  <meta name="twitter:description" content="Dziedzictwo polskich wypraw wysokogórskich od 1957 roku: Kangbaczen, Kangczendzonga, Polski Rekord Wysokości i kalendarium PKG." />
+  <meta name="twitter:image" content="https://polskiklubgorski.github.io/pkg-warszawa/img/hero.jpg" />
 
   <!-- Favicon / Ikona strony w karcie przeglądarki i na telefonach -->
   <link rel="icon" type="image/jpeg" href="img/logo-pkg.jpeg?v=2" />
@@ -36,13 +41,25 @@
         "@type": "SportsOrganization",
         "@id": "https://polskiklubgorski.github.io/pkg-warszawa/#organization",
         "name": "Polski Klub Górski",
-        "alternateName": "PKG",
+        "alternateName": ["PKG", "Polski Klub Górski Warszawa"],
         "url": "https://polskiklubgorski.github.io/pkg-warszawa/",
         "logo": "https://polskiklubgorski.github.io/pkg-warszawa/img/logo-pkg.jpeg",
         "image": "https://polskiklubgorski.github.io/pkg-warszawa/img/hero.jpg",
         "foundingDate": "1957-12-14",
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Warszawa, Polska"
+        },
+        "founder": [
+          {"@type": "Person", "name": "Tadeusz Jacobi"},
+          {"@type": "Person", "name": "Halina Barańska"},
+          {"@type": "Person", "name": "Tadeusz Banaszczyk"},
+          {"@type": "Person", "name": "Krzysztof Eychler"},
+          {"@type": "Person", "name": "Maria Niedziałkowska"}
+        ],
         "email": "polskiklubgorski@gmail.com",
         "sport": ["Alpinizm", "Himalaizm", "Turystyka wysokogórska", "Narciarstwo wysokogórskie"],
+        "knowsAbout": ["Himalaizm", "Kangbaczen", "Kangczendzonga", "Maszerbrum", "Polski Rekord Wysokości", "Alpinizm"],
         "sameAs": [
           "https://www.facebook.com/polskiklubgorski"
         ],
@@ -175,43 +192,44 @@
   </style>
 </head>
 
-<body id="top" class="antialiased selection:bg-forest/15 selection:text-forest flex flex-col min-h-screen">
+<body id="top" class="antialiased selection:bg-forest/15 selection:text-forest flex flex-col min-h-screen overflow-x-clip">
 
   <!-- ===================================================================== -->
   <!-- 1. HERO / ZDJĘCIE TYTUŁOWE                                             -->
   <!-- ===================================================================== -->
   <header
-    class="relative w-full min-h-[420px] md:min-h-[540px] lg:min-h-[640px] bg-slateDark overflow-hidden flex flex-col justify-end">
+    class="relative w-full min-h-[340px] sm:min-h-[440px] md:min-h-[540px] lg:min-h-[640px] bg-slateDark overflow-hidden flex flex-col justify-end">
     <!-- ZDJĘCIE GŁÓWNE: wrzuć plik hero.jpg do folderu img/ -->
     <img src="img/hero.jpg" alt="Polski Klub Górski – panorama wysokogórska"
+      loading="eager" fetchpriority="high"
       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=2000&q=80';"
       class="absolute inset-0 w-full h-full object-cover object-[center_45%]" />
 
     <!-- Subtelny gradient wyłącznie przy dolnej krawędzi, aby nie zasłaniać szczytów -->
     <div
-      class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-slateDark/90 via-slateDark/45 to-transparent pointer-events-none">
+      class="absolute inset-x-0 bottom-0 h-44 sm:h-48 bg-gradient-to-t from-slateDark/90 via-slateDark/45 to-transparent pointer-events-none">
     </div>
 
     <!-- Lewy dolny róg: Okrągłe logo PKG (Dziewięćsił) + nazwa klubu -->
-    <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-7 md:pb-10 pt-24">
-      <div class="flex items-center gap-4 md:gap-5 max-w-2xl">
+    <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-9 sm:pb-10 pt-20 sm:pt-24">
+      <div class="flex items-center gap-3.5 sm:gap-4 md:gap-5 max-w-2xl">
         <a href="#aktualnosci" onclick="switchTab('aktualnosci', false)" aria-label="Polski Klub Górski – strona główna"
-          class="shrink-0 rounded-full focus:outline-none focus:ring-2 focus:ring-white">
+          class="shrink-0 rounded-2xl focus:outline-none focus:ring-2 focus:ring-white">
           <img src="img/logo-pkg.jpeg?v=2" alt="Logo Polskiego Klubu Górskiego – dziewięćsił"
             onerror="handleLogoError(this)"
-            class="h-16 w-16 md:h-20 md:w-20 rounded-2xl bg-white p-1.5 shadow-lg object-contain scale-110 border border-white/80" />
+            class="h-14 w-14 sm:h-16 sm:w-16 md:h-20 md:w-20 rounded-2xl bg-white p-1.5 shadow-lg object-contain scale-105 sm:scale-110 border border-white/80" />
         </a>
-        <div class="text-white drop-shadow-sm">
+        <div class="text-white drop-shadow-sm min-w-0">
           <h1 class="text-2xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight leading-tight">
             Polski Klub Górski
           </h1>
-          <p class="mt-1 text-xs sm:text-sm uppercase tracking-[0.2em] text-slate-100 font-medium">
-            ROK ZAŁOŻENIA 1957 <span class="text-amber-300 mx-1.5">&bull;</span> WARSZAWA
+          <p class="mt-1 text-[11px] sm:text-sm uppercase tracking-[0.12em] sm:tracking-[0.2em] text-slate-100 font-medium">
+            ROK ZAŁOŻENIA 1957 <span class="text-amber-300 mx-1 sm:mx-1.5">&bull;</span> WARSZAWA
           </p>
         </div>
       </div>
     </div>
-    <p class="absolute bottom-2.5 right-4 z-10 text-[11px] text-white/80 drop-shadow">
+    <p class="absolute bottom-2 right-3 sm:bottom-2.5 sm:right-4 z-10 text-[10px] sm:text-[11px] text-white/80 drop-shadow">
       fot. Wojciech Lewandowski
     </p>
   </header>
@@ -224,25 +242,25 @@
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between gap-2 sm:gap-4 h-16">
         <!-- Poziomy pasek podstron (przewijany płynnie na telefonach) -->
-        <div class="flex items-center gap-1 sm:gap-1.5 overflow-x-auto no-scrollbar py-1" role="tablist"
+        <div id="mainTablist" class="flex items-center gap-1 sm:gap-1.5 overflow-x-auto no-scrollbar py-1 min-w-0 flex-1" role="tablist"
           aria-label="Podstrony klubu">
           <button data-tab="aktualnosci" type="button"
-            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            class="nav-tab shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
             role="tab">Aktualności</button>
           <button data-tab="o-nas" type="button"
-            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            class="nav-tab shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
             role="tab">O nas</button>
           <button data-tab="kalendarium" type="button"
-            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            class="nav-tab shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
             role="tab">Kalendarium</button>
           <button data-tab="czlonkowie" type="button"
-            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            class="nav-tab shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
             role="tab">Członkowie</button>
           <button data-tab="archiwum" type="button"
-            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            class="nav-tab shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
             role="tab">Archiwum i Wspomnienia</button>
           <button data-tab="galeria" type="button"
-            class="nav-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+            class="nav-tab shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
             role="tab">Galeria</button>
         </div>
 
@@ -290,7 +308,46 @@
       </div>
 
       <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- Generowane dynamicznie przez JavaScript -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-3">
+              <span class="px-2.5 py-1 rounded-full bg-forest/10 text-forest font-semibold">Wydarzenie</span>
+              <span class="text-slate-500">Zapowiedź prelekcji</span>
+            </div>
+            <h3 class="text-xl font-bold text-slateDark leading-snug mb-2.5">Kangbaczen od strony lodowca Yalung — wspomnienie wyprawy Himalaje ’74</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">Zapraszamy na klubową prelekcję poświęconą historycznemu pierwszemu wejściu na dziewiczy Kangbaczen (7902 m). Pokażemy archiwalne fotografie masywu Kangczendzongi z 1974 roku.</p>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+            <button type="button" onclick="openNewsModal('news-1')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-slateDark transition-colors">Czytaj więcej &rarr;</button>
+          </div>
+        </article>
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-3">
+              <span class="px-2.5 py-1 rounded-full bg-forest/10 text-forest font-semibold">Ogłoszenie</span>
+              <span class="text-slate-500">Archiwum PKG</span>
+            </div>
+            <h3 class="text-xl font-bold text-slateDark leading-snug mb-2.5">Budowa cyfrowego archiwum historycznych tekstów klubowych</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">Rozpoczęliśmy porządkowanie i cyfryzację historycznych Komunikatów, opracowań oraz tekstów z klubowych jednodniówek „Dziewięćsił”, aby ocalić dorobek pokoleń PKG.</p>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+            <button type="button" onclick="openNewsModal('news-2')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-slateDark transition-colors">Czytaj więcej &rarr;</button>
+          </div>
+        </article>
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-3">
+              <span class="px-2.5 py-1 rounded-full bg-blue-50 text-[#1877F2] font-semibold">Facebook</span>
+              <span class="text-slate-500">Działalność bieżąca</span>
+            </div>
+            <h3 class="text-xl font-bold text-slateDark leading-snug mb-2.5">Bieżące relacje z wyjść i wydarzeń na profilu PKG na Facebooku</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">Aktualne fotorelacje z klubowych wędrówek, wyjazdów wspinaczkowych oraz szybkie komunikaty organizacyjne publikujemy na naszym oficjalnym profilu na Facebooku.</p>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+            <button type="button" onclick="openNewsModal('news-3')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-slateDark transition-colors">Czytaj więcej &rarr;</button>
+            <a href="https://www.facebook.com/polskiklubgorski" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1877F2] hover:bg-[#1665D8] text-white text-xs font-semibold transition-colors">Przejdź na Facebook &nearr;</a>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -441,31 +498,28 @@
         <span class="text-xs font-semibold uppercase tracking-widest text-goldAccent">1957 – 2008 · Kronika i Zestawienia</span>
         <h2 id="heading-kalendarium" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Kalendarium klubowych dziejów</h2>
         <p class="text-sm text-slate-600 mt-2">Kronika opracowana na podstawie klubowych Komunikatów Polskiego Klubu Górskiego (1957–2008) oraz zestawienia polskich pierwszych wejść i rekordów wysokości (oprac. Wojciech Brański).</p>
-        <div class="flex flex-wrap gap-2 mt-3"><a href="docs/kalendarium-pkg.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-forest/10 hover:bg-forest hover:text-white text-forest text-xs font-semibold transition-colors">PDF: Kalendarium (22 str.)</a>
-          <a href="docs/najwyzsze-szczyty-polakow.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-forest/10 hover:bg-forest hover:text-white text-forest text-xs font-semibold transition-colors">PDF: Najwyższe szczyty Polaków</a>
-          <a href="docs/polski-rekord-wysokosci.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-forest/10 hover:bg-forest hover:text-white text-forest text-xs font-semibold transition-colors">PDF: Polski Rekord Wysokości</a></div>
       </div>
 
-      <!-- Przełącznik głównego widoku w ramach Kalendarium -->
-      <div class="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-slate-100 border border-slate-200 mb-6" role="group" aria-label="Widok w zakładce Kalendarium">
-        <button data-kalview="kronika" type="button" class="kal-view-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all whitespace-nowrap">Kronika 1957–2008</button>
-        <button data-kalview="pierwsze" type="button" class="kal-view-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all whitespace-nowrap">Najwyższe szczyty Polaków (TOP 15)</button>
-        <button data-kalview="rekordy" type="button" class="kal-view-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all whitespace-nowrap">Polski Rekord Wysokości</button>
+      <!-- Przełącznik głównego widoku (nadrzędna nawigacja — mocny ciemnozielony akcent aktywnego widoku) -->
+      <div class="grid grid-cols-1 sm:inline-flex sm:flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-slate-200/75 border border-slate-200 mb-6 w-full sm:w-auto" role="group" aria-label="Widok w zakładce Kalendarium">
+        <button data-kalview="kronika" type="button" class="kal-view-btn px-4 py-2.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-center">Kronika 1957–2008</button>
+        <button data-kalview="pierwsze" type="button" class="kal-view-btn px-4 py-2.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-center">Najwyższe szczyty Polaków (TOP 15)</button>
+        <button data-kalview="rekordy" type="button" class="kal-view-btn px-4 py-2.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-center">Polski Rekord Wysokości</button>
       </div>
 
       <!-- ==================== WIDOK 1: KRONIKA 1957–2008 ==================== -->
       <div id="kal-view-kronika">
-        <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm mb-6 space-y-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm mb-5 space-y-4">
           <!-- Wiersz 1: Okres + Wyszukiwarka -->
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
             <div class="flex flex-col sm:flex-row sm:items-center gap-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 shrink-0">Okres:</span>
-              <div id="decadeFilters" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" role="group" aria-label="Filtruj kalendarium według dekad">
-                <button data-decade="all" type="button" class="decade-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">Wszystkie lata</button>
-                <button data-decade="1957-1969" type="button" class="decade-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1957–1969</button>
-                <button data-decade="1970-1979" type="button" class="decade-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1970–1979</button>
-                <button data-decade="1980-1989" type="button" class="decade-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1980–1989</button>
-                <button data-decade="1990-2008" type="button" class="decade-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">1990–2008</button>
+              <div id="decadeFilters" class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filtruj kalendarium według dekad">
+                <button data-decade="all" type="button" class="decade-btn px-3 py-1.5 rounded-full text-xs sm:text-sm transition-colors whitespace-nowrap">Wszystkie lata</button>
+                <button data-decade="1957-1969" type="button" class="decade-btn px-3 py-1.5 rounded-full text-xs sm:text-sm transition-colors whitespace-nowrap">1957–1969</button>
+                <button data-decade="1970-1979" type="button" class="decade-btn px-3 py-1.5 rounded-full text-xs sm:text-sm transition-colors whitespace-nowrap">1970–1979</button>
+                <button data-decade="1980-1989" type="button" class="decade-btn px-3 py-1.5 rounded-full text-xs sm:text-sm transition-colors whitespace-nowrap">1980–1989</button>
+                <button data-decade="1990-2008" type="button" class="decade-btn px-3 py-1.5 rounded-full text-xs sm:text-sm transition-colors whitespace-nowrap">1990–2008</button>
               </div>
             </div>
 
@@ -477,44 +531,36 @@
             </div>
           </div>
 
-          <!-- Wiersz 2: Filtry tematyczne -->
+          <!-- Wiersz 2: Filtry tematyczne (spokojniejszy akcent podrzędny) -->
           <div class="pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-start gap-2">
             <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 shrink-0 sm:pt-1.5">Tematyka:</span>
             <div id="topicFilters" class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filtruj kalendarium według tematyki">
-              <button data-topic="all" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs font-medium transition-colors whitespace-nowrap">Wszystkie tematy</button>
-              <button data-topic="rekordy" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs font-medium transition-colors whitespace-nowrap">Rekordy i pierwsze wejścia</button>
-              <button data-topic="wyprawy" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs font-medium transition-colors whitespace-nowrap">Wyprawy wysokogórskie</button>
-              <button data-topic="europa" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs font-medium transition-colors whitespace-nowrap">Kaukaz i Europa</button>
-              <button data-topic="kultura" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs font-medium transition-colors whitespace-nowrap">Kultura, filmy i książki</button>
-              <button data-topic="klub" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs font-medium transition-colors whitespace-nowrap">Życie klubu i władze</button>
-              <button data-topic="memoriam" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs font-medium transition-colors whitespace-nowrap">Pamięci kolegów</button>
+              <button data-topic="all" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs transition-colors whitespace-nowrap">Wszystkie tematy</button>
+              <button data-topic="rekordy" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs transition-colors whitespace-nowrap">Największe osiągnięcia</button>
+              <button data-topic="wyprawy" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs transition-colors whitespace-nowrap">Wyprawy wysokogórskie</button>
+              <button data-topic="europa" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs transition-colors whitespace-nowrap">Kaukaz i Europa</button>
+              <button data-topic="kultura" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs transition-colors whitespace-nowrap">Kultura, filmy i książki</button>
+              <button data-topic="klub" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs transition-colors whitespace-nowrap">Życie klubu i władze</button>
+              <button data-topic="memoriam" type="button" class="topic-btn px-3 py-1.5 rounded-full text-xs transition-colors whitespace-nowrap">Pamięci kolegów</button>
             </div>
           </div>
-
-          <!-- Wiersz 3: Szybkie tagi regionów i haseł -->
-          <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center gap-1.5 text-xs">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mr-1">Szybkie hasła:</span>
-            <button data-quick="Himalaje" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Himalaje</button>
-            <button data-quick="Kaukaz" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Kaukaz</button>
-            <button data-quick="Pamir" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Pamir</button>
-            <button data-quick="Karakorum" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Karakorum</button>
-            <button data-quick="Andy" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Andy</button>
-            <button data-quick="Alaska" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Alaska</button>
-            <button data-quick="Alpy" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Alpy</button>
-            <button data-quick="kobiety" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Kobiety w PKG</button>
-            <button data-quick="narciar" type="button" class="quick-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-forest hover:text-white text-slate-600 transition-colors">Narciarstwo</button>
-          </div>
         </div>
 
-        <!-- Licznik wyników + przycisk resetu -->
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-          <p id="kalendariumCount" class="text-xs text-slate-500"></p>
-          <button id="resetKalFiltersBtn" type="button" class="hidden text-xs font-semibold text-forest hover:underline">Wyczyść aktywne filtry</button>
+        <!-- Pasek statusu wyników + bardzo dobrze widoczny przycisk "Anuluj filtry" -->
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5 min-h-[32px]">
+          <p id="kalendariumCount" class="text-xs sm:text-sm text-slate-600 font-medium"></p>
+          <button id="resetKalFiltersBtn" type="button"
+            class="hidden items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-300 text-xs font-semibold shadow-sm transition-colors cursor-pointer">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+            <span>Anuluj filtry</span>
+          </button>
         </div>
 
-        <!-- Kontekstowy skrót do tabel, gdy wybrano filtr "Rekordy i pierwsze wejścia" -->
+        <!-- Kontekstowy skrót do tabel, gdy wybrano "Największe osiągnięcia" -->
         <div id="kalRecordsShortcut" class="hidden mb-5 bg-emerald-50/80 border border-forest/20 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <p class="text-xs sm:text-sm text-slate-700"><strong class="text-slateDark">Chcesz zobaczyć pełne zestawienia tabelaryczne?</strong> Przełącz się na oficjalne tabele polskich pierwszych wejść oraz rekordów wysokości.</p>
+          <p class="text-xs sm:text-sm text-slate-700"><strong class="text-slateDark">Szukasz pełnych zestawień w formie tabeli?</strong> Przełącz się na oficjalne listy polskich pierwszych wejść i rekordów wysokości.</p>
           <div class="flex flex-wrap gap-2 shrink-0">
             <button type="button" onclick="switchKalView('pierwsze')" class="px-3 py-1.5 rounded-lg bg-forest text-white text-xs font-semibold hover:bg-forestHover transition-colors">TOP 15 pierwszych wejść</button>
             <button type="button" onclick="switchKalView('rekordy')" class="px-3 py-1.5 rounded-lg bg-white text-forest border border-forest/30 text-xs font-semibold hover:bg-slate-50 transition-colors">Rekordy wysokości</button>
@@ -522,15 +568,15 @@
         </div>
 
         <!-- Oś czasu -->
-        <div id="timelineContainer" class="relative border-l-2 border-slate-200 ml-3 sm:ml-6 space-y-5 pb-4">
+        <div id="timelineContainer" class="relative border-l-2 border-slate-200 ml-2 sm:ml-6 space-y-4 sm:space-y-5 pb-4">
           <!-- Generowane dynamicznie przez JavaScript -->
         </div>
       </div>
 
       <!-- Wspólna wyszukiwarka i legenda dla widoków tabelarycznych -->
-      <div id="kal-tables-toolbar" class="hidden mb-6 space-y-4">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
-          <div class="flex flex-wrap items-center gap-4 text-xs text-slate-600">
+      <div id="kal-tables-toolbar" class="hidden mb-6 space-y-3">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-600">
             <span class="inline-flex items-center gap-2 font-medium text-slateDark">
               <span class="px-2 py-0.5 rounded bg-forest/15 text-forest font-bold">PKG</span> Wyprawa lub zespół Polskiego Klubu Górskiego
             </span>
@@ -538,11 +584,17 @@
               <strong class="text-slateDark font-bold">Pogrubiona nazwa szczytu</strong> — pierwsze wejście (szczyt dziewiczy)
             </span>
           </div>
-          <div class="relative w-full sm:w-64 shrink-0">
-            <input id="recordsSearch" type="search" placeholder="Szukaj szczytu, nazwiska lub roku..." class="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-300 bg-stoneWarm text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest focus:border-forest" />
-            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
-            </svg>
+          <div class="flex items-center gap-2 w-full md:w-auto shrink-0">
+            <div class="relative flex-1 md:w-64">
+              <input id="recordsSearch" type="search" placeholder="Szukaj szczytu, nazwiska lub roku..." class="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-300 bg-stoneWarm text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest focus:border-forest" />
+              <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z" />
+              </svg>
+            </div>
+            <button id="resetRecSearchBtn" type="button"
+              class="hidden items-center gap-1 px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-300 text-xs font-semibold whitespace-nowrap transition-colors">
+              &times; Wyczyść
+            </button>
           </div>
         </div>
       </div>
@@ -563,37 +615,38 @@
         </div>
 
         <div>
-          <h3 class="text-2xl font-bold text-slateDark mb-3">Najwyższe szczyty zdobyte przez Polaków (pierwsze wejścia)</h3>
+          <h3 class="text-xl sm:text-2xl font-bold text-slateDark mb-2">Najwyższe szczyty zdobyte przez Polaków (pierwsze wejścia)</h3>
+          <p class="sm:hidden text-[11px] text-slate-500 mb-2 flex items-center gap-1.5"><span aria-hidden="true">&harr;</span> Przesuń tabelę w bok, aby zobaczyć wszystkie kolumny</p>
           <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
             <div class="overflow-x-auto">
-              <table class="w-full text-left border-collapse text-sm">
+              <table class="w-full min-w-[680px] text-left border-collapse text-xs sm:text-sm">
                 <thead>
-                  <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
-                    <th class="py-3.5 px-4 font-semibold">Lp.</th>
-                    <th class="py-3.5 px-4 font-semibold">Szczyt</th>
-                    <th class="py-3.5 px-4 font-semibold">Pasmo</th>
-                    <th class="py-3.5 px-4 font-semibold">Wysokość (m)</th>
-                    <th class="py-3.5 px-4 font-semibold">Rok</th>
-                    <th class="py-3.5 px-4 font-semibold">Zdobywcy</th>
-                    <th class="py-3.5 px-4 font-semibold">Kierownik / Organizator</th>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-[11px] sm:text-xs uppercase tracking-wider text-slate-500">
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Lp.</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Szczyt</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Pasmo</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Wysokość (m)</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Rok</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Zdobywcy</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Kierownik / Organizator</th>
                   </tr>
                 </thead>
                 <tbody id="recordsFirstAscentsBody" class="divide-y divide-slate-100">
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">1.</td><td class="py-3 px-4 text-slateDark font-bold">Kangczendzonga Środkowa<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Kangczendzonga Himal</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8482</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1978</td><td class="py-3 px-4 text-slate-700">Wojciech Brański, Zygmunt Andrzej Heinrich, Kazimierz Waldemar Olech</td><td class="py-3 px-4 text-slate-600 text-xs">P. Młotecki<br /><span class="font-semibold text-slateDark">PKG / PZA</span></td></tr>
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">2.</td><td class="py-3 px-4 text-slateDark font-bold">Kangczendzonga Południowa<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Kangczendzonga Himal</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8476</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1978</td><td class="py-3 px-4 text-slate-700">Eugeniusz Chrobak, Wojciech Wróż</td><td class="py-3 px-4 text-slate-600 text-xs">P. Młotecki<br /><span class="font-semibold text-slateDark">PKG / PZA</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">3.</td><td class="py-3 px-4 text-slateDark font-bold">Falczan Tengri (Broad Peak) Środkowy</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Baltoro Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8016</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-3 px-4 text-slate-700">K. Głazek, M. Kęsicki, J. Kuliś, B. Nowaczyk, A. Sikorski</td><td class="py-3 px-4 text-slate-600 text-xs">J. Fereński<br /><span class="font-semibold text-slateDark">KWWr / PZA</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">4.</td><td class="py-3 px-4 text-slateDark font-bold">Gaszerbrum III</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Baltoro Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7952</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-3 px-4 text-slate-700">A. Chadwick-Onyszkiewicz, J. Onyszkiewicz, W. Rutkiewicz, K. Zdzitowiecki</td><td class="py-3 px-4 text-slate-600 text-xs">W. Rutkiewicz<br /><span class="font-semibold text-slateDark">KWW / PZA</span></td></tr>
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">5.</td><td class="py-3 px-4 text-slateDark font-bold">Kangbaczen<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Kangczendzonga Himal</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7902</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1974</td><td class="py-3 px-4 text-slate-700">Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Kazimierz Waldemar Olech, Zbigniew Rubinowski</td><td class="py-3 px-4 text-slate-600 text-xs">P. Młotecki<br /><span class="font-semibold text-slateDark">PKG</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">6.</td><td class="py-3 px-4 text-slateDark font-bold">Kunjang Czhisz</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Hispar Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7852</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1971</td><td class="py-3 px-4 text-slate-700">Zygmunt Andrzej Heinrich, J. Stryczyński, R. Szafirski, A. Zawada</td><td class="py-3 px-4 text-slate-600 text-xs">A. Zawada<br /><span class="font-semibold text-slateDark">KW</span></td></tr>
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">7.</td><td class="py-3 px-4 text-slateDark font-bold">Maszerbrum Płd.-Zach.<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Maszerbrum (pasmo)</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7806</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1981</td><td class="py-3 px-4 text-slate-700">Zygmunt Andrzej Heinrich, Marek Malatyński, Przemysław Nowacki</td><td class="py-3 px-4 text-slate-600 text-xs">P. Młotecki<br /><span class="font-semibold text-slateDark">PKG</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">8.</td><td class="py-3 px-4 text-slateDark font-bold">Gaszerbrum II Wschodni</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Baltoro Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7772</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1983</td><td class="py-3 px-4 text-slate-700">J. Kukuczka, W. Kurtyka</td><td class="py-3 px-4 text-slate-600 text-xs">W. Kurtyka<br /><span class="font-semibold text-slateDark">PZA</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">9.</td><td class="py-3 px-4 text-slateDark font-bold">Disteghil Wschodni</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Hispar Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7696</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1980</td><td class="py-3 px-4 text-slate-700">A. Bieluń, J. Gronczewski, R. Kowalewski, T. Piotrowski, J. Tillak</td><td class="py-3 px-4 text-slate-600 text-xs">R. Kowalewski<br /><span class="font-semibold text-slateDark">Speleoklub Morski Gdynia</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">10.</td><td class="py-3 px-4 text-slateDark font-bold">Szispare</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Batura Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7611</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1974</td><td class="py-3 px-4 text-slate-700">B. Bleicher, L. Cichy, M. Grochowski, J. Holnicki-Szulc, A. Młynarczyk, H. Oberhofer, J. Poręba</td><td class="py-3 px-4 text-slate-600 text-xs">J. Kurczab<br /><span class="font-semibold text-slateDark">AKA / PZA / DA</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">11.</td><td class="py-3 px-4 text-slateDark font-bold">Jazghil Dome Płd.</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Hispar Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7559</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1980</td><td class="py-3 px-4 text-slate-700">A. Bieluń, J. Gronczewski, R. Kowalewski, T. Piotrowski, J. Tillak</td><td class="py-3 px-4 text-slate-600 text-xs">R. Kowalewski<br /><span class="font-semibold text-slateDark">Speleoklub Morski Gdynia</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">12.</td><td class="py-3 px-4 text-slateDark font-bold">Batura V</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Batura Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7531</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1983</td><td class="py-3 px-4 text-slate-700">Zygmunt Andrzej Heinrich, P. Mularz, V. Stallbohm</td><td class="py-3 px-4 text-slate-600 text-xs">W. Wisz<br /><span class="font-semibold text-slateDark">KKKr</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">13.</td><td class="py-3 px-4 text-slateDark font-bold">Nanda Devi Wsch.</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Nanda Devi</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7434</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1939</td><td class="py-3 px-4 text-slate-700">J. Bujak, J. Klarner</td><td class="py-3 px-4 text-slate-600 text-xs">A. Karpiński<br /><span class="font-semibold text-slateDark">KW PTT</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">14.</td><td class="py-3 px-4 text-slateDark font-bold">Ghenta Pik</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Batura Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7090</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1974</td><td class="py-3 px-4 text-slate-700">J. Kurczab</td><td class="py-3 px-4 text-slate-600 text-xs">J. Kurczab<br /><span class="font-semibold text-slateDark">AKA / PZA / DA</span></td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">15.</td><td class="py-3 px-4 text-slateDark font-bold">Malubiting Północny</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Hispar Mustagh</td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">6843</td><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1969</td><td class="py-3 px-4 text-slate-700">Zygmunt Andrzej Heinrich, A. Kuś, R. Szafirski</td><td class="py-3 px-4 text-slate-600 text-xs">R. Szafirski<br /><span class="font-semibold text-slateDark">ZG KW</span></td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">1.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Kangczendzonga Środkowa<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Kangczendzonga Himal</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8482</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1978</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Wojciech Brański, Zygmunt Andrzej Heinrich, Kazimierz Waldemar Olech</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">P. Młotecki<br /><span class="font-semibold text-slateDark">PKG / PZA</span></td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">2.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Kangczendzonga Południowa<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Kangczendzonga Himal</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8476</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1978</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Eugeniusz Chrobak, Wojciech Wróż</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">P. Młotecki<br /><span class="font-semibold text-slateDark">PKG / PZA</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">3.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Falczan Tengri (Broad Peak) Środkowy</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Baltoro Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8016</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">K. Głazek, M. Kęsicki, J. Kuliś, B. Nowaczyk, A. Sikorski</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">J. Fereński<br /><span class="font-semibold text-slateDark">KWWr / PZA</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">4.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Gaszerbrum III</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Baltoro Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7952</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">A. Chadwick-Onyszkiewicz, J. Onyszkiewicz, W. Rutkiewicz, K. Zdzitowiecki</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">W. Rutkiewicz<br /><span class="font-semibold text-slateDark">KWW / PZA</span></td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">5.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Kangbaczen<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Kangczendzonga Himal</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7902</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1974</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Kazimierz Waldemar Olech, Zbigniew Rubinowski</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">P. Młotecki<br /><span class="font-semibold text-slateDark">PKG</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">6.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Kunjang Czhisz</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Hispar Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7852</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1971</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Zygmunt Andrzej Heinrich, J. Stryczyński, R. Szafirski, A. Zawada</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">A. Zawada<br /><span class="font-semibold text-slateDark">KW</span></td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">7.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Maszerbrum Płd.-Zach.<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Maszerbrum (pasmo)</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7806</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1981</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Zygmunt Andrzej Heinrich, Marek Malatyński, Przemysław Nowacki</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">P. Młotecki<br /><span class="font-semibold text-slateDark">PKG</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">8.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Gaszerbrum II Wschodni</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Baltoro Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7772</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1983</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">J. Kukuczka, W. Kurtyka</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">W. Kurtyka<br /><span class="font-semibold text-slateDark">PZA</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">9.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Disteghil Wschodni</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Hispar Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7696</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1980</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">A. Bieluń, J. Gronczewski, R. Kowalewski, T. Piotrowski, J. Tillak</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">R. Kowalewski<br /><span class="font-semibold text-slateDark">Speleoklub Morski Gdynia</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">10.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Szispare</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Batura Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7611</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1974</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">B. Bleicher, L. Cichy, M. Grochowski, J. Holnicki-Szulc, A. Młynarczyk, H. Oberhofer, J. Poręba</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">J. Kurczab<br /><span class="font-semibold text-slateDark">AKA / PZA / DA</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">11.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Jazghil Dome Płd.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Hispar Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7559</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1980</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">A. Bieluń, J. Gronczewski, R. Kowalewski, T. Piotrowski, J. Tillak</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">R. Kowalewski<br /><span class="font-semibold text-slateDark">Speleoklub Morski Gdynia</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">12.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Batura V</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Batura Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7531</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1983</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Zygmunt Andrzej Heinrich, P. Mularz, V. Stallbohm</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">W. Wisz<br /><span class="font-semibold text-slateDark">KKKr</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">13.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Nanda Devi Wsch.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Nanda Devi</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7434</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1939</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">J. Bujak, J. Klarner</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">A. Karpiński<br /><span class="font-semibold text-slateDark">KW PTT</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">14.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Ghenta Pik</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Batura Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7090</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1974</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">J. Kurczab</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">J. Kurczab<br /><span class="font-semibold text-slateDark">AKA / PZA / DA</span></td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">15.</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">Malubiting Północny</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Hispar Mustagh</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">6843</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1969</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Zygmunt Andrzej Heinrich, A. Kuś, R. Szafirski</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">R. Szafirski<br /><span class="font-semibold text-slateDark">ZG KW</span></td></tr>
                 </tbody>
               </table>
             </div>
@@ -604,34 +657,35 @@
       <!-- ==================== WIDOK 3: POLSKI REKORD WYSOKOŚCI ==================== -->
       <div id="kal-view-rekordy" class="hidden space-y-10">
         <div>
-          <h3 class="text-2xl font-bold text-slateDark mb-3">Polski Rekord Wysokości (1818–1978)</h3>
+          <h3 class="text-xl sm:text-2xl font-bold text-slateDark mb-2">Polski Rekord Wysokości (1818–1978)</h3>
+          <p class="sm:hidden text-[11px] text-slate-500 mb-2 flex items-center gap-1.5"><span aria-hidden="true">&harr;</span> Przesuń tabelę w bok, aby zobaczyć wszystkie kolumny</p>
           <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
             <div class="overflow-x-auto">
-              <table class="w-full text-left border-collapse text-sm">
+              <table class="w-full min-w-[600px] text-left border-collapse text-xs sm:text-sm">
                 <thead>
-                  <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
-                    <th class="py-3.5 px-4 font-semibold">Rok</th>
-                    <th class="py-3.5 px-4 font-semibold">Nazwa szczytu</th>
-                    <th class="py-3.5 px-4 font-semibold">Wysokość (m)</th>
-                    <th class="py-3.5 px-4 font-semibold">Pasmo górskie</th>
-                    <th class="py-3.5 px-4 font-semibold">Uczestnicy wejścia</th>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-[11px] sm:text-xs uppercase tracking-wider text-slate-500">
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Rok</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Nazwa szczytu</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Wysokość (m)</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Pasmo górskie</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Uczestnicy wejścia</th>
                   </tr>
                 </thead>
                 <tbody id="recordsMenBody" class="divide-y divide-slate-100">
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1818</td><td class="py-3 px-4 text-slateDark"><span>Mont Blanc</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">4807</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Alpy</td><td class="py-3 px-4 text-slate-700">Antoni Malczewski</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1850</td><td class="py-3 px-4 text-slateDark"><span>Ararat</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5156</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Ararat</td><td class="py-3 px-4 text-slate-700">Józef Chodźko</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1852</td><td class="py-3 px-4 text-slateDark"><span>Demawend</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5670</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Elburs</td><td class="py-3 px-4 text-slate-700">Józef Czarnota</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1934</td><td class="py-3 px-4 text-slateDark"><strong class="font-bold text-slateDark">Mercedario</strong></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">6800</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Andy</td><td class="py-3 px-4 text-slate-700">Stanisław Daszyński, Adam Karpiński, Stefan Osiecki, Wiktor Ostrowski</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1934</td><td class="py-3 px-4 text-slateDark"><span>Aconcagua</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">6959</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Andy</td><td class="py-3 px-4 text-slate-700">Stefan Daszyński, Konstanty Narkiewicz-Jodko, Stefan Osiecki, Wiktor Ostrowski</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1939</td><td class="py-3 px-4 text-slateDark"><strong class="font-bold text-slateDark">Nanda Devi Wsch.</strong></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7434</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-3 px-4 text-slate-700">Jakub Bujak, Janusz Klarner</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1960</td><td class="py-3 px-4 text-slateDark"><span>Noszak¹</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7492</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Hindukusz</td><td class="py-3 px-4 text-slate-700">Krzysztof Berbeka, Stanisław Biel, Jerzy Krajski, Stanisław Kuliński, Jan Mostowski, Zbigniew Rubinowski, Stanisław Zierhoffer</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1971</td><td class="py-3 px-4 text-slateDark"><strong class="font-bold text-slateDark">Kunjang Czhisz</strong></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7852</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-3 px-4 text-slate-700">Zygmunt Andrzej Heinrich, Jan Stryczyński, Ryszard Szafirski, Andrzej Zawada</td></tr>
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1974</td><td class="py-3 px-4 text-slateDark"><strong class="font-bold text-slateDark">Kangbaczen</strong><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7902</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-3 px-4 text-slate-700">Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Kazimierz Waldemar Olech, Zbigniew Rubinowski</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-3 px-4 text-slateDark"><strong class="font-bold text-slateDark">Falczan Tengri² (Broad Peak Middle)</strong></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8016</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-3 px-4 text-slate-700">Kazimierz Głazek, Marek Kęsicki, Janusz Kuliś, Bohdan Nowaczyk, Andrzej Sikorski</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-3 px-4 text-slateDark"><span>Gaszerbrum II</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8035</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-3 px-4 text-slate-700">Leszek Cichy, Janusz Onyszkiewicz, Krzysztof Zdzitowiecki</td></tr>
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1978 (V)</td><td class="py-3 px-4 text-slateDark"><strong class="font-bold text-slateDark">Kangczendzonga Południowa</strong><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8476</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-3 px-4 text-slate-700">Eugeniusz Chrobak, Wojciech Wróż</td></tr>
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1978 (V)</td><td class="py-3 px-4 text-slateDark"><strong class="font-bold text-slateDark">Kangczendzonga Środkowa</strong><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8482</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-3 px-4 text-slate-700">Wojciech Brański, Zygmunt Andrzej Heinrich, Kazimierz Waldemar Olech</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1978 (X)</td><td class="py-3 px-4 text-slateDark"><span>Mount Everest</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8848</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-3 px-4 text-slate-700">Wanda Rutkiewicz</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1818</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Mont Blanc</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">4807</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Alpy</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Antoni Malczewski</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1850</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Ararat</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5156</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Ararat</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Józef Chodźko</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1852</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Demawend</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5670</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Elburs</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Józef Czarnota</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1934</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><strong class="font-bold text-slateDark">Mercedario</strong></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">6800</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Andy</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Stanisław Daszyński, Adam Karpiński, Stefan Osiecki, Wiktor Ostrowski</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1934</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Aconcagua</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">6959</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Andy</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Stefan Daszyński, Konstanty Narkiewicz-Jodko, Stefan Osiecki, Wiktor Ostrowski</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1939</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><strong class="font-bold text-slateDark">Nanda Devi Wsch.</strong></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7434</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Jakub Bujak, Janusz Klarner</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1960</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Noszak¹</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7492</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Hindukusz</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Krzysztof Berbeka, Stanisław Biel, Jerzy Krajski, Stanisław Kuliński, Jan Mostowski, Zbigniew Rubinowski, Stanisław Zierhoffer</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1971</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><strong class="font-bold text-slateDark">Kunjang Czhisz</strong></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7852</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Zygmunt Andrzej Heinrich, Jan Stryczyński, Ryszard Szafirski, Andrzej Zawada</td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1974</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><strong class="font-bold text-slateDark">Kangbaczen</strong><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7902</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Kazimierz Waldemar Olech, Zbigniew Rubinowski</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><strong class="font-bold text-slateDark">Falczan Tengri² (Broad Peak Middle)</strong></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8016</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Kazimierz Głazek, Marek Kęsicki, Janusz Kuliś, Bohdan Nowaczyk, Andrzej Sikorski</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Gaszerbrum II</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8035</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Leszek Cichy, Janusz Onyszkiewicz, Krzysztof Zdzitowiecki</td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1978 (V)</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><strong class="font-bold text-slateDark">Kangczendzonga Południowa</strong><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8476</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Eugeniusz Chrobak, Wojciech Wróż</td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1978 (V)</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><strong class="font-bold text-slateDark">Kangczendzonga Środkowa</strong><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8482</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Wojciech Brański, Zygmunt Andrzej Heinrich, Kazimierz Waldemar Olech</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1978 (X)</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Mount Everest</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8848</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Wanda Rutkiewicz</td></tr>
                 </tbody>
               </table>
             </div>
@@ -643,31 +697,32 @@
         </div>
 
         <div>
-          <h3 class="text-2xl font-bold text-slateDark mb-3">Polski Kobiecy Rekord Wysokości (1889–1978)</h3>
+          <h3 class="text-xl sm:text-2xl font-bold text-slateDark mb-2">Polski Kobiecy Rekord Wysokości (1889–1978)</h3>
+          <p class="sm:hidden text-[11px] text-slate-500 mb-2 flex items-center gap-1.5"><span aria-hidden="true">&harr;</span> Przesuń tabelę w bok, aby zobaczyć wszystkie kolumny</p>
           <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
             <div class="overflow-x-auto">
-              <table class="w-full text-left border-collapse text-sm">
+              <table class="w-full min-w-[600px] text-left border-collapse text-xs sm:text-sm">
                 <thead>
-                  <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
-                    <th class="py-3.5 px-4 font-semibold">Rok</th>
-                    <th class="py-3.5 px-4 font-semibold">Nazwa szczytu</th>
-                    <th class="py-3.5 px-4 font-semibold">Wysokość (m)</th>
-                    <th class="py-3.5 px-4 font-semibold">Pasmo górskie</th>
-                    <th class="py-3.5 px-4 font-semibold">Uczestniczki wejścia</th>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-[11px] sm:text-xs uppercase tracking-wider text-slate-500">
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Rok</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Nazwa szczytu</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Wysokość (m)</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Pasmo górskie</th>
+                    <th class="py-3 px-3 sm:px-4 font-semibold">Uczestniczki wejścia</th>
                   </tr>
                 </thead>
                 <tbody id="recordsWomenBody" class="divide-y divide-slate-100">
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1889</td><td class="py-3 px-4 text-slateDark"><span>Ararat</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5156</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Ararat</td><td class="py-3 px-4 text-slate-700">Julia Młokosiewiczówna (osiągnęła wys. ok. 5100 m)</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1914</td><td class="py-3 px-4 text-slateDark"><span>Grossvenediger</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">3674</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Alpy</td><td class="py-3 px-4 text-slate-700">Elżbieta Michalewska³</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1958</td><td class="py-3 px-4 text-slateDark"><span>Elbrus</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5633</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Kaukaz</td><td class="py-3 px-4 text-slate-700">Helena Hajdukiewicz, Bogna Skoczylasowa, Krystyna Sałyga, Zofia Siwak (Klauznicer)</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1966</td><td class="py-3 px-4 text-slateDark"><span>Kharposhte Yakhi</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5698</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Hindukusz</td><td class="py-3 px-4 text-slate-700">Ewa Śledziewska</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1966</td><td class="py-3 px-4 text-slateDark"><span>Aspe Safed</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">6607</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Hindukusz</td><td class="py-3 px-4 text-slate-700">Danuta Topczewska-Baranowska (do wys. ok. 6500 m)</td></tr>
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1970</td><td class="py-3 px-4 text-slateDark"><span>Pik Lenina</span><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7134</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Pamir</td><td class="py-3 px-4 text-slate-700">Zofia Szajuk-Pietraszek z ekipą PKG</td></tr>
-<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1972</td><td class="py-3 px-4 text-slateDark"><span>Pik Kommunizma</span><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7483</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Pamir</td><td class="py-3 px-4 text-slate-700">Anna Okopińska z ekipą PKG</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1972</td><td class="py-3 px-4 text-slateDark"><span>Noszak</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7492</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Hindukusz</td><td class="py-3 px-4 text-slate-700">Alison Chadwick-Onyszkiewicz, Ewa Czarniecka (Marczakowa), Wanda Rutkiewicz z ekipą Koła Warsz. KW</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-3 px-4 text-slateDark"><strong class="font-bold text-slateDark">Gaszerbrum III⁴</strong></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7952</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-3 px-4 text-slate-700">Alison Chadwick-Onyszkiewicz, Wanda Rutkiewicz z ekipą Koła Warszawskiego KW</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-3 px-4 text-slateDark"><span>Gaszerbrum II⁵</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8035</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-3 px-4 text-slate-700">Halina Krüger, Anna Okopińska</td></tr>
-<tr class=" hover:bg-slate-50 transition-colors"><td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">1978</td><td class="py-3 px-4 text-slateDark"><span>Mount Everest</span></td><td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8848</td><td class="py-3 px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-3 px-4 text-slate-700">Wanda Rutkiewicz z ekipą K. Herrligkoffera</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1889</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Ararat</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5156</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Ararat</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Julia Młokosiewiczówna (osiągnęła wys. ok. 5100 m)</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1914</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Grossvenediger</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">3674</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Alpy</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Elżbieta Michalewska³</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1958</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Elbrus</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5633</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Kaukaz</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Helena Hajdukiewicz, Bogna Skoczylasowa, Krystyna Sałyga, Zofia Siwak (Klauznicer)</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1966</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Kharposhte Yakhi</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">5698</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Hindukusz</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Ewa Śledziewska</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1966</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Aspe Safed</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">6607</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Hindukusz</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Danuta Topczewska-Baranowska (do wys. ok. 6500 m)</td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1970</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Pik Lenina</span><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7134</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Pamir</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Zofia Szajuk-Pietraszek z ekipą PKG</td></tr>
+<tr class="bg-emerald-50/70 hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1972</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Pik Kommunizma</span><span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7483</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Pamir</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Anna Okopińska z ekipą PKG</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1972</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Noszak</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7492</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Hindukusz</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Alison Chadwick-Onyszkiewicz, Ewa Czarniecka (Marczakowa), Wanda Rutkiewicz z ekipą Koła Warsz. KW</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><strong class="font-bold text-slateDark">Gaszerbrum III⁴</strong></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">7952</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Alison Chadwick-Onyszkiewicz, Wanda Rutkiewicz z ekipą Koła Warszawskiego KW</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1975</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Gaszerbrum II⁵</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8035</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Karakorum</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Halina Krüger, Anna Okopińska</td></tr>
+<tr class=" hover:bg-slate-50 transition-colors"><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">1978</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark"><span>Mount Everest</span></td><td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">8848</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">Himalaje</td><td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">Wanda Rutkiewicz z ekipą K. Herrligkoffera</td></tr>
                 </tbody>
               </table>
             </div>
@@ -706,7 +761,7 @@
 
       <!-- Filtry i szukajka -->
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
-        <div id="memberFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group"
+        <div id="memberFilters" class="flex flex-wrap items-center gap-2" role="group"
           aria-label="Filtruj listę członków">
           <button data-role="all" type="button"
             class="member-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Wszyscy</button>
@@ -808,7 +863,7 @@
           <h2 id="heading-galeria" class="text-3xl sm:text-4xl font-bold text-slateDark mt-1">Galeria: Ludzie i góry
           </h2>
         </div>
-        <div id="galleryFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+        <div id="galleryFilters" class="flex flex-wrap items-center gap-2">
           <button data-cat="all" type="button"
             class="gal-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">Wszystkie</button>
           <button data-cat="Himalaje i Wysokie Góry" type="button"
@@ -1042,7 +1097,7 @@
 
   <!-- Modal Wyszukiwarki Globalnej -->
   <div id="searchModal"
-    class="hidden fixed inset-0 z-50 bg-slateDark/65 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4"
+    class="hidden fixed inset-0 z-50 bg-slateDark/65 backdrop-blur-sm flex items-start justify-center pt-4 sm:pt-24 px-3 sm:px-4"
     role="dialog" aria-modal="true" aria-label="Wyszukiwarka strony">
     <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
       <div class="flex items-center px-4 py-3.5 border-b border-slate-200">
@@ -1062,7 +1117,7 @@
           </svg>
         </button>
       </div>
-      <div id="globalSearchResults" class="max-h-[60vh] overflow-y-auto p-3 space-y-1.5 text-sm">
+      <div id="globalSearchResults" class="max-h-[68vh] sm:max-h-[60vh] overflow-y-auto p-3 space-y-1.5 text-sm">
         <p class="text-slate-400 text-center py-8">Wpisz co najmniej 2 znaki, np. <em>Kangbaczen</em>,
           <em>Młotecki</em>, <em>Dziewięćsił</em> lub <em>1978</em>.</p>
       </div>
@@ -1093,14 +1148,14 @@
   <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-slateDark/95 flex items-center justify-center p-4"
     role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia w galerii">
     <button id="lightboxClose" type="button"
-      class="absolute top-4 right-4 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+      class="z-10 absolute top-3 right-3 sm:top-4 sm:right-4 p-2.5 rounded-full bg-slateDark/70 hover:bg-white/20 text-white transition-colors"
       aria-label="Zamknij podgląd">
       <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
       </svg>
     </button>
     <button id="lightboxPrev" type="button"
-      class="absolute left-3 sm:left-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+      class="z-10 absolute left-2 sm:left-6 p-2.5 sm:p-3 rounded-full bg-slateDark/70 hover:bg-white/20 text-white transition-colors"
       aria-label="Poprzednie zdjęcie">
       <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
@@ -1114,7 +1169,7 @@
       </div>
     </div>
     <button id="lightboxNext" type="button"
-      class="absolute right-3 sm:right-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+      class="z-10 absolute right-2 sm:right-6 p-2.5 sm:p-3 rounded-full bg-slateDark/70 hover:bg-white/20 text-white transition-colors"
       aria-label="Następne zdjęcie">
       <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -1124,7 +1179,7 @@
 
   <!-- Dyskretny pasek informacyjny o prywatności i cookies (bez ciasteczek śledzących) -->
   <div id="cookieBanner"
-    class="hidden fixed bottom-4 left-4 right-4 z-50 max-w-4xl mx-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-2xl border border-slate-200 px-5 py-4">
+    class="hidden fixed bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 z-50 max-w-4xl mx-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-2xl border border-slate-200 px-4 py-3.5 sm:px-5 sm:py-4">
     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
       <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
         <strong class="text-slateDark font-semibold">Informacja o prywatności:</strong>
@@ -1414,6 +1469,7 @@
       const activePanel = document.getElementById('tab-' + tabId);
       if (activePanel) activePanel.classList.remove('hidden');
 
+      const tablist = document.getElementById('mainTablist');
       document.querySelectorAll('.nav-tab').forEach(btn => {
         const isActive = btn.dataset.tab === tabId;
         btn.classList.toggle('bg-forest', isActive);
@@ -1422,6 +1478,10 @@
         btn.classList.toggle('text-slate-700', !isActive);
         btn.classList.toggle('hover:bg-slate-100', !isActive);
         btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        if (isActive && tablist) {
+          const targetLeft = btn.offsetLeft - (tablist.clientWidth / 2) + (btn.clientWidth / 2);
+          tablist.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+        }
       });
 
       if (tabTitles[tabId]) {
@@ -1467,7 +1527,7 @@
 
     const kalTopicNames = {
       'all': 'Wszystkie tematy',
-      'rekordy': 'Rekordy i pierwsze wejścia',
+      'rekordy': 'Największe osiągnięcia',
       'wyprawy': 'Wyprawy wysokogórskie',
       'europa': 'Kaukaz i Europa',
       'kultura': 'Kultura, filmy i książki',
@@ -1501,11 +1561,7 @@
 
     function matchesKalQuery(text, year, query) {
       if (!query) return true;
-      const full = (year + ' ' + text).toLowerCase();
-      if (query === 'kobiety') {
-        return /kobiec|polką|szajuk|okopińsk|barańska|niedziałkowska|abgarowicz|pietraszek|grajewska|miszczak|skowrońska|malinowska|dłużewska|sobolewsk|młoteck|ostrowska|czeczot|lendzion/.test(full);
-      }
-      return full.includes(query);
+      return (year + ' ' + text).toLowerCase().includes(query);
     }
 
     function switchKalView(viewId) {
@@ -1521,11 +1577,12 @@
 
       document.querySelectorAll('.kal-view-btn').forEach(btn => {
         const active = btn.dataset.kalview === viewId;
-        btn.classList.toggle('bg-white', active);
-        btn.classList.toggle('text-forest', active);
+        btn.classList.toggle('bg-forest', active);
+        btn.classList.toggle('text-white', active);
         btn.classList.toggle('shadow-sm', active);
-        btn.classList.toggle('text-slate-600', !active);
+        btn.classList.toggle('text-slate-700', !active);
         btn.classList.toggle('hover:text-slateDark', !active);
+        btn.classList.toggle('hover:bg-white/70', !active);
       });
     }
 
@@ -1548,28 +1605,20 @@
       document.querySelectorAll('.topic-btn').forEach(b => {
         const topic = b.dataset.topic;
         const active = topic === currentKalTopic;
-        b.classList.toggle('bg-forest', active);
-        b.classList.toggle('text-white', active);
-        b.classList.toggle('bg-stoneWarm', !active);
-        b.classList.toggle('text-slate-700', !active);
-        b.classList.toggle('border', !active);
-        b.classList.toggle('border-slate-200', !active);
-        b.classList.toggle('hover:border-forest/40', !active);
-        const cnt = counts[topic] || 0;
-        const badgeCls = active ? 'bg-white/20 text-white' : 'bg-slate-200/80 text-slate-600';
-        b.innerHTML = `${kalTopicNames[topic] || topic} <span class="ml-1 px-1.5 py-0.2 rounded-full text-[10px] font-semibold ${badgeCls}">${cnt}</span>`;
-      });
-    }
-
-    function updateQuickTagBtns() {
-      const searchEl = document.getElementById('kalendariumSearch');
-      const query = searchEl ? searchEl.value.trim().toLowerCase() : '';
-      document.querySelectorAll('.quick-tag-btn').forEach(b => {
-        const active = query && b.dataset.quick.toLowerCase() === query;
-        b.classList.toggle('bg-forest', active);
-        b.classList.toggle('text-white', active);
-        b.classList.toggle('bg-slate-100', !active);
+        b.classList.toggle('bg-emerald-100', active);
+        b.classList.toggle('text-forest', active);
+        b.classList.toggle('border', true);
+        b.classList.toggle('border-forest/30', active);
+        b.classList.toggle('font-semibold', active);
+        b.classList.toggle('bg-white', !active);
         b.classList.toggle('text-slate-600', !active);
+        b.classList.toggle('border-slate-200', !active);
+        b.classList.toggle('font-medium', !active);
+        b.classList.toggle('hover:border-forest/40', !active);
+        b.classList.toggle('hover:text-slateDark', !active);
+        const cnt = counts[topic] || 0;
+        const badgeCls = active ? 'bg-forest/15 text-forest' : 'bg-slate-100 text-slate-500';
+        b.innerHTML = `${kalTopicNames[topic] || topic} <span class="ml-1 px-1.5 py-0.2 rounded-full text-[10px] font-semibold ${badgeCls}">${cnt}</span>`;
       });
     }
 
@@ -1579,7 +1628,6 @@
       const searchEl = document.getElementById('kalendariumSearch');
       if (searchEl) searchEl.value = '';
       updateDecadeBtns();
-      updateQuickTagBtns();
       renderKalendarium();
     }
 
@@ -1587,11 +1635,13 @@
       const searchEl = document.getElementById('kalendariumSearch');
       const query = searchEl ? searchEl.value.trim().toLowerCase() : '';
       updateTopicBtns();
-      updateQuickTagBtns();
 
       const hasFilters = currentDecade !== 'all' || currentKalTopic !== 'all' || query.length > 0;
       const resetBtn = document.getElementById('resetKalFiltersBtn');
-      if (resetBtn) resetBtn.classList.toggle('hidden', !hasFilters);
+      if (resetBtn) {
+        resetBtn.classList.toggle('hidden', !hasFilters);
+        resetBtn.classList.toggle('inline-flex', hasFilters);
+      }
 
       const shortcutEl = document.getElementById('kalRecordsShortcut');
       if (shortcutEl) shortcutEl.classList.toggle('hidden', currentKalTopic !== 'rekordy');
@@ -1621,16 +1671,16 @@
 
       const container = document.getElementById('timelineContainer');
       if (!filteredYears.length) {
-        container.innerHTML = `<div class="pl-6 py-8 text-sm text-slate-500">Brak wydarzeń spełniających wybrane kryteria. <button type="button" onclick="resetKalFilters()" class="ml-1 text-forest font-semibold hover:underline">Wyczyść filtry</button></div>`;
+        container.innerHTML = `<div class="pl-5 sm:pl-6 py-8 text-sm text-slate-600 flex flex-wrap items-center gap-3"><span>Brak wydarzeń spełniających wybrane kryteria.</span><button type="button" onclick="resetKalFilters()" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-300 text-xs font-semibold transition-colors">&times; Anuluj filtry</button></div>`;
         return;
       }
 
       container.innerHTML = filteredYears.map(entry => `
-        <article class="relative pl-6 sm:pl-8">
+        <article class="relative pl-5 sm:pl-8">
           <span class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-white border-4 border-forest shadow-sm"></span>
-          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:border-forest/40 transition-colors">
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="text-xl font-bold text-forest">${entry.year}</h3>
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm hover:border-forest/40 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h3 class="text-lg sm:text-xl font-bold text-forest">${entry.year}</h3>
               ${currentKalTopic !== 'all' ? `<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-forest text-[11px] font-semibold">${kalTopicNames[currentKalTopic]}</span>` : ''}
             </div>
             <ul class="space-y-1.5 text-sm text-slate-700 leading-relaxed">
@@ -1704,18 +1754,23 @@
     function renderRecords() {
       const searchEl = document.getElementById('recordsSearch');
       const q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+      const resetRecBtn = document.getElementById('resetRecSearchBtn');
+      if (resetRecBtn) {
+        resetRecBtn.classList.toggle('hidden', !q);
+        resetRecBtn.classList.toggle('inline-flex', !!q);
+      }
       const matchText = (obj) => !q || Object.values(obj).join(' ').toLowerCase().includes(q);
 
       const buildRow = r => `
         <tr class="${r.pkg ? 'bg-emerald-50/70' : ''} hover:bg-slate-50 transition-colors">
-          <td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">${r.year}</td>
-          <td class="py-3 px-4 text-slateDark">
+          <td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">${r.year}</td>
+          <td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark">
             ${r.virgin ? `<strong class="font-bold text-slateDark">${r.peak}</strong>` : `<span>${r.peak}</span>`}
             ${r.pkg ? '<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span>' : ''}
           </td>
-          <td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">${r.height}</td>
-          <td class="py-3 px-4 text-slate-600 whitespace-nowrap">${r.range}</td>
-          <td class="py-3 px-4 text-slate-700">${r.team}</td>
+          <td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">${r.height}</td>
+          <td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">${r.range}</td>
+          <td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">${r.team}</td>
         </tr>
       `;
 
@@ -1726,16 +1781,16 @@
       if (faBody) {
         faBody.innerHTML = faFiltered.length ? faFiltered.map(r => `
           <tr class="${r.pkg ? 'bg-emerald-50/70' : ''} hover:bg-slate-50 transition-colors">
-            <td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">${r.rank}.</td>
-            <td class="py-3 px-4 text-slateDark font-bold">
+            <td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slate-500 whitespace-nowrap">${r.rank}.</td>
+            <td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slateDark font-bold">
               ${r.peak}
               ${r.pkg ? '<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span>' : ''}
             </td>
-            <td class="py-3 px-4 text-slate-600 whitespace-nowrap">${r.range}</td>
-            <td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">${r.height}</td>
-            <td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">${r.year}</td>
-            <td class="py-3 px-4 text-slate-700">${r.team}</td>
-            <td class="py-3 px-4 text-slate-600 text-xs">${r.leader}<br /><span class="font-semibold text-slateDark">${r.org}</span></td>
+            <td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 whitespace-nowrap">${r.range}</td>
+            <td class="py-2.5 sm:py-3 px-3 sm:px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">${r.height}</td>
+            <td class="py-2.5 sm:py-3 px-3 sm:px-4 font-semibold text-slateDark whitespace-nowrap">${r.year}</td>
+            <td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-700">${r.team}</td>
+            <td class="py-2.5 sm:py-3 px-3 sm:px-4 text-slate-600 text-xs">${r.leader}<br /><span class="font-semibold text-slateDark">${r.org}</span></td>
           </tr>
         `).join('') : emptyRow(7);
       }
@@ -2024,12 +2079,17 @@
     function updateDecadeBtns() {
       document.querySelectorAll('.decade-btn').forEach(b => {
         const active = b.dataset.decade === currentDecade;
-        b.classList.toggle('bg-forest', active);
-        b.classList.toggle('text-white', active);
+        b.classList.toggle('bg-emerald-100', active);
+        b.classList.toggle('text-forest', active);
+        b.classList.toggle('border', true);
+        b.classList.toggle('border-forest/30', active);
+        b.classList.toggle('font-semibold', active);
         b.classList.toggle('bg-white', !active);
-        b.classList.toggle('text-slate-700', !active);
-        b.classList.toggle('border', !active);
+        b.classList.toggle('text-slate-600', !active);
         b.classList.toggle('border-slate-200', !active);
+        b.classList.toggle('font-medium', !active);
+        b.classList.toggle('hover:border-forest/40', !active);
+        b.classList.toggle('hover:text-slateDark', !active);
       });
     }
 
@@ -2066,7 +2126,7 @@
         btn.addEventListener('click', () => switchTab(btn.dataset.tab, true));
       });
 
-      // Kalendarium (widoki + filtry czasowe, tematyczne i szybkie hasła)
+      // Kalendarium (widoki + filtry czasowe i tematyczne)
       document.querySelectorAll('.kal-view-btn').forEach(b => {
         b.addEventListener('click', () => switchKalView(b.dataset.kalview));
       });
@@ -2076,20 +2136,18 @@
       document.querySelectorAll('.topic-btn').forEach(b => {
         b.addEventListener('click', () => { currentKalTopic = b.dataset.topic; renderKalendarium(); });
       });
-      document.querySelectorAll('.quick-tag-btn').forEach(b => {
-        b.addEventListener('click', () => {
-          const input = document.getElementById('kalendariumSearch');
-          if (!input) return;
-          const val = b.dataset.quick;
-          input.value = input.value.trim().toLowerCase() === val.toLowerCase() ? '' : val;
-          renderKalendarium();
-        });
-      });
       const resetKalBtn = document.getElementById('resetKalFiltersBtn');
       if (resetKalBtn) resetKalBtn.addEventListener('click', resetKalFilters);
       document.getElementById('kalendariumSearch').addEventListener('input', renderKalendarium);
       const recSearchEl = document.getElementById('recordsSearch');
       if (recSearchEl) recSearchEl.addEventListener('input', renderRecords);
+      const resetRecBtn = document.getElementById('resetRecSearchBtn');
+      if (resetRecBtn) {
+        resetRecBtn.addEventListener('click', () => {
+          if (recSearchEl) recSearchEl.value = '';
+          renderRecords();
+        });
+      }
       updateDecadeBtns();
       switchKalView('kronika');
 
