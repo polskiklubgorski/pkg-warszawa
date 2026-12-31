@@ -1080,11 +1080,7 @@
         <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
           <button type="button" onclick="openLegalModal('rodo')"
             class="hover:text-white underline-offset-4 hover:underline transition-colors">
-            Polityka prywatności (RODO)
-          </button>
-          <button type="button" onclick="openLegalModal('cookies')"
-            class="hover:text-white underline-offset-4 hover:underline transition-colors">
-            Polityka cookies
+            Polityka prywatności (RODO i cookies)
           </button>
         </div>
       </div>
@@ -1177,38 +1173,11 @@
     </button>
   </div>
 
-  <!-- Dyskretny pasek informacyjny o prywatności i cookies (bez ciasteczek śledzących) -->
-  <div id="cookieBanner"
-    class="hidden fixed bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 z-50 max-w-4xl mx-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-2xl border border-slate-200 px-4 py-3.5 sm:px-5 sm:py-4">
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-      <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-        <strong class="text-slateDark font-semibold">Informacja o prywatności:</strong>
-        Ta strona ma charakter czysto informacyjny — <strong>nie używa plików cookies reklamowych ani
-          analitycznych</strong>. Zapisuje wyłącznie lokalnie w Twojej przeglądarce (<code>localStorage</code>) fakt
-        zamknięcia tego paska.
-      </p>
-      <div class="flex items-center gap-2 shrink-0">
-        <button type="button" onclick="openLegalModal('cookies')"
-          class="px-3.5 py-2 rounded-xl border border-slate-300 hover:bg-slate-100 text-slateDark text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">
-          Polityka cookies / RODO
-        </button>
-        <button id="cookieCloseBtn" type="button"
-          class="px-4 py-2 rounded-xl bg-forest hover:bg-forestHover text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm whitespace-nowrap">
-          Rozumiem
-        </button>
-      </div>
-    </div>
-  </div>
 
   <!-- ===================================================================== -->
   <!-- 8. SKRYPT APLIKACJI (Dane, Nawigacja, Filtry, Wyszukiwarka, Modale)    -->
   <!-- ===================================================================== -->
   <script>
-    // Bezpieczny odczyt/zapis localStorage (wyłącznie techniczne zapamiętanie zamknięcia paska)
-    const techStorage = {
-      get(key) {try {return localStorage.getItem(key);} catch {return null;} },
-      set(key, val) {try {localStorage.setItem(key, val);} catch { } }
-    };
 
     // ======================== 1. AKTUALNOŚCI ========================
     const newsData = [
@@ -1309,9 +1278,8 @@
       {name: 'Zbigniew Pawłowski', roles: ['Prezes PKG'], info: 'Prezes Zarządu PKG w latach 90. (wybrany w 1990 i 1993 r.).'},
       {name: 'Jerzy Buczyński', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Prezes PKG wybrany w 2001 roku, aktywny wspinacz skalny i działacz klubowy.'},
       {name: 'Wojciech Brański', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Prezes PKG (od 2004 r.), zdobywca dziewiczych Kangbaczena (1974) i Kangczendzongi Środkowej (1978), autor książki „Do Himalajów wiecznych śniegów skarbnicy”.'},
-      {name: 'Elżbieta Malinowska', roles: ['Prezes PKG'], info: 'Prezes Zarządu Polskiego Klubu Górskiego (kadencja od 25.03.2025 r.), wieloletnia skarbnik klubu (od 2006 r.).'},
+      {name: 'Elżbieta Malinowska', roles: ['Prezes PKG', 'Zdobywca i działacz PKG'], info: 'Wieloletnia Prezes Zarządu Polskiego Klubu Górskiego (kadencja od 25.03.2025 r.).'},
       {name: 'Paweł Kubalski', roles: ['Zdobywca i działacz PKG'], info: 'Wiceprezes Zarządu Polskiego Klubu Górskiego (kadencja od 25.03.2025 r.), sekretarz klubu (1983), zdobywca Batury I (7785 m, 1988).'},
-      {name: 'Tomasz Dominas', roles: ['Zdobywca i działacz PKG'], info: 'Skarbnik Zarządu Polskiego Klubu Górskiego (kadencja od 25.03.2025 r.).'},
 
       // Zdobywcy i wybitni działacze PKG
       {name: 'Wiesław Kłaput', roles: ['Zdobywca i działacz PKG'], info: 'Uczestnik wyprawy Himalaje ’74, zdobywca dziewiczego Kangbaczena (7902 m).'},
@@ -1905,80 +1873,48 @@
     }
 
     function openLegalModal(type) {
-      const docs = {
-        rodo: {
-          title: 'Polityka prywatności (RODO)',
-          body: `
-            <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Informacja o przetwarzaniu danych osobowych zgodnie z Rozporządzeniem (UE) 2016/679 (RODO)</p>
+      const privacyDoc = {
+        title: 'Polityka prywatności (RODO i cookies)',
+        body: `
+          <div class="bg-emerald-50/80 border border-forest/20 rounded-xl p-4 space-y-1.5 text-sm text-slate-700">
+            <p class="font-bold text-slateDark">W skrócie — najważniejsze zasady:</p>
+            <ul class="space-y-1 text-xs sm:text-sm">
+              <li>&bull; <strong>Brak formularzy i kont:</strong> sama wizyta na stronie nie wymaga podawania żadnych danych osobowych.</li>
+              <li>&bull; <strong>Zero cookies śledzących:</strong> nie używamy plików cookies, statystyk reklamowych (Google Analytics, Meta Pixel) ani pamięci przeglądarki.</li>
+              <li>&bull; <strong>Tylko kontakt bezpośredni:</strong> jeśli napiszesz e-mail lub zadzwonisz, użyjemy Twoich danych wyłącznie do odpowiedzi.</li>
+            </ul>
+          </div>
 
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">1. Administrator Danych Osobowych</h4>
-              <p>Administratorem Twoich danych osobowych jest stowarzyszenie <strong>Polski Klub Górski (PKG)</strong> z siedzibą w Warszawie (ewidencja klubów sportowych Prezydenta m.st. Warszawy nr 92), adres e-mail: <strong>polskiklubgorski@gmail.com</strong>.</p>
-            </div>
+          <div>
+            <h4 class="font-bold text-slateDark mb-1">1. Administrator danych osobowych</h4>
+            <p>Administratorem danych jest stowarzyszenie <strong>Polski Klub Górski (PKG)</strong> z siedzibą w Warszawie (wpisane do ewidencji klubów sportowych Prezydenta m.st. Warszawy pod nr 92). W sprawach dotyczących danych osobowych można kontaktować się pod adresem: <a href="mailto:polskiklubgorski@gmail.com" class="text-forest font-semibold hover:underline">polskiklubgorski@gmail.com</a>.</p>
+          </div>
 
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">2. Brak formularzy zbierających dane na stronie</h4>
-              <p>Niniejsza strona internetowa ma charakter wyłącznie informacyjny i archiwalny. Witryna <strong>nie zawiera formularzy kontaktowych, rejestracyjnych ani systemów komentarzy</strong> zbierających dane osobowe bezpośrednio przez stronę.</p>
-            </div>
+          <div>
+            <h4 class="font-bold text-slateDark mb-1">2. Kontakt z Klubem — cel, podstawa i czas przechowywania</h4>
+            <p>Jeśli skontaktujesz się z nami e-mailowo lub telefonicznie, przetwarzamy dobrowolnie podane dane wyłącznie w celu udzielenia odpowiedzi i prowadzenia korespondencji — na podstawie <strong>art. 6 ust. 1 lit. f RODO</strong> (prawnie uzasadniony interes Klubu). Podanie danych jest dobrowolne, lecz niezbędne do uzyskania odpowiedzi. Dane przechowujemy tylko przez czas potrzebny do załatwienia sprawy oraz ewentualnego zabezpieczenia roszczeń. Nie stosujemy profilowania ani zautomatyzowanego podejmowania decyzji.</p>
+          </div>
 
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">3. Kontakt telefoniczny i mailowy (cele i podstawa prawna)</h4>
-              <p>Jeśli skontaktujesz się z Klubem telefonicznie lub drogą elektroniczną (polskiklubgorski@gmail.com), Twoje dane osobowe podane dobrowolnie podczas kontaktu przetwarzane są w celu udzielenia odpowiedzi oraz obsługi korespondencji — na podstawie <strong>art. 6 ust. 1 lit. f RODO</strong> (prawnie uzasadniony interes Administratora). Dane te przechowywane są wyłącznie przez czas niezbędny do załatwienia sprawy oraz ewentualnego zabezpieczenia roszczeń.</p>
-            </div>
+          <div>
+            <h4 class="font-bold text-slateDark mb-1">3. Pliki cookies i pamięć przeglądarki (PKE)</h4>
+            <p>Strona ma charakter wyłącznie informacyjny i archiwalny. <strong>Nie zapisuje żadnych plików cookies ani danych w pamięci lokalnej przeglądarki</strong>, dlatego nie wyświetla wyskakującego banera zgody.</p>
+          </div>
 
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">4. Hosting (GitHub Pages) i logi serwera</h4>
-              <p>Strona utrzymywana jest jako statyczna witryna w usłudze <strong>GitHub Pages</strong> dostarczanej przez <strong>GitHub, Inc.</strong> (USA). Standardowe połączenie z serwerem wiąże się z technicznym zapisem logów serwera (m.in. adresu IP, daty i czasu żądania HTTP oraz typu przeglądarki) w celach bezpieczeństwa i utrzymania usługi (art. 6 ust. 1 lit. f RODO). Transfer technicznych danych do USA odbywa się z wykorzystaniem mechanizmów zgodnych z RODO (ramy ochrony danych <strong>EU-US Data Privacy Framework</strong> / standardowe klauzule umowne).</p>
-            </div>
+          <div>
+            <h4 class="font-bold text-slateDark mb-1">4. Hosting, zasoby techniczne i linki zewnętrzne</h4>
+            <p>Witryna jest utrzymywana jako statyczna strona w usłudze <strong>GitHub Pages</strong> (GitHub, Inc., USA), co wiąże się z technicznym zapisem logów serwera (m.in. adresu IP i czasu żądania) dla bezpieczeństwa i działania strony (art. 6 ust. 1 lit. f RODO). Do poprawnego wyświetlenia krojów pisma, stylów oraz przykładowych zdjęć w galerii przeglądarka pobiera zasoby techniczne od zewnętrznych dostawców (Google Fonts, Tailwind CDN, Unsplash), co wiąże się z technicznym przekazaniem adresu IP. Ewentualny transfer danych technicznych poza EOG odbywa się w oparciu o ramy <strong>EU–US Data Privacy Framework</strong> lub standardowe klauzule umowne. Odnośniki do Facebooka i PZA są zwykłymi linkami — dane trafiają do tych serwisów dopiero po ich kliknięciu.</p>
+          </div>
 
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">5. Odnośniki do serwisów zewnętrznych</h4>
-              <p>Na stronie znajdują się wyłącznie zwykłe linki przekierowujące do zewnętrznych serwisów (m.in. profilu Klubu na portalu <strong>Facebook</strong> — Meta Platforms Ireland Ltd. oraz strony PZA). Przekazanie jakichkolwiek danych do tych podmiotów następuje dopiero w momencie dobrowolnego kliknięcia odnośnika i opuszczenia naszej witryny.</p>
-            </div>
-
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">6. Twoje prawa</h4>
-              <p>Przysługuje Ci prawo żądania od Administratora: dostępu do swoich danych osobowych (art. 15 RODO), ich sprostowania (art. 16 RODO), usunięcia (art. 17 RODO), ograniczenia przetwarzania (art. 18 RODO) oraz wniesienia sprzeciwu wobec przetwarzania (art. 21 RODO). Masz również prawo wnieść skargę do organu nadzorczego — <strong>Prezesa Urzędu Ochrony Danych Osobowych (UODO)</strong>, ul. Stawki 2, 00-193 Warszawa (<a href="https://uodo.gov.pl" target="_blank" rel="noopener noreferrer" class="text-forest underline">uodo.gov.pl</a>).</p>
-            </div>
-
-            <div class="pt-2 border-t border-slate-200">
-              <button type="button" onclick="openLegalModal('cookies')" class="text-sm font-semibold text-forest hover:underline">Zobacz również: Polityka cookies &rarr;</button>
-            </div>
-          `
-        },
-        cookies: {
-          title: 'Polityka cookies i przechowywania danych',
-          body: `
-            <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Informacja zgodna z ustawą – Prawo komunikacji elektronicznej (PKE)</p>
-
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">1. Brak plików cookies śledzących i reklamowych</h4>
-              <p>Strona internetowa Polskiego Klubu Górskiego <strong>nie wykorzystuje żadnych plików cookies marketingowych, reklamowych ani analityczno-śledzących</strong> (nie używa Google Analytics, Meta Pixel ani innych narzędzi profilujących użytkowników).</p>
-            </div>
-
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">2. Techniczny zapis w pamięci przeglądarki (localStorage)</h4>
-              <p>Witryna korzysta wyłącznie z lokalnej pamięci przeglądarki (<code>localStorage</code>) w jednym, ściśle technicznym celu: aby zapamiętać fakt zamknięcia przez użytkownika dolnego paska informacyjnego, dzięki czemu komunikat nie pojawia się ponownie przy każdej wizycie. Zgodnie z Prawem komunikacji elektronicznej (PKE), mechanizmy wyłącznie niezbędne do prawidłowego funkcjonowania usługi nie wymagają odrębnej zgody marketingowej.</p>
-            </div>
-
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">3. Zasoby techniczne i serwisy zewnętrzne</h4>
-              <p>Podczas wyświetlania strony przeglądarka pobiera niezbędne zasoby techniczne z serwerów GitHub Pages oraz kroje pisma Google Fonts. Kliknięcie linków do Facebooka lub stron partnerów przenosi użytkownika na zewnętrzne serwisy, które stosują własne polityki cookies.</p>
-            </div>
-
-            <div>
-              <h4 class="font-bold text-slateDark mb-1">4. Jak zarządzać plikami cookies i danymi witryn w przeglądarce?</h4>
-              <p>Możesz w każdej chwili wyczyścić pamięć lokalną (<code>localStorage</code>) lub ograniczyć zapisywanie plików cookies w ustawieniach prywatności używanej przeglądarki internetowej (Google Chrome, Apple Safari, Mozilla Firefox, Microsoft Edge).</p>
-            </div>
-
-            <div class="pt-2 border-t border-slate-200">
-              <button type="button" onclick="openLegalModal('rodo')" class="text-sm font-semibold text-forest hover:underline">Przejdź do: Polityka prywatności (RODO) &rarr;</button>
-            </div>
-          `
-        }
+          <div>
+            <h4 class="font-bold text-slateDark mb-1">5. Twoje prawa</h4>
+            <p>Masz prawo żądać dostępu do swoich danych (art. 15 RODO), ich sprostowania (art. 16), usunięcia (art. 17), ograniczenia przetwarzania (art. 18) oraz wnieść sprzeciw (art. 21) — wystarczy napisać na <strong>polskiklubgorski@gmail.com</strong>. Przysługuje Ci również prawo złożenia skargi do <strong>Prezesa Urzędu Ochrony Danych Osobowych (UODO)</strong>, ul. Stawki 2, 00-193 Warszawa (<a href="https://uodo.gov.pl" target="_blank" rel="noopener noreferrer" class="text-forest underline">uodo.gov.pl</a>).</p>
+          </div>
+        `
       };
 
-      if (docs[type]) openContentModal(docs[type].title, docs[type].body);
+      if (type === 'rodo' || type === 'cookies') {
+        openContentModal(privacyDoc.title, privacyDoc.body);
+      }
     }
 
     // ======================== WYSZUKIWARKA GLOBALNA ========================
@@ -2209,14 +2145,6 @@
         }
       });
 
-      // Dyskretny pasek informacyjny o prywatności i cookies
-      if (!techStorage.get('pkg_cookie_notice_dismissed')) {
-        document.getElementById('cookieBanner').classList.remove('hidden');
-      }
-      document.getElementById('cookieCloseBtn').addEventListener('click', () => {
-        techStorage.set('pkg_cookie_notice_dismissed', 'true');
-        document.getElementById('cookieBanner').classList.add('hidden');
-      });
 
       // Renderowanie początkowe wszystkich sekcji
       renderNews();
