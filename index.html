@@ -19,6 +19,10 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pl_PL" />
   <meta property="og:site_name" content="Polski Klub Górski" />
+  <link rel="canonical" href="https://polskiklubgorski.github.io/pkg-warszawa/" />
+  <meta property="og:url" content="https://polskiklubgorski.github.io/pkg-warszawa/" />
+  <meta property="og:image" content="https://polskiklubgorski.github.io/pkg-warszawa/img/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Favicon / Ikona strony w karcie przeglądarki i na telefonach -->
   <link rel="icon" type="image/jpeg" href="img/logo-pkg.jpeg?v=2" />
@@ -32,9 +36,10 @@
     "@type": "SportsOrganization",
     "name": "Polski Klub Górski",
     "alternateName": "PKG",
+    "url": "https://polskiklubgorski.github.io/pkg-warszawa/",
+    "logo": "https://polskiklubgorski.github.io/pkg-warszawa/img/logo-pkg.jpeg",
     "foundingDate": "1957-12-14",
     "email": "polskiklubgorski@gmail.com",
-    "telephone": "+48 604 401 057",
     "sport": ["Alpinizm", "Turystyka wysokogórska", "Narciarstwo wysokogórskie"],
     "sameAs": [
       "https://www.facebook.com/polskiklubgorski"
@@ -617,6 +622,29 @@
               pierwszy samodzielny zespół kobiecy na szczycie ośmiotysięcznym.</p>
           </div>
         </div>
+
+        <!-- Tabela 3: Najwyższe szczyty zdobyte przez Polaków (pierwsze wejścia) -->
+        <div>
+          <h3 class="text-2xl font-bold text-slateDark mb-3">Najwyższe szczyty zdobyte przez Polaków (pierwsze wejścia)</h3>
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
+                    <th class="py-3.5 px-4 font-semibold">Lp.</th>
+                    <th class="py-3.5 px-4 font-semibold">Szczyt</th>
+                    <th class="py-3.5 px-4 font-semibold">Pasmo</th>
+                    <th class="py-3.5 px-4 font-semibold">Wysokość (m)</th>
+                    <th class="py-3.5 px-4 font-semibold">Rok</th>
+                    <th class="py-3.5 px-4 font-semibold">Zdobywcy</th>
+                    <th class="py-3.5 px-4 font-semibold">Kierownik / Organizator</th>
+                  </tr>
+                </thead>
+                <tbody id="recordsFirstAscentsBody" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- 5.2 Bibliografia i archiwalne opracowania klubowe -->
@@ -710,7 +738,7 @@
               <ul class="mt-1 space-y-1 pl-3 border-l-2 border-forest/25">
                 <li><strong>Elżbieta Malinowska</strong> — Prezes</li>
                 <li><strong>Paweł Kubalski</strong> — Wiceprezes</li>
-                <li><strong>Tomasz Dominas</strong> — Skarbnik (<a href="tel:+48604401057" class="text-forest font-semibold hover:underline">604 401 057</a>)</li>
+                <li><strong>Tomasz Dominas</strong> — Skarbnik</li>
               </ul>
             </li>
             <li><strong class="text-slateDark">Składki i wstąpienie:</strong> Wysokość składek rocznych oraz wzór deklaracji członkowskiej udostępniane są przez Zarząd Klubu <span class="text-slate-400">[do uzupełnienia]</span>.</li>
@@ -724,7 +752,6 @@
                   </svg>
                   <span>Wyciąg z ewidencji klubów sportowych (2025, PDF)</span>
                 </a>
-                <p class="text-xs text-slate-500">Statut Polskiego Klubu Górskiego — <span class="text-slate-400">[do uzupełnienia]</span></p>
               </div>
             </li>
           </ul>
@@ -849,7 +876,6 @@
             <p class="font-serif text-lg font-semibold text-white">Polski Klub Górski (PKG)</p>
             <p class="text-xs text-slate-400 mt-0.5">
               <a href="mailto:polskiklubgorski@gmail.com" class="text-slate-300 hover:text-white underline-offset-2 hover:underline">polskiklubgorski@gmail.com</a>
-              &bull; Tomasz Dominas: <a href="tel:+48604401057" class="text-slate-300 hover:text-white underline-offset-2 hover:underline">604 401 057</a>
             </p>
           </div>
         </div>
@@ -1184,6 +1210,24 @@
       {year: '1978', peak: 'Mount Everest', height: '8848', range: 'Himalaje', team: 'Wanda Rutkiewicz z ekipą K. Herrligkoffera', pkg: false, virgin: false}
     ];
 
+    const firstAscentsData = [
+      {rank: 1, peak: 'Kangczendzonga Środkowa', range: 'Kangczendzonga Himal', height: '8482', year: '1978', team: 'Wojciech Brański, Zygmunt Andrzej Heinrich, Kazimierz Waldemar Olech', leader: 'P. Młotecki', org: 'PKG / PZA', pkg: true},
+      {rank: 2, peak: 'Kangczendzonga Południowa', range: 'Kangczendzonga Himal', height: '8476', year: '1978', team: 'Eugeniusz Chrobak, Wojciech Wróż', leader: 'P. Młotecki', org: 'PKG / PZA', pkg: true},
+      {rank: 3, peak: 'Falczan Tengri (Broad Peak) Środkowy', range: 'Baltoro Mustagh', height: '8016', year: '1975', team: 'K. Głazek, M. Kęsicki, J. Kuliś, B. Nowaczyk, A. Sikorski', leader: 'J. Fereński', org: 'KWWr / PZA', pkg: false},
+      {rank: 4, peak: 'Gaszerbrum III', range: 'Baltoro Mustagh', height: '7952', year: '1975', team: 'A. Chadwick-Onyszkiewicz, J. Onyszkiewicz, W. Rutkiewicz, K. Zdzitowiecki', leader: 'W. Rutkiewicz', org: 'KWW / PZA', pkg: false},
+      {rank: 5, peak: 'Kangbaczen', range: 'Kangczendzonga Himal', height: '7902', year: '1974', team: 'Wojciech Brański, Wiesław Kłaput, Marek Malatyński, Kazimierz Waldemar Olech, Zbigniew Rubinowski', leader: 'P. Młotecki', org: 'PKG', pkg: true},
+      {rank: 6, peak: 'Kunjang Czhisz', range: 'Hispar Mustagh', height: '7852', year: '1971', team: 'Z. Heinrich, J. Stryczyński, R. Szafirski, A. Zawada', leader: 'A. Zawada', org: 'KW', pkg: false},
+      {rank: 7, peak: 'Maszerbrum Płd.-Zach.', range: 'Maszerbrum (pasmo)', height: '7806', year: '1981', team: 'Zygmunt Andrzej Heinrich, Marek Malatyński, Przemysław Nowacki', leader: 'P. Młotecki', org: 'PKG', pkg: true},
+      {rank: 8, peak: 'Gaszerbrum II Wschodni', range: 'Baltoro Mustagh', height: '7772', year: '1983', team: 'J. Kukuczka, W. Kurtyka', leader: 'W. Kurtyka', org: 'PZA', pkg: false},
+      {rank: 9, peak: 'Disteghil Wschodni', range: 'Hispar Mustagh', height: '7696', year: '1980', team: 'A. Bieluń, J. Gronczewski, R. Kowalewski, T. Piotrowski, J. Tillak', leader: 'R. Kowalewski', org: 'Speleoklub Morski Gdynia', pkg: false},
+      {rank: 10, peak: 'Szispare', range: 'Batura Mustagh', height: '7611', year: '1974', team: 'B. Bleicher, L. Cichy, M. Grochowski, J. Holnicki-Szulc, A. Młynarczyk, H. Oberhofer, J. Poręba', leader: 'J. Kurczab', org: 'AKA / PZA / DA', pkg: false},
+      {rank: 11, peak: 'Jazghil Dome Płd.', range: 'Hispar Mustagh', height: '7559', year: '1980', team: 'A. Bieluń, J. Gronczewski, R. Kowalewski, T. Piotrowski, J. Tillak', leader: 'R. Kowalewski', org: 'Speleoklub Morski Gdynia', pkg: false},
+      {rank: 12, peak: 'Batura V', range: 'Batura Mustagh', height: '7531', year: '1983', team: 'A. Heinrich, P. Mularz, V. Stallbohm', leader: 'W. Wisz', org: 'KKKr', pkg: false},
+      {rank: 13, peak: 'Nanda Devi Wsch.', range: 'Nanda Devi', height: '7434', year: '1939', team: 'J. Bujak, J. Klarner', leader: 'A. Karpiński', org: 'KW PTT', pkg: false},
+      {rank: 14, peak: 'Ghenta Pik', range: 'Batura Mustagh', height: '7090', year: '1974', team: 'J. Kurczab', leader: 'J. Kurczab', org: 'AKA / PZA / DA', pkg: false},
+      {rank: 15, peak: 'Malubiting Północny', range: 'Hispar Mustagh', height: '6843', year: '1969', team: 'Z. Heinrich, A. Kuś, R. Szafirski', leader: 'R. Szafirski', org: 'ZG KW', pkg: false}
+    ];
+
     // ======================== 5. BIBLIOGRAFIA I WSPOMNIENIA ========================
     const archiveData = [
       {title: 'Jednodniówka „Dziewięćsił”', type: 'Wydawnictwo klubowe', year: '1959 & 2003', summary: 'Pierwsze wydanie z okazji I rocznicy powstania Klubu (1959) oraz wznowienie z 2003 r. z inicjatywy A. Młoteckiej ku pamięci Piotra Młoteckiego.'},
@@ -1381,6 +1425,23 @@
       `;
       document.getElementById('recordsMenBody').innerHTML = recordsMen.map(buildRow).join('');
       document.getElementById('recordsWomenBody').innerHTML = recordsWomen.map(buildRow).join('');
+      const faBody = document.getElementById('recordsFirstAscentsBody');
+      if (faBody) {
+        faBody.innerHTML = firstAscentsData.map(r => `
+          <tr class="${r.pkg ? 'bg-emerald-50/70' : ''} hover:bg-slate-50 transition-colors">
+            <td class="py-3 px-4 font-semibold text-slate-500 whitespace-nowrap">${r.rank}.</td>
+            <td class="py-3 px-4 text-slateDark font-bold">
+              ${r.peak}
+              ${r.pkg ? '<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded bg-forest/15 text-forest text-[10px] font-bold align-middle">PKG</span>' : ''}
+            </td>
+            <td class="py-3 px-4 text-slate-600 whitespace-nowrap">${r.range}</td>
+            <td class="py-3 px-4 font-mono text-xs sm:text-sm text-slate-700 whitespace-nowrap">${r.height}</td>
+            <td class="py-3 px-4 font-semibold text-slateDark whitespace-nowrap">${r.year}</td>
+            <td class="py-3 px-4 text-slate-700">${r.team}</td>
+            <td class="py-3 px-4 text-slate-600 text-xs">${r.leader}<br /><span class="font-semibold text-slateDark">${r.org}</span></td>
+          </tr>
+        `).join('');
+      }
     }
 
     function renderArchive() {
@@ -1491,7 +1552,7 @@
 
             <div>
               <h4 class="font-bold text-slateDark mb-1">1. Administrator Danych Osobowych</h4>
-              <p>Administratorem Twoich danych osobowych jest stowarzyszenie <strong>Polski Klub Górski (PKG)</strong> z siedzibą w Warszawie (ewidencja klubów sportowych Prezydenta m.st. Warszawy nr 92), adres e-mail: <strong>polskiklubgorski@gmail.com</strong>, kontakt telefoniczny: <strong>604 401 057</strong> (Tomasz Dominas).</p>
+              <p>Administratorem Twoich danych osobowych jest stowarzyszenie <strong>Polski Klub Górski (PKG)</strong> z siedzibą w Warszawie (ewidencja klubów sportowych Prezydenta m.st. Warszawy nr 92), adres e-mail: <strong>polskiklubgorski@gmail.com</strong>.</p>
             </div>
 
             <div>
@@ -1501,7 +1562,7 @@
 
             <div>
               <h4 class="font-bold text-slateDark mb-1">3. Kontakt telefoniczny i mailowy (cele i podstawa prawna)</h4>
-              <p>Jeśli skontaktujesz się z Klubem telefonicznie (pod numerem 604 401 057) lub drogą elektroniczną (polskiklubgorski@gmail.com), Twoje dane osobowe podane dobrowolnie podczas kontaktu przetwarzane są w celu udzielenia odpowiedzi oraz obsługi korespondencji — na podstawie <strong>art. 6 ust. 1 lit. f RODO</strong> (prawnie uzasadniony interes Administratora). Dane te przechowywane są wyłącznie przez czas niezbędny do załatwienia sprawy oraz ewentualnego zabezpieczenia roszczeń.</p>
+              <p>Jeśli skontaktujesz się z Klubem telefonicznie lub drogą elektroniczną (polskiklubgorski@gmail.com), Twoje dane osobowe podane dobrowolnie podczas kontaktu przetwarzane są w celu udzielenia odpowiedzi oraz obsługi korespondencji — na podstawie <strong>art. 6 ust. 1 lit. f RODO</strong> (prawnie uzasadniony interes Administratora). Dane te przechowywane są wyłącznie przez czas niezbędny do załatwienia sprawy oraz ewentualnego zabezpieczenia roszczeń.</p>
             </div>
 
             <div>
@@ -1612,7 +1673,7 @@
             action: () => {switchArchiveSubtab('wspomnienia'); openMemoirModal(idx);}
           });
       });
-      [...recordsMen, ...recordsWomen].forEach(r => {
+            [...recordsMen, ...recordsWomen].forEach(r => {
         if (r.peak.toLowerCase().includes(query) || r.team.toLowerCase().includes(query) || r.year.toLowerCase().includes(query) || r.range.toLowerCase().includes(query))
           results.push({
             cat: `Rekord wysokości (${r.year})`,
@@ -1620,6 +1681,16 @@
             tab: 'archiwum',
             action: () => switchArchiveSubtab('rekordy')
           });
+      });
+      firstAscentsData.forEach(r => {
+        if (r.peak.toLowerCase().includes(query) || r.team.toLowerCase().includes(query) || r.year.toLowerCase().includes(query) || r.range.toLowerCase().includes(query) || r.org.toLowerCase().includes(query))
+          results.push({
+            cat: `Pierwsze polskie wejście (${r.year})`,
+            title: `${r.peak} (${r.height} m) — ${r.team}`,
+            tab: 'archiwum',
+            action: () => switchArchiveSubtab('rekordy')
+          });
+      });
       });
 
       if (!results.length) {
